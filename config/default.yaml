@@ -26,8 +26,8 @@ dataset:
 
 preprocessing:
   image_size:
-    - 128
-    - 128
+    - 64
+    - 64
   color_space: RGB
   normalize: true
 
@@ -70,30 +70,30 @@ traditional_augmentation:
   gaussian_blur: false
 
 cae:
-  latent_dim: 128
+  latent_dim: 64
+  epochs: 20
+  batch_size: 64
+  learning_rate: 0.001
+  noise_std: 0.05
+  samples_per_group: 300
+
+vae:
+  latent_dim: 32
+  beta: 0.5
   epochs: 30
   batch_size: 64
   learning_rate: 0.001
-  noise_std: 0.10
-  samples_per_group: 500
-
-vae:
-  latent_dim: 128
-  beta: 1.0
-  epochs: 50
-  batch_size: 64
-  learning_rate: 0.001
-  samples_per_group: 500
+  samples_per_group: 300
   synthetic_age_label_strategy: group_midpoint
 
 gan:
   latent_dim: 100
-  epochs: 100
+  epochs: 60
   batch_size: 64
   learning_rate_generator: 0.0002
   learning_rate_discriminator: 0.0002
   beta1: 0.5
-  samples_per_group: 500
+  samples_per_group: 300
   synthetic_age_label_strategy: group_midpoint
 
 multitask_model:

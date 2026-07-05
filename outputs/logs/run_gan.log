@@ -1,0 +1,631 @@
+[GAN] Epoca 1/60 - d_loss=1.060712 - g_loss=0.976444 - d_real_acc=0.857533 - d_fake_acc=0.925622
+[GAN] Epoca 2/60 - d_loss=0.849464 - g_loss=1.334360 - d_real_acc=0.887339 - d_fake_acc=0.952420
+[GAN] Epoca 3/60 - d_loss=0.668254 - g_loss=1.555598 - d_real_acc=0.955154 - d_fake_acc=0.966092
+[GAN] Epoca 4/60 - d_loss=0.505551 - g_loss=1.919989 - d_real_acc=0.942849 - d_fake_acc=0.977851
+[GAN] Epoca 5/60 - d_loss=0.790993 - g_loss=1.772031 - d_real_acc=0.872847 - d_fake_acc=0.913317
+[GAN] Epoca 6/60 - d_loss=0.597105 - g_loss=2.030966 - d_real_acc=0.948045 - d_fake_acc=0.941482
+[GAN] Epoca 7/60 - d_loss=0.267376 - g_loss=2.487001 - d_real_acc=0.997539 - d_fake_acc=0.999727
+[GAN] Epoca 8/60 - d_loss=0.548958 - g_loss=2.368059 - d_real_acc=0.914958 - d_fake_acc=0.939568
+[GAN] Epoca 9/60 - d_loss=0.487683 - g_loss=2.513767 - d_real_acc=0.948045 - d_fake_acc=0.943123
+[GAN] Epoca 10/60 - d_loss=0.610674 - g_loss=2.235246 - d_real_acc=0.925075 - d_fake_acc=0.935193
+[GAN] Epoca 11/60 - d_loss=0.562416 - g_loss=2.414608 - d_real_acc=0.914137 - d_fake_acc=0.936560
+[GAN] Epoca 12/60 - d_loss=0.551114 - g_loss=2.308995 - d_real_acc=0.925622 - d_fake_acc=0.952693
+[GAN] Epoca 13/60 - d_loss=0.628712 - g_loss=2.290742 - d_real_acc=0.890074 - d_fake_acc=0.912497
+[GAN] Epoca 14/60 - d_loss=0.624199 - g_loss=2.281257 - d_real_acc=0.902926 - d_fake_acc=0.926989
+[GAN] Epoca 15/60 - d_loss=0.637918 - g_loss=2.311077 - d_real_acc=0.897457 - d_fake_acc=0.907575
+[GAN] Epoca 16/60 - d_loss=0.595869 - g_loss=2.352725 - d_real_acc=0.904567 - d_fake_acc=0.907301
+[GAN] Epoca 17/60 - d_loss=0.486857 - g_loss=2.400961 - d_real_acc=0.936287 - d_fake_acc=0.949686
+[GAN] Epoca 18/60 - d_loss=0.694406 - g_loss=2.264000 - d_real_acc=0.879409 - d_fake_acc=0.884878
+[GAN] Epoca 19/60 - d_loss=0.591171 - g_loss=2.381474 - d_real_acc=0.905387 - d_fake_acc=0.929724
+[GAN] Epoca 20/60 - d_loss=0.569878 - g_loss=2.344261 - d_real_acc=0.919333 - d_fake_acc=0.929450
+[GAN] Epoca 21/60 - d_loss=0.539744 - g_loss=2.443400 - d_real_acc=0.919606 - d_fake_acc=0.936287
+[GAN] Epoca 22/60 - d_loss=0.485045 - g_loss=2.359948 - d_real_acc=0.947498 - d_fake_acc=0.956522
+[GAN] Epoca 23/60 - d_loss=0.476419 - g_loss=2.544740 - d_real_acc=0.934919 - d_fake_acc=0.944490
+[GAN] Epoca 24/60 - d_loss=0.550293 - g_loss=2.497027 - d_real_acc=0.913043 - d_fake_acc=0.910582
+[GAN] Epoca 25/60 - d_loss=0.522041 - g_loss=2.471246 - d_real_acc=0.923981 - d_fake_acc=0.920973
+[GAN] Epoca 26/60 - d_loss=0.493497 - g_loss=2.513183 - d_real_acc=0.934099 - d_fake_acc=0.942302
+[GAN] Epoca 27/60 - d_loss=0.472574 - g_loss=2.647125 - d_real_acc=0.934099 - d_fake_acc=0.952967
+[GAN] Epoca 28/60 - d_loss=0.472800 - g_loss=2.616571 - d_real_acc=0.944490 - d_fake_acc=0.937380
+[GAN] Epoca 29/60 - d_loss=0.522681 - g_loss=2.526058 - d_real_acc=0.905660 - d_fake_acc=0.924255
+[GAN] Epoca 30/60 - d_loss=0.507802 - g_loss=2.453969 - d_real_acc=0.940662 - d_fake_acc=0.949139
+[GAN] Epoca 31/60 - d_loss=0.595313 - g_loss=2.587553 - d_real_acc=0.918786 - d_fake_acc=0.896910
+[GAN] Epoca 32/60 - d_loss=0.530668 - g_loss=2.477350 - d_real_acc=0.921520 - d_fake_acc=0.928083
+[GAN] Epoca 33/60 - d_loss=0.475538 - g_loss=2.438604 - d_real_acc=0.948592 - d_fake_acc=0.959256
+[GAN] Epoca 34/60 - d_loss=0.560678 - g_loss=2.514973 - d_real_acc=0.905387 - d_fake_acc=0.899098
+[GAN] Epoca 35/60 - d_loss=0.454022 - g_loss=2.528807 - d_real_acc=0.943670 - d_fake_acc=0.954061
+[GAN] Epoca 36/60 - d_loss=0.456097 - g_loss=2.612841 - d_real_acc=0.942576 - d_fake_acc=0.943123
+[GAN] Epoca 37/60 - d_loss=0.573250 - g_loss=2.510518 - d_real_acc=0.898824 - d_fake_acc=0.897457
+[GAN] Epoca 38/60 - d_loss=0.491700 - g_loss=2.493809 - d_real_acc=0.926442 - d_fake_acc=0.919333
+[GAN] Epoca 39/60 - d_loss=0.561238 - g_loss=2.345893 - d_real_acc=0.911403 - d_fake_acc=0.923981
+[GAN] Epoca 40/60 - d_loss=0.479246 - g_loss=2.530292 - d_real_acc=0.930544 - d_fake_acc=0.950779
+[GAN] Epoca 41/60 - d_loss=0.477866 - g_loss=2.378152 - d_real_acc=0.939841 - d_fake_acc=0.937380
+[GAN] Epoca 42/60 - d_loss=0.483517 - g_loss=2.617135 - d_real_acc=0.923161 - d_fake_acc=0.946131
+[GAN] Epoca 43/60 - d_loss=0.534058 - g_loss=2.548379 - d_real_acc=0.909215 - d_fake_acc=0.930271
+[GAN] Epoca 44/60 - d_loss=0.477985 - g_loss=2.576732 - d_real_acc=0.934919 - d_fake_acc=0.928903
+[GAN] Epoca 45/60 - d_loss=0.419132 - g_loss=2.568676 - d_real_acc=0.955428 - d_fake_acc=0.957069
+[GAN] Epoca 46/60 - d_loss=0.473902 - g_loss=2.609922 - d_real_acc=0.925896 - d_fake_acc=0.928357
+[GAN] Epoca 47/60 - d_loss=0.465213 - g_loss=2.525198 - d_real_acc=0.933826 - d_fake_acc=0.943123
+[GAN] Epoca 48/60 - d_loss=0.520774 - g_loss=2.409240 - d_real_acc=0.928357 - d_fake_acc=0.929450
+[GAN] Epoca 49/60 - d_loss=0.493598 - g_loss=2.481182 - d_real_acc=0.926716 - d_fake_acc=0.929450
+[GAN] Epoca 50/60 - d_loss=0.438819 - g_loss=2.528008 - d_real_acc=0.944217 - d_fake_acc=0.951053
+[GAN] Epoca 51/60 - d_loss=0.497528 - g_loss=2.575729 - d_real_acc=0.920700 - d_fake_acc=0.914684
+[GAN] Epoca 52/60 - d_loss=0.478626 - g_loss=2.570892 - d_real_acc=0.936560 - d_fake_acc=0.931911
+[GAN] Epoca 53/60 - d_loss=0.413662 - g_loss=2.715156 - d_real_acc=0.950232 - d_fake_acc=0.946404
+[GAN] Epoca 54/60 - d_loss=0.446572 - g_loss=2.659011 - d_real_acc=0.935466 - d_fake_acc=0.932185
+[GAN] Epoca 55/60 - d_loss=0.485688 - g_loss=2.620306 - d_real_acc=0.918512 - d_fake_acc=0.924802
+[GAN] Epoca 56/60 - d_loss=0.445740 - g_loss=2.645849 - d_real_acc=0.952693 - d_fake_acc=0.938474
+[GAN] Epoca 57/60 - d_loss=0.408812 - g_loss=2.716153 - d_real_acc=0.940662 - d_fake_acc=0.941482
+[GAN] Epoca 58/60 - d_loss=0.447751 - g_loss=2.688345 - d_real_acc=0.934919 - d_fake_acc=0.934099
+[GAN] Epoca 59/60 - d_loss=0.443985 - g_loss=2.651799 - d_real_acc=0.938748 - d_fake_acc=0.938474
+[GAN] Epoca 60/60 - d_loss=0.409674 - g_loss=2.637460 - d_real_acc=0.952967 - d_fake_acc=0.946404
+GAN guardada: outputs/models/gan/adult
+[GAN] Epoca 1/60 - d_loss=1.124528 - g_loss=0.895514 - d_real_acc=0.811218 - d_fake_acc=0.943910
+[GAN] Epoca 2/60 - d_loss=0.920351 - g_loss=1.210938 - d_real_acc=0.900795 - d_fake_acc=0.952281
+[GAN] Epoca 3/60 - d_loss=0.616023 - g_loss=1.481191 - d_real_acc=0.990373 - d_fake_acc=0.999581
+[GAN] Epoca 4/60 - d_loss=0.446359 - g_loss=1.785246 - d_real_acc=0.992047 - d_fake_acc=1.000000
+[GAN] Epoca 5/60 - d_loss=0.349369 - g_loss=2.067455 - d_real_acc=0.989117 - d_fake_acc=1.000000
+[GAN] Epoca 6/60 - d_loss=0.264536 - g_loss=2.338378 - d_real_acc=0.997907 - d_fake_acc=1.000000
+[GAN] Epoca 7/60 - d_loss=0.745165 - g_loss=1.865274 - d_real_acc=0.869401 - d_fake_acc=0.926329
+[GAN] Epoca 8/60 - d_loss=0.604755 - g_loss=2.027812 - d_real_acc=0.921306 - d_fake_acc=0.941817
+[GAN] Epoca 9/60 - d_loss=0.555274 - g_loss=2.142876 - d_real_acc=0.944328 - d_fake_acc=0.938468
+[GAN] Epoca 10/60 - d_loss=0.629645 - g_loss=2.113127 - d_real_acc=0.915446 - d_fake_acc=0.935956
+[GAN] Epoca 11/60 - d_loss=0.353054 - g_loss=2.448718 - d_real_acc=0.987861 - d_fake_acc=0.984512
+[GAN] Epoca 12/60 - d_loss=0.126271 - g_loss=2.855382 - d_real_acc=0.999581 - d_fake_acc=1.000000
+[GAN] Epoca 13/60 - d_loss=0.431803 - g_loss=2.704935 - d_real_acc=0.951444 - d_fake_acc=0.945584
+[GAN] Epoca 14/60 - d_loss=0.490016 - g_loss=2.523359 - d_real_acc=0.929259 - d_fake_acc=0.939305
+[GAN] Epoca 15/60 - d_loss=0.619173 - g_loss=2.344727 - d_real_acc=0.894517 - d_fake_acc=0.915864
+[GAN] Epoca 16/60 - d_loss=0.482563 - g_loss=2.660004 - d_real_acc=0.939724 - d_fake_acc=0.948933
+[GAN] Epoca 17/60 - d_loss=0.462824 - g_loss=2.532463 - d_real_acc=0.951026 - d_fake_acc=0.961909
+[GAN] Epoca 18/60 - d_loss=0.432959 - g_loss=2.518654 - d_real_acc=0.941398 - d_fake_acc=0.972792
+[GAN] Epoca 19/60 - d_loss=0.543203 - g_loss=2.544097 - d_real_acc=0.902888 - d_fake_acc=0.919213
+[GAN] Epoca 20/60 - d_loss=0.491318 - g_loss=2.535276 - d_real_acc=0.944747 - d_fake_acc=0.953956
+[GAN] Epoca 21/60 - d_loss=0.472863 - g_loss=2.631351 - d_real_acc=0.928841 - d_fake_acc=0.949770
+[GAN] Epoca 22/60 - d_loss=0.629472 - g_loss=2.473293 - d_real_acc=0.897865 - d_fake_acc=0.915864
+[GAN] Epoca 23/60 - d_loss=0.463460 - g_loss=2.652980 - d_real_acc=0.939724 - d_fake_acc=0.958560
+[GAN] Epoca 24/60 - d_loss=0.562078 - g_loss=2.545001 - d_real_acc=0.903307 - d_fake_acc=0.903307
+[GAN] Epoca 25/60 - d_loss=0.448899 - g_loss=2.690528 - d_real_acc=0.937212 - d_fake_acc=0.949351
+[GAN] Epoca 26/60 - d_loss=0.519284 - g_loss=2.719394 - d_real_acc=0.917539 - d_fake_acc=0.937212
+[GAN] Epoca 27/60 - d_loss=0.548938 - g_loss=2.650059 - d_real_acc=0.904981 - d_fake_acc=0.934701
+[GAN] Epoca 28/60 - d_loss=0.482490 - g_loss=2.521523 - d_real_acc=0.946421 - d_fake_acc=0.943910
+[GAN] Epoca 29/60 - d_loss=0.406315 - g_loss=2.778389 - d_real_acc=0.950607 - d_fake_acc=0.969025
+[GAN] Epoca 30/60 - d_loss=0.424883 - g_loss=2.766252 - d_real_acc=0.955630 - d_fake_acc=0.948095
+[GAN] Epoca 31/60 - d_loss=0.514806 - g_loss=2.700346 - d_real_acc=0.916283 - d_fake_acc=0.929678
+[GAN] Epoca 32/60 - d_loss=0.440027 - g_loss=2.725566 - d_real_acc=0.949351 - d_fake_acc=0.964839
+[GAN] Epoca 33/60 - d_loss=0.541901 - g_loss=2.612324 - d_real_acc=0.902470 - d_fake_acc=0.920469
+[GAN] Epoca 34/60 - d_loss=0.426802 - g_loss=2.765295 - d_real_acc=0.959816 - d_fake_acc=0.952281
+[GAN] Epoca 35/60 - d_loss=0.485626 - g_loss=2.823560 - d_real_acc=0.928003 - d_fake_acc=0.940142
+[GAN] Epoca 36/60 - d_loss=0.418966 - g_loss=2.847372 - d_real_acc=0.949351 - d_fake_acc=0.965257
+[GAN] Epoca 37/60 - d_loss=0.455345 - g_loss=2.641779 - d_real_acc=0.934282 - d_fake_acc=0.935538
+[GAN] Epoca 38/60 - d_loss=0.451933 - g_loss=2.686743 - d_real_acc=0.931352 - d_fake_acc=0.957304
+[GAN] Epoca 39/60 - d_loss=0.544123 - g_loss=2.667389 - d_real_acc=0.908330 - d_fake_acc=0.923817
+[GAN] Epoca 40/60 - d_loss=0.453560 - g_loss=2.737024 - d_real_acc=0.938049 - d_fake_acc=0.961909
+[GAN] Epoca 41/60 - d_loss=0.390170 - g_loss=2.869460 - d_real_acc=0.967350 - d_fake_acc=0.972792
+[GAN] Epoca 42/60 - d_loss=0.530191 - g_loss=2.592865 - d_real_acc=0.909586 - d_fake_acc=0.929259
+[GAN] Epoca 43/60 - d_loss=0.478900 - g_loss=2.709746 - d_real_acc=0.940561 - d_fake_acc=0.931771
+[GAN] Epoca 44/60 - d_loss=0.546206 - g_loss=2.767311 - d_real_acc=0.939305 - d_fake_acc=0.916702
+[GAN] Epoca 45/60 - d_loss=0.465892 - g_loss=2.795565 - d_real_acc=0.938049 - d_fake_acc=0.920050
+[GAN] Epoca 46/60 - d_loss=0.384205 - g_loss=2.696692 - d_real_acc=0.966513 - d_fake_acc=0.966932
+[GAN] Epoca 47/60 - d_loss=0.494423 - g_loss=2.672890 - d_real_acc=0.916702 - d_fake_acc=0.937212
+[GAN] Epoca 48/60 - d_loss=0.353801 - g_loss=2.980235 - d_real_acc=0.956467 - d_fake_acc=0.960653
+[GAN] Epoca 49/60 - d_loss=0.444950 - g_loss=2.842643 - d_real_acc=0.938887 - d_fake_acc=0.941398
+[GAN] Epoca 50/60 - d_loss=0.747408 - g_loss=2.761306 - d_real_acc=0.879866 - d_fake_acc=0.885726
+[GAN] Epoca 51/60 - d_loss=0.535136 - g_loss=2.783569 - d_real_acc=0.905818 - d_fake_acc=0.931352
+[GAN] Epoca 52/60 - d_loss=0.445683 - g_loss=2.820782 - d_real_acc=0.941817 - d_fake_acc=0.934701
+[GAN] Epoca 53/60 - d_loss=0.413541 - g_loss=2.862137 - d_real_acc=0.946421 - d_fake_acc=0.951026
+[GAN] Epoca 54/60 - d_loss=0.417595 - g_loss=2.817363 - d_real_acc=0.940142 - d_fake_acc=0.969443
+[GAN] Epoca 55/60 - d_loss=0.428508 - g_loss=2.915182 - d_real_acc=0.936375 - d_fake_acc=0.962746
+[GAN] Epoca 56/60 - d_loss=0.458372 - g_loss=2.752980 - d_real_acc=0.937631 - d_fake_acc=0.937212
+[GAN] Epoca 57/60 - d_loss=0.450422 - g_loss=2.889731 - d_real_acc=0.940142 - d_fake_acc=0.933864
+[GAN] Epoca 58/60 - d_loss=0.427896 - g_loss=2.855853 - d_real_acc=0.928422 - d_fake_acc=0.961909
+[GAN] Epoca 59/60 - d_loss=0.382456 - g_loss=2.728703 - d_real_acc=0.977396 - d_fake_acc=0.967769
+[GAN] Epoca 60/60 - d_loss=0.479363 - g_loss=2.724412 - d_real_acc=0.922980 - d_fake_acc=0.928422
+GAN guardada: outputs/models/gan/child
+[GAN] Epoca 1/60 - d_loss=1.157706 - g_loss=0.870928 - d_real_acc=0.792884 - d_fake_acc=0.925455
+[GAN] Epoca 2/60 - d_loss=0.816629 - g_loss=1.217451 - d_real_acc=0.946209 - d_fake_acc=0.997035
+[GAN] Epoca 3/60 - d_loss=0.572946 - g_loss=1.528680 - d_real_acc=0.985176 - d_fake_acc=1.000000
+[GAN] Epoca 4/60 - d_loss=0.418952 - g_loss=1.855991 - d_real_acc=0.994494 - d_fake_acc=1.000000
+[GAN] Epoca 5/60 - d_loss=0.451941 - g_loss=2.051016 - d_real_acc=0.948751 - d_fake_acc=0.966963
+[GAN] Epoca 6/60 - d_loss=0.901367 - g_loss=1.608341 - d_real_acc=0.833122 - d_fake_acc=0.902160
+[GAN] Epoca 7/60 - d_loss=0.435979 - g_loss=2.062395 - d_real_acc=0.975011 - d_fake_acc=0.977975
+[GAN] Epoca 8/60 - d_loss=0.488708 - g_loss=2.214291 - d_real_acc=0.951292 - d_fake_acc=0.963575
+[GAN] Epoca 9/60 - d_loss=0.624355 - g_loss=2.034562 - d_real_acc=0.921643 - d_fake_acc=0.936044
+[GAN] Epoca 10/60 - d_loss=0.490429 - g_loss=2.358731 - d_real_acc=0.930114 - d_fake_acc=0.963998
+[GAN] Epoca 11/60 - d_loss=0.402973 - g_loss=2.479848 - d_real_acc=0.984752 - d_fake_acc=0.988988
+[GAN] Epoca 12/60 - d_loss=0.598482 - g_loss=2.322429 - d_real_acc=0.904278 - d_fake_acc=0.939432
+[GAN] Epoca 13/60 - d_loss=0.509056 - g_loss=2.392919 - d_real_acc=0.930961 - d_fake_acc=0.949598
+[GAN] Epoca 14/60 - d_loss=0.573952 - g_loss=2.442859 - d_real_acc=0.909360 - d_fake_acc=0.920796
+[GAN] Epoca 15/60 - d_loss=0.614601 - g_loss=2.254816 - d_real_acc=0.894113 - d_fake_acc=0.930961
+[GAN] Epoca 16/60 - d_loss=0.496213 - g_loss=2.534173 - d_real_acc=0.930961 - d_fake_acc=0.953410
+[GAN] Epoca 17/60 - d_loss=0.573437 - g_loss=2.408959 - d_real_acc=0.911478 - d_fake_acc=0.922914
+[GAN] Epoca 18/60 - d_loss=0.507809 - g_loss=2.517767 - d_real_acc=0.925879 - d_fake_acc=0.961033
+[GAN] Epoca 19/60 - d_loss=0.586002 - g_loss=2.398706 - d_real_acc=0.909360 - d_fake_acc=0.921220
+[GAN] Epoca 20/60 - d_loss=0.604864 - g_loss=2.364898 - d_real_acc=0.902160 - d_fake_acc=0.936468
+[GAN] Epoca 21/60 - d_loss=0.562891 - g_loss=2.281947 - d_real_acc=0.942821 - d_fake_acc=0.925032
+[GAN] Epoca 22/60 - d_loss=0.608022 - g_loss=2.367589 - d_real_acc=0.908513 - d_fake_acc=0.896654
+[GAN] Epoca 23/60 - d_loss=0.589385 - g_loss=2.437655 - d_real_acc=0.902584 - d_fake_acc=0.934350
+[GAN] Epoca 24/60 - d_loss=0.508755 - g_loss=2.620746 - d_real_acc=0.919949 - d_fake_acc=0.931385
+[GAN] Epoca 25/60 - d_loss=0.513148 - g_loss=2.593398 - d_real_acc=0.930114 - d_fake_acc=0.951292
+[GAN] Epoca 26/60 - d_loss=0.540608 - g_loss=2.538539 - d_real_acc=0.931809 - d_fake_acc=0.941550
+[GAN] Epoca 27/60 - d_loss=0.721008 - g_loss=2.326205 - d_real_acc=0.894960 - d_fake_acc=0.893266
+[GAN] Epoca 28/60 - d_loss=0.561928 - g_loss=2.361445 - d_real_acc=0.921220 - d_fake_acc=0.925032
+[GAN] Epoca 29/60 - d_loss=0.515692 - g_loss=2.587218 - d_real_acc=0.930538 - d_fake_acc=0.939856
+[GAN] Epoca 30/60 - d_loss=0.510127 - g_loss=2.639200 - d_real_acc=0.931809 - d_fake_acc=0.930114
+[GAN] Epoca 31/60 - d_loss=0.486812 - g_loss=2.606578 - d_real_acc=0.932656 - d_fake_acc=0.941974
+[GAN] Epoca 32/60 - d_loss=0.470075 - g_loss=2.732576 - d_real_acc=0.947056 - d_fake_acc=0.939432
+[GAN] Epoca 33/60 - d_loss=0.473176 - g_loss=2.694554 - d_real_acc=0.952562 - d_fake_acc=0.933926
+[GAN] Epoca 34/60 - d_loss=0.524540 - g_loss=2.564891 - d_real_acc=0.922067 - d_fake_acc=0.941127
+[GAN] Epoca 35/60 - d_loss=0.574772 - g_loss=2.525729 - d_real_acc=0.900466 - d_fake_acc=0.926726
+[GAN] Epoca 36/60 - d_loss=0.453996 - g_loss=2.649643 - d_real_acc=0.944515 - d_fake_acc=0.958492
+[GAN] Epoca 37/60 - d_loss=0.518688 - g_loss=2.682846 - d_real_acc=0.912325 - d_fake_acc=0.932232
+[GAN] Epoca 38/60 - d_loss=0.507867 - g_loss=2.714596 - d_real_acc=0.919949 - d_fake_acc=0.943668
+[GAN] Epoca 39/60 - d_loss=0.416595 - g_loss=2.676055 - d_real_acc=0.958492 - d_fake_acc=0.966116
+[GAN] Epoca 40/60 - d_loss=0.398176 - g_loss=2.964437 - d_real_acc=0.947903 - d_fake_acc=0.961457
+[GAN] Epoca 41/60 - d_loss=0.519030 - g_loss=2.738449 - d_real_acc=0.916561 - d_fake_acc=0.932232
+[GAN] Epoca 42/60 - d_loss=0.523269 - g_loss=2.825220 - d_real_acc=0.901737 - d_fake_acc=0.926302
+[GAN] Epoca 43/60 - d_loss=0.504600 - g_loss=2.689303 - d_real_acc=0.925455 - d_fake_acc=0.915714
+[GAN] Epoca 44/60 - d_loss=0.422657 - g_loss=2.729148 - d_real_acc=0.940703 - d_fake_acc=0.961881
+[GAN] Epoca 45/60 - d_loss=0.496349 - g_loss=2.711192 - d_real_acc=0.914019 - d_fake_acc=0.930961
+[GAN] Epoca 46/60 - d_loss=0.540444 - g_loss=2.532596 - d_real_acc=0.912749 - d_fake_acc=0.918255
+[GAN] Epoca 47/60 - d_loss=0.558342 - g_loss=2.712492 - d_real_acc=0.910208 - d_fake_acc=0.931809
+[GAN] Epoca 48/60 - d_loss=0.438695 - g_loss=2.747414 - d_real_acc=0.952139 - d_fake_acc=0.960186
+[GAN] Epoca 49/60 - d_loss=0.668997 - g_loss=2.639043 - d_real_acc=0.888183 - d_fake_acc=0.875053
+[GAN] Epoca 50/60 - d_loss=0.493827 - g_loss=2.585252 - d_real_acc=0.944091 - d_fake_acc=0.942821
+[GAN] Epoca 51/60 - d_loss=0.466991 - g_loss=2.724876 - d_real_acc=0.935620 - d_fake_acc=0.949174
+[GAN] Epoca 52/60 - d_loss=0.461614 - g_loss=2.792247 - d_real_acc=0.949598 - d_fake_acc=0.929691
+[GAN] Epoca 53/60 - d_loss=0.520097 - g_loss=2.659497 - d_real_acc=0.911055 - d_fake_acc=0.929267
+[GAN] Epoca 54/60 - d_loss=0.492536 - g_loss=2.703985 - d_real_acc=0.933926 - d_fake_acc=0.925032
+[GAN] Epoca 55/60 - d_loss=0.477417 - g_loss=2.636669 - d_real_acc=0.930538 - d_fake_acc=0.931809
+[GAN] Epoca 56/60 - d_loss=0.402512 - g_loss=2.704113 - d_real_acc=0.950445 - d_fake_acc=0.967387
+[GAN] Epoca 57/60 - d_loss=0.381259 - g_loss=2.842184 - d_real_acc=0.956374 - d_fake_acc=0.968657
+[GAN] Epoca 58/60 - d_loss=0.565939 - g_loss=2.694086 - d_real_acc=0.908090 - d_fake_acc=0.910631
+[GAN] Epoca 59/60 - d_loss=0.493905 - g_loss=2.723761 - d_real_acc=0.916984 - d_fake_acc=0.925879
+[GAN] Epoca 60/60 - d_loss=0.496162 - g_loss=2.847452 - d_real_acc=0.912749 - d_fake_acc=0.948751
+GAN guardada: outputs/models/gan/senior
+[GAN] Epoca 1/60 - d_loss=1.338016 - g_loss=0.729726 - d_real_acc=0.690073 - d_fake_acc=0.748184
+[GAN] Epoca 2/60 - d_loss=1.136463 - g_loss=0.869282 - d_real_acc=0.831719 - d_fake_acc=1.000000
+[GAN] Epoca 3/60 - d_loss=0.972814 - g_loss=1.018502 - d_real_acc=0.880145 - d_fake_acc=1.000000
+[GAN] Epoca 4/60 - d_loss=0.943698 - g_loss=1.110181 - d_real_acc=0.851090 - d_fake_acc=0.974576
+[GAN] Epoca 5/60 - d_loss=0.766010 - g_loss=1.251211 - d_real_acc=0.981840 - d_fake_acc=1.000000
+[GAN] Epoca 6/60 - d_loss=0.941752 - g_loss=1.236776 - d_real_acc=0.858354 - d_fake_acc=0.917676
+[GAN] Epoca 7/60 - d_loss=0.652562 - g_loss=1.460784 - d_real_acc=0.955206 - d_fake_acc=0.998789
+[GAN] Epoca 8/60 - d_loss=0.548159 - g_loss=1.573459 - d_real_acc=0.989104 - d_fake_acc=1.000000
+[GAN] Epoca 9/60 - d_loss=0.481299 - g_loss=1.688318 - d_real_acc=0.992736 - d_fake_acc=1.000000
+[GAN] Epoca 10/60 - d_loss=0.467680 - g_loss=1.782904 - d_real_acc=0.989104 - d_fake_acc=1.000000
+[GAN] Epoca 11/60 - d_loss=0.379435 - g_loss=1.972578 - d_real_acc=0.992736 - d_fake_acc=1.000000
+[GAN] Epoca 12/60 - d_loss=0.486779 - g_loss=1.910574 - d_real_acc=0.944310 - d_fake_acc=0.987893
+[GAN] Epoca 13/60 - d_loss=0.665544 - g_loss=1.771886 - d_real_acc=0.921308 - d_fake_acc=0.905569
+[GAN] Epoca 14/60 - d_loss=0.846883 - g_loss=1.721116 - d_real_acc=0.768765 - d_fake_acc=0.875303
+[GAN] Epoca 15/60 - d_loss=0.445873 - g_loss=1.912290 - d_real_acc=0.993947 - d_fake_acc=1.000000
+[GAN] Epoca 16/60 - d_loss=0.542120 - g_loss=1.914895 - d_real_acc=0.957627 - d_fake_acc=0.974576
+[GAN] Epoca 17/60 - d_loss=0.504604 - g_loss=2.016627 - d_real_acc=0.960048 - d_fake_acc=0.996368
+[GAN] Epoca 18/60 - d_loss=0.488145 - g_loss=2.049023 - d_real_acc=0.949153 - d_fake_acc=0.989104
+[GAN] Epoca 19/60 - d_loss=0.674678 - g_loss=1.854589 - d_real_acc=0.855932 - d_fake_acc=0.923729
+[GAN] Epoca 20/60 - d_loss=0.594799 - g_loss=1.972609 - d_real_acc=0.918886 - d_fake_acc=0.975787
+[GAN] Epoca 21/60 - d_loss=0.600636 - g_loss=2.031472 - d_real_acc=0.884988 - d_fake_acc=0.937046
+[GAN] Epoca 22/60 - d_loss=0.416815 - g_loss=2.162750 - d_real_acc=0.991525 - d_fake_acc=0.997579
+[GAN] Epoca 23/60 - d_loss=0.362185 - g_loss=2.263511 - d_real_acc=0.985472 - d_fake_acc=1.000000
+[GAN] Epoca 24/60 - d_loss=0.449483 - g_loss=2.186975 - d_real_acc=0.955206 - d_fake_acc=0.991525
+[GAN] Epoca 25/60 - d_loss=0.470044 - g_loss=2.262586 - d_real_acc=0.950363 - d_fake_acc=0.995157
+[GAN] Epoca 26/60 - d_loss=0.464222 - g_loss=2.351814 - d_real_acc=0.950363 - d_fake_acc=0.981840
+[GAN] Epoca 27/60 - d_loss=0.510300 - g_loss=2.212888 - d_real_acc=0.906780 - d_fake_acc=0.929782
+[GAN] Epoca 28/60 - d_loss=0.327227 - g_loss=2.193468 - d_real_acc=0.991525 - d_fake_acc=0.996368
+[GAN] Epoca 29/60 - d_loss=0.275913 - g_loss=2.516949 - d_real_acc=0.997579 - d_fake_acc=1.000000
+[GAN] Epoca 30/60 - d_loss=0.632917 - g_loss=2.266737 - d_real_acc=0.835351 - d_fake_acc=0.943099
+[GAN] Epoca 31/60 - d_loss=0.480121 - g_loss=2.263541 - d_real_acc=0.921308 - d_fake_acc=0.973366
+[GAN] Epoca 32/60 - d_loss=0.430026 - g_loss=2.275933 - d_real_acc=0.958838 - d_fake_acc=0.937046
+[GAN] Epoca 33/60 - d_loss=0.365040 - g_loss=2.240884 - d_real_acc=0.964891 - d_fake_acc=0.979419
+[GAN] Epoca 34/60 - d_loss=0.413390 - g_loss=2.491235 - d_real_acc=0.945521 - d_fake_acc=0.989104
+[GAN] Epoca 35/60 - d_loss=0.486077 - g_loss=2.380808 - d_real_acc=0.894673 - d_fake_acc=0.939467
+[GAN] Epoca 36/60 - d_loss=0.383291 - g_loss=2.516581 - d_real_acc=0.966102 - d_fake_acc=0.986683
+[GAN] Epoca 37/60 - d_loss=0.374639 - g_loss=2.555105 - d_real_acc=0.940678 - d_fake_acc=0.990315
+[GAN] Epoca 38/60 - d_loss=0.379130 - g_loss=2.393438 - d_real_acc=0.953995 - d_fake_acc=0.987893
+[GAN] Epoca 39/60 - d_loss=0.366385 - g_loss=2.556235 - d_real_acc=0.981840 - d_fake_acc=0.983051
+[GAN] Epoca 40/60 - d_loss=0.253404 - g_loss=2.586232 - d_real_acc=0.997579 - d_fake_acc=0.996368
+[GAN] Epoca 41/60 - d_loss=0.312711 - g_loss=2.614364 - d_real_acc=0.992736 - d_fake_acc=0.995157
+[GAN] Epoca 42/60 - d_loss=0.790262 - g_loss=2.496915 - d_real_acc=0.824455 - d_fake_acc=0.876513
+[GAN] Epoca 43/60 - d_loss=0.563970 - g_loss=2.301416 - d_real_acc=0.945521 - d_fake_acc=0.957627
+[GAN] Epoca 44/60 - d_loss=0.485636 - g_loss=2.541633 - d_real_acc=0.909201 - d_fake_acc=0.966102
+[GAN] Epoca 45/60 - d_loss=0.429548 - g_loss=2.254747 - d_real_acc=0.952785 - d_fake_acc=0.972155
+[GAN] Epoca 46/60 - d_loss=0.443573 - g_loss=2.451074 - d_real_acc=0.929782 - d_fake_acc=0.955206
+[GAN] Epoca 47/60 - d_loss=0.477220 - g_loss=2.435820 - d_real_acc=0.916465 - d_fake_acc=0.973366
+[GAN] Epoca 48/60 - d_loss=0.564106 - g_loss=2.402525 - d_real_acc=0.909201 - d_fake_acc=0.927361
+[GAN] Epoca 49/60 - d_loss=0.496119 - g_loss=2.166649 - d_real_acc=0.953995 - d_fake_acc=0.950363
+[GAN] Epoca 50/60 - d_loss=0.535232 - g_loss=2.589970 - d_real_acc=0.933414 - d_fake_acc=0.918886
+[GAN] Epoca 51/60 - d_loss=0.389737 - g_loss=2.511210 - d_real_acc=0.923729 - d_fake_acc=0.986683
+[GAN] Epoca 52/60 - d_loss=0.637743 - g_loss=2.171238 - d_real_acc=0.898305 - d_fake_acc=0.905569
+[GAN] Epoca 53/60 - d_loss=0.468306 - g_loss=2.285660 - d_real_acc=0.979419 - d_fake_acc=0.927361
+[GAN] Epoca 54/60 - d_loss=0.612023 - g_loss=2.354563 - d_real_acc=0.859564 - d_fake_acc=0.914044
+[GAN] Epoca 55/60 - d_loss=0.883720 - g_loss=2.158350 - d_real_acc=0.868039 - d_fake_acc=0.876513
+[GAN] Epoca 56/60 - d_loss=0.631188 - g_loss=2.252707 - d_real_acc=0.905569 - d_fake_acc=0.955206
+[GAN] Epoca 57/60 - d_loss=0.509473 - g_loss=2.306144 - d_real_acc=0.962470 - d_fake_acc=0.946731
+[GAN] Epoca 58/60 - d_loss=0.643000 - g_loss=2.282687 - d_real_acc=0.868039 - d_fake_acc=0.912833
+[GAN] Epoca 59/60 - d_loss=0.439677 - g_loss=2.544500 - d_real_acc=0.961259 - d_fake_acc=0.956416
+[GAN] Epoca 60/60 - d_loss=0.434992 - g_loss=2.577038 - d_real_acc=0.979419 - d_fake_acc=0.963680
+GAN guardada: outputs/models/gan/teen
+[GAN] Epoca 1/60 - d_loss=0.887557 - g_loss=1.197082 - d_real_acc=0.880163 - d_fake_acc=0.980027
+[GAN] Epoca 2/60 - d_loss=0.650740 - g_loss=1.704895 - d_real_acc=0.921196 - d_fake_acc=0.953261
+[GAN] Epoca 3/60 - d_loss=0.678556 - g_loss=1.898138 - d_real_acc=0.893614 - d_fake_acc=0.932473
+[GAN] Epoca 4/60 - d_loss=0.398086 - g_loss=2.344625 - d_real_acc=0.968071 - d_fake_acc=0.979755
+[GAN] Epoca 5/60 - d_loss=0.482287 - g_loss=2.384410 - d_real_acc=0.937364 - d_fake_acc=0.963179
+[GAN] Epoca 6/60 - d_loss=0.499032 - g_loss=2.420122 - d_real_acc=0.918750 - d_fake_acc=0.944293
+[GAN] Epoca 7/60 - d_loss=0.534581 - g_loss=2.505392 - d_real_acc=0.927038 - d_fake_acc=0.947826
+[GAN] Epoca 8/60 - d_loss=0.523278 - g_loss=2.421456 - d_real_acc=0.920245 - d_fake_acc=0.940897
+[GAN] Epoca 9/60 - d_loss=0.620023 - g_loss=2.327158 - d_real_acc=0.893750 - d_fake_acc=0.911821
+[GAN] Epoca 10/60 - d_loss=0.534470 - g_loss=2.454485 - d_real_acc=0.918886 - d_fake_acc=0.949321
+[GAN] Epoca 11/60 - d_loss=0.539855 - g_loss=2.446086 - d_real_acc=0.912364 - d_fake_acc=0.922147
+[GAN] Epoca 12/60 - d_loss=0.462562 - g_loss=2.615507 - d_real_acc=0.939946 - d_fake_acc=0.944701
+[GAN] Epoca 13/60 - d_loss=0.515923 - g_loss=2.585760 - d_real_acc=0.916712 - d_fake_acc=0.932745
+[GAN] Epoca 14/60 - d_loss=0.502778 - g_loss=2.628913 - d_real_acc=0.919973 - d_fake_acc=0.916304
+[GAN] Epoca 15/60 - d_loss=0.474139 - g_loss=2.533423 - d_real_acc=0.930299 - d_fake_acc=0.939402
+[GAN] Epoca 16/60 - d_loss=0.474423 - g_loss=2.578969 - d_real_acc=0.929212 - d_fake_acc=0.938587
+[GAN] Epoca 17/60 - d_loss=0.463535 - g_loss=2.701517 - d_real_acc=0.925272 - d_fake_acc=0.936277
+[GAN] Epoca 18/60 - d_loss=0.441938 - g_loss=2.682126 - d_real_acc=0.937636 - d_fake_acc=0.952853
+[GAN] Epoca 19/60 - d_loss=0.501776 - g_loss=2.604489 - d_real_acc=0.922962 - d_fake_acc=0.924864
+[GAN] Epoca 20/60 - d_loss=0.459931 - g_loss=2.671108 - d_real_acc=0.922147 - d_fake_acc=0.937500
+[GAN] Epoca 21/60 - d_loss=0.454080 - g_loss=2.740575 - d_real_acc=0.927446 - d_fake_acc=0.931522
+[GAN] Epoca 22/60 - d_loss=0.496582 - g_loss=2.594764 - d_real_acc=0.921875 - d_fake_acc=0.925951
+[GAN] Epoca 23/60 - d_loss=0.511895 - g_loss=2.570332 - d_real_acc=0.917120 - d_fake_acc=0.920788
+[GAN] Epoca 24/60 - d_loss=0.432235 - g_loss=2.659848 - d_real_acc=0.933152 - d_fake_acc=0.942663
+[GAN] Epoca 25/60 - d_loss=0.474943 - g_loss=2.581147 - d_real_acc=0.929620 - d_fake_acc=0.924864
+[GAN] Epoca 26/60 - d_loss=0.420823 - g_loss=2.646603 - d_real_acc=0.936821 - d_fake_acc=0.945380
+[GAN] Epoca 27/60 - d_loss=0.470648 - g_loss=2.659606 - d_real_acc=0.920924 - d_fake_acc=0.937500
+[GAN] Epoca 28/60 - d_loss=0.428323 - g_loss=2.692052 - d_real_acc=0.939266 - d_fake_acc=0.943478
+[GAN] Epoca 29/60 - d_loss=0.447462 - g_loss=2.722580 - d_real_acc=0.933696 - d_fake_acc=0.924592
+[GAN] Epoca 30/60 - d_loss=0.478048 - g_loss=2.670203 - d_real_acc=0.915082 - d_fake_acc=0.929891
+[GAN] Epoca 31/60 - d_loss=0.358597 - g_loss=2.696281 - d_real_acc=0.957337 - d_fake_acc=0.968207
+[GAN] Epoca 32/60 - d_loss=0.428865 - g_loss=2.748773 - d_real_acc=0.933152 - d_fake_acc=0.936821
+[GAN] Epoca 33/60 - d_loss=0.447309 - g_loss=2.664074 - d_real_acc=0.926223 - d_fake_acc=0.935870
+[GAN] Epoca 34/60 - d_loss=0.406794 - g_loss=2.843780 - d_real_acc=0.935598 - d_fake_acc=0.945380
+[GAN] Epoca 35/60 - d_loss=0.417691 - g_loss=2.753675 - d_real_acc=0.931929 - d_fake_acc=0.941168
+[GAN] Epoca 36/60 - d_loss=0.419304 - g_loss=2.777559 - d_real_acc=0.939402 - d_fake_acc=0.938723
+[GAN] Epoca 37/60 - d_loss=0.352364 - g_loss=2.836014 - d_real_acc=0.955299 - d_fake_acc=0.962500
+[GAN] Epoca 38/60 - d_loss=0.413928 - g_loss=2.811605 - d_real_acc=0.934918 - d_fake_acc=0.931793
+[GAN] Epoca 39/60 - d_loss=0.430917 - g_loss=2.831482 - d_real_acc=0.928397 - d_fake_acc=0.936821
+[GAN] Epoca 40/60 - d_loss=0.412300 - g_loss=2.801627 - d_real_acc=0.941848 - d_fake_acc=0.945652
+[GAN] Epoca 41/60 - d_loss=0.381232 - g_loss=2.850012 - d_real_acc=0.942527 - d_fake_acc=0.947826
+[GAN] Epoca 42/60 - d_loss=0.306455 - g_loss=3.033061 - d_real_acc=0.960734 - d_fake_acc=0.965353
+[GAN] Epoca 43/60 - d_loss=0.464637 - g_loss=2.907374 - d_real_acc=0.907880 - d_fake_acc=0.921332
+[GAN] Epoca 44/60 - d_loss=0.321857 - g_loss=2.866023 - d_real_acc=0.965625 - d_fake_acc=0.959375
+[GAN] Epoca 45/60 - d_loss=0.368568 - g_loss=2.941556 - d_real_acc=0.945380 - d_fake_acc=0.955978
+[GAN] Epoca 46/60 - d_loss=0.295456 - g_loss=2.984348 - d_real_acc=0.973098 - d_fake_acc=0.971196
+[GAN] Epoca 47/60 - d_loss=0.450610 - g_loss=3.026289 - d_real_acc=0.924049 - d_fake_acc=0.921196
+[GAN] Epoca 48/60 - d_loss=0.444638 - g_loss=2.881941 - d_real_acc=0.939266 - d_fake_acc=0.943614
+[GAN] Epoca 49/60 - d_loss=0.350723 - g_loss=2.978267 - d_real_acc=0.946603 - d_fake_acc=0.947011
+[GAN] Epoca 50/60 - d_loss=0.321642 - g_loss=3.038599 - d_real_acc=0.964674 - d_fake_acc=0.957065
+[GAN] Epoca 51/60 - d_loss=0.334705 - g_loss=3.070580 - d_real_acc=0.956386 - d_fake_acc=0.947826
+[GAN] Epoca 52/60 - d_loss=0.390051 - g_loss=3.167148 - d_real_acc=0.929212 - d_fake_acc=0.945652
+[GAN] Epoca 53/60 - d_loss=0.316133 - g_loss=3.099057 - d_real_acc=0.958967 - d_fake_acc=0.958424
+[GAN] Epoca 54/60 - d_loss=0.316567 - g_loss=3.256367 - d_real_acc=0.959103 - d_fake_acc=0.955978
+[GAN] Epoca 55/60 - d_loss=0.334124 - g_loss=3.184058 - d_real_acc=0.946467 - d_fake_acc=0.950543
+[GAN] Epoca 56/60 - d_loss=0.296757 - g_loss=3.166358 - d_real_acc=0.958288 - d_fake_acc=0.968342
+[GAN] Epoca 57/60 - d_loss=0.369932 - g_loss=3.180406 - d_real_acc=0.942391 - d_fake_acc=0.937228
+[GAN] Epoca 58/60 - d_loss=0.260069 - g_loss=3.260654 - d_real_acc=0.972690 - d_fake_acc=0.973641
+[GAN] Epoca 59/60 - d_loss=0.381674 - g_loss=3.213423 - d_real_acc=0.942527 - d_fake_acc=0.945380
+[GAN] Epoca 60/60 - d_loss=0.302595 - g_loss=3.288871 - d_real_acc=0.964402 - d_fake_acc=0.962908
+GAN guardada: outputs/models/gan/young_adult
+Generando imágenes GAN con semilla 42.
+Imágenes GAN registradas: 1500
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/06_train_gan.py --config config/path.yaml
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/07_generate_gan_faces.py --config config/path.yaml --force-generate
+[Multitask] Epoca 1/30 - entrenamiento...
+[Multitask][train] Epoca 1/30 - total_loss=13.400563 - gender_loss=0.659380 - age_loss=12.741183 - gender_accuracy=0.664622 - age_mae=13.230949 - age_rmse=18.022792
+[Multitask] Epoca 1/30 - validacion...
+[Multitask][validation] Epoca 1/30 lote 11/56
+[Multitask][validation] Epoca 1/30 lote 22/56
+[Multitask][validation] Epoca 1/30 lote 33/56
+[Multitask][validation] Epoca 1/30 lote 44/56
+[Multitask][validation] Epoca 1/30 lote 55/56
+[Multitask][validation] Epoca 1/30 lote 56/56
+[Multitask][validation] Epoca 1/30 - total_loss=10.664230 - gender_loss=0.578695 - age_loss=10.085535 - gender_accuracy=0.722363 - age_mae=10.574656 - age_rmse=13.826785
+[Multitask] Mejor modelo actualizado en epoca 1 (val_loss=10.664230).
+[Multitask] Epoca 2/30 - entrenamiento...
+[Multitask][train] Epoca 2/30 - total_loss=10.028532 - gender_loss=0.507961 - age_loss=9.520571 - gender_accuracy=0.752943 - age_mae=10.006103 - age_rmse=13.664813
+[Multitask] Epoca 2/30 - validacion...
+[Multitask][validation] Epoca 2/30 lote 11/56
+[Multitask][validation] Epoca 2/30 lote 22/56
+[Multitask][validation] Epoca 2/30 lote 33/56
+[Multitask][validation] Epoca 2/30 lote 44/56
+[Multitask][validation] Epoca 2/30 lote 55/56
+[Multitask][validation] Epoca 2/30 lote 56/56
+[Multitask][validation] Epoca 2/30 - total_loss=8.922481 - gender_loss=0.494634 - age_loss=8.427847 - gender_accuracy=0.766807 - age_mae=8.913279 - age_rmse=12.194563
+[Multitask] Mejor modelo actualizado en epoca 2 (val_loss=8.922481).
+[Multitask] Epoca 3/30 - entrenamiento...
+[Multitask][train] Epoca 3/30 - total_loss=8.768802 - gender_loss=0.456946 - age_loss=8.311856 - gender_accuracy=0.787818 - age_mae=8.794540 - age_rmse=12.092818
+[Multitask] Epoca 3/30 - validacion...
+[Multitask][validation] Epoca 3/30 lote 11/56
+[Multitask][validation] Epoca 3/30 lote 22/56
+[Multitask][validation] Epoca 3/30 lote 33/56
+[Multitask][validation] Epoca 3/30 lote 44/56
+[Multitask][validation] Epoca 3/30 lote 55/56
+[Multitask][validation] Epoca 3/30 lote 56/56
+[Multitask][validation] Epoca 3/30 - total_loss=8.393602 - gender_loss=0.421553 - age_loss=7.972049 - gender_accuracy=0.804782 - age_mae=8.452637 - age_rmse=11.760654
+[Multitask] Mejor modelo actualizado en epoca 3 (val_loss=8.393602).
+[Multitask] Epoca 4/30 - entrenamiento...
+[Multitask][train] Epoca 4/30 - total_loss=8.072215 - gender_loss=0.436921 - age_loss=7.635294 - gender_accuracy=0.802299 - age_mae=8.115899 - age_rmse=11.189668
+[Multitask] Epoca 4/30 - validacion...
+[Multitask][validation] Epoca 4/30 lote 11/56
+[Multitask][validation] Epoca 4/30 lote 22/56
+[Multitask][validation] Epoca 4/30 lote 33/56
+[Multitask][validation] Epoca 4/30 lote 44/56
+[Multitask][validation] Epoca 4/30 lote 55/56
+[Multitask][validation] Epoca 4/30 lote 56/56
+[Multitask][validation] Epoca 4/30 - total_loss=8.553395 - gender_loss=0.419433 - age_loss=8.133961 - gender_accuracy=0.806751 - age_mae=8.613990 - age_rmse=12.019917
+[Multitask] Epoca 5/30 - entrenamiento...
+[Multitask][train] Epoca 5/30 - total_loss=7.576281 - gender_loss=0.399553 - age_loss=7.176728 - gender_accuracy=0.819930 - age_mae=7.655672 - age_rmse=10.606186
+[Multitask] Epoca 5/30 - validacion...
+[Multitask][validation] Epoca 5/30 lote 11/56
+[Multitask][validation] Epoca 5/30 lote 22/56
+[Multitask][validation] Epoca 5/30 lote 33/56
+[Multitask][validation] Epoca 5/30 lote 44/56
+[Multitask][validation] Epoca 5/30 lote 55/56
+[Multitask][validation] Epoca 5/30 lote 56/56
+[Multitask][validation] Epoca 5/30 - total_loss=9.404106 - gender_loss=0.362760 - age_loss=9.041346 - gender_accuracy=0.842194 - age_mae=9.523923 - age_rmse=13.481609
+[Multitask] Epoca 6/30 - entrenamiento...
+[Multitask][train] Epoca 6/30 - total_loss=7.361366 - gender_loss=0.388972 - age_loss=6.972394 - gender_accuracy=0.831316 - age_mae=7.450672 - age_rmse=10.356098
+[Multitask] Epoca 6/30 - validacion...
+[Multitask][validation] Epoca 6/30 lote 11/56
+[Multitask][validation] Epoca 6/30 lote 22/56
+[Multitask][validation] Epoca 6/30 lote 33/56
+[Multitask][validation] Epoca 6/30 lote 44/56
+[Multitask][validation] Epoca 6/30 lote 55/56
+[Multitask][validation] Epoca 6/30 lote 56/56
+[Multitask][validation] Epoca 6/30 - total_loss=7.379196 - gender_loss=0.381701 - age_loss=6.997495 - gender_accuracy=0.835162 - age_mae=7.475949 - age_rmse=10.455889
+[Multitask] Mejor modelo actualizado en epoca 6 (val_loss=7.379196).
+[Multitask] Epoca 7/30 - entrenamiento...
+[Multitask][train] Epoca 7/30 - total_loss=7.105114 - gender_loss=0.371096 - age_loss=6.734018 - gender_accuracy=0.834632 - age_mae=7.211563 - age_rmse=10.051447
+[Multitask] Epoca 7/30 - validacion...
+[Multitask][validation] Epoca 7/30 lote 11/56
+[Multitask][validation] Epoca 7/30 lote 22/56
+[Multitask][validation] Epoca 7/30 lote 33/56
+[Multitask][validation] Epoca 7/30 lote 44/56
+[Multitask][validation] Epoca 7/30 lote 55/56
+[Multitask][validation] Epoca 7/30 lote 56/56
+[Multitask][validation] Epoca 7/30 - total_loss=7.368100 - gender_loss=0.372566 - age_loss=6.995534 - gender_accuracy=0.832630 - age_mae=7.471822 - age_rmse=10.609176
+[Multitask] Mejor modelo actualizado en epoca 7 (val_loss=7.368100).
+[Multitask] Epoca 8/30 - entrenamiento...
+[Multitask][train] Epoca 8/30 - total_loss=6.837095 - gender_loss=0.368196 - age_loss=6.468900 - gender_accuracy=0.840601 - age_mae=6.946546 - age_rmse=9.653204
+[Multitask] Epoca 8/30 - validacion...
+[Multitask][validation] Epoca 8/30 lote 11/56
+[Multitask][validation] Epoca 8/30 lote 22/56
+[Multitask][validation] Epoca 8/30 lote 33/56
+[Multitask][validation] Epoca 8/30 lote 44/56
+[Multitask][validation] Epoca 8/30 lote 55/56
+[Multitask][validation] Epoca 8/30 lote 56/56
+[Multitask][validation] Epoca 8/30 - total_loss=7.032416 - gender_loss=0.374139 - age_loss=6.658277 - gender_accuracy=0.826723 - age_mae=7.133170 - age_rmse=10.147879
+[Multitask] Mejor modelo actualizado en epoca 8 (val_loss=7.032416).
+[Multitask] Epoca 9/30 - entrenamiento...
+[Multitask][train] Epoca 9/30 - total_loss=6.638760 - gender_loss=0.347805 - age_loss=6.290955 - gender_accuracy=0.848339 - age_mae=6.765803 - age_rmse=9.498300
+[Multitask] Epoca 9/30 - validacion...
+[Multitask][validation] Epoca 9/30 lote 11/56
+[Multitask][validation] Epoca 9/30 lote 22/56
+[Multitask][validation] Epoca 9/30 lote 33/56
+[Multitask][validation] Epoca 9/30 lote 44/56
+[Multitask][validation] Epoca 9/30 lote 55/56
+[Multitask][validation] Epoca 9/30 lote 56/56
+[Multitask][validation] Epoca 9/30 - total_loss=7.122144 - gender_loss=0.404263 - age_loss=6.717881 - gender_accuracy=0.830661 - age_mae=7.196346 - age_rmse=10.016966
+[Multitask] Epoca 10/30 - entrenamiento...
+[Multitask][train] Epoca 10/30 - total_loss=6.494368 - gender_loss=0.342469 - age_loss=6.151899 - gender_accuracy=0.848671 - age_mae=6.626527 - age_rmse=9.223746
+[Multitask] Epoca 10/30 - validacion...
+[Multitask][validation] Epoca 10/30 lote 11/56
+[Multitask][validation] Epoca 10/30 lote 22/56
+[Multitask][validation] Epoca 10/30 lote 33/56
+[Multitask][validation] Epoca 10/30 lote 44/56
+[Multitask][validation] Epoca 10/30 lote 55/56
+[Multitask][validation] Epoca 10/30 lote 56/56
+[Multitask][validation] Epoca 10/30 - total_loss=6.959181 - gender_loss=0.301288 - age_loss=6.657894 - gender_accuracy=0.868073 - age_mae=7.135153 - age_rmse=9.865627
+[Multitask] Mejor modelo actualizado en epoca 10 (val_loss=6.959181).
+[Multitask] Epoca 11/30 - entrenamiento...
+[Multitask][train] Epoca 11/30 - total_loss=6.304197 - gender_loss=0.333049 - age_loss=5.971149 - gender_accuracy=0.853203 - age_mae=6.445279 - age_rmse=9.028869
+[Multitask] Epoca 11/30 - validacion...
+[Multitask][validation] Epoca 11/30 lote 11/56
+[Multitask][validation] Epoca 11/30 lote 22/56
+[Multitask][validation] Epoca 11/30 lote 33/56
+[Multitask][validation] Epoca 11/30 lote 44/56
+[Multitask][validation] Epoca 11/30 lote 55/56
+[Multitask][validation] Epoca 11/30 lote 56/56
+[Multitask][validation] Epoca 11/30 - total_loss=6.614749 - gender_loss=0.331653 - age_loss=6.283096 - gender_accuracy=0.841069 - age_mae=6.757639 - age_rmse=9.508434
+[Multitask] Mejor modelo actualizado en epoca 11 (val_loss=6.614749).
+[Multitask] Epoca 12/30 - entrenamiento...
+[Multitask][train] Epoca 12/30 - total_loss=6.202443 - gender_loss=0.324406 - age_loss=5.878037 - gender_accuracy=0.859614 - age_mae=6.351258 - age_rmse=8.902041
+[Multitask] Epoca 12/30 - validacion...
+[Multitask][validation] Epoca 12/30 lote 11/56
+[Multitask][validation] Epoca 12/30 lote 22/56
+[Multitask][validation] Epoca 12/30 lote 33/56
+[Multitask][validation] Epoca 12/30 lote 44/56
+[Multitask][validation] Epoca 12/30 lote 55/56
+[Multitask][validation] Epoca 12/30 lote 56/56
+[Multitask][validation] Epoca 12/30 - total_loss=6.465210 - gender_loss=0.284374 - age_loss=6.180836 - gender_accuracy=0.880450 - age_mae=6.655165 - age_rmse=9.457469
+[Multitask] Mejor modelo actualizado en epoca 12 (val_loss=6.465210).
+[Multitask] Epoca 13/30 - entrenamiento...
+[Multitask][train] Epoca 13/30 - total_loss=6.106670 - gender_loss=0.313163 - age_loss=5.793508 - gender_accuracy=0.864975 - age_mae=6.267736 - age_rmse=8.781511
+[Multitask] Epoca 13/30 - validacion...
+[Multitask][validation] Epoca 13/30 lote 11/56
+[Multitask][validation] Epoca 13/30 lote 22/56
+[Multitask][validation] Epoca 13/30 lote 33/56
+[Multitask][validation] Epoca 13/30 lote 44/56
+[Multitask][validation] Epoca 13/30 lote 55/56
+[Multitask][validation] Epoca 13/30 lote 56/56
+[Multitask][validation] Epoca 13/30 - total_loss=6.640623 - gender_loss=0.296610 - age_loss=6.344013 - gender_accuracy=0.877918 - age_mae=6.818389 - age_rmse=9.418918
+[Multitask] Epoca 14/30 - entrenamiento...
+[Multitask][train] Epoca 14/30 - total_loss=5.848421 - gender_loss=0.303774 - age_loss=5.544647 - gender_accuracy=0.868568 - age_mae=6.016177 - age_rmse=8.463678
+[Multitask] Epoca 14/30 - validacion...
+[Multitask][validation] Epoca 14/30 lote 11/56
+[Multitask][validation] Epoca 14/30 lote 22/56
+[Multitask][validation] Epoca 14/30 lote 33/56
+[Multitask][validation] Epoca 14/30 lote 44/56
+[Multitask][validation] Epoca 14/30 lote 55/56
+[Multitask][validation] Epoca 14/30 lote 56/56
+[Multitask][validation] Epoca 14/30 - total_loss=6.893811 - gender_loss=0.327127 - age_loss=6.566684 - gender_accuracy=0.853727 - age_mae=7.045450 - age_rmse=9.831068
+[Multitask] Epoca 15/30 - entrenamiento...
+[Multitask][train] Epoca 15/30 - total_loss=5.822224 - gender_loss=0.300949 - age_loss=5.521275 - gender_accuracy=0.871553 - age_mae=5.993990 - age_rmse=8.399491
+[Multitask] Epoca 15/30 - validacion...
+[Multitask][validation] Epoca 15/30 lote 11/56
+[Multitask][validation] Epoca 15/30 lote 22/56
+[Multitask][validation] Epoca 15/30 lote 33/56
+[Multitask][validation] Epoca 15/30 lote 44/56
+[Multitask][validation] Epoca 15/30 lote 55/56
+[Multitask][validation] Epoca 15/30 lote 56/56
+[Multitask][validation] Epoca 15/30 - total_loss=7.326588 - gender_loss=0.343617 - age_loss=6.982971 - gender_accuracy=0.845007 - age_mae=7.455204 - age_rmse=10.808423
+[Multitask] Epoca 16/30 - entrenamiento...
+[Multitask][train] Epoca 16/30 - total_loss=5.683456 - gender_loss=0.293408 - age_loss=5.390048 - gender_accuracy=0.874371 - age_mae=5.861389 - age_rmse=8.271215
+[Multitask] Epoca 16/30 - validacion...
+[Multitask][validation] Epoca 16/30 lote 11/56
+[Multitask][validation] Epoca 16/30 lote 22/56
+[Multitask][validation] Epoca 16/30 lote 33/56
+[Multitask][validation] Epoca 16/30 lote 44/56
+[Multitask][validation] Epoca 16/30 lote 55/56
+[Multitask][validation] Epoca 16/30 lote 56/56
+[Multitask][validation] Epoca 16/30 - total_loss=6.390032 - gender_loss=0.295630 - age_loss=6.094402 - gender_accuracy=0.870605 - age_mae=6.565155 - age_rmse=9.383625
+[Multitask] Mejor modelo actualizado en epoca 16 (val_loss=6.390032).
+[Multitask] Epoca 17/30 - entrenamiento...
+[Multitask][train] Epoca 17/30 - total_loss=5.607093 - gender_loss=0.291402 - age_loss=5.315691 - gender_accuracy=0.874040 - age_mae=5.786607 - age_rmse=8.149167
+[Multitask] Epoca 17/30 - validacion...
+[Multitask][validation] Epoca 17/30 lote 11/56
+[Multitask][validation] Epoca 17/30 lote 22/56
+[Multitask][validation] Epoca 17/30 lote 33/56
+[Multitask][validation] Epoca 17/30 lote 44/56
+[Multitask][validation] Epoca 17/30 lote 55/56
+[Multitask][validation] Epoca 17/30 lote 56/56
+[Multitask][validation] Epoca 17/30 - total_loss=6.476021 - gender_loss=0.273436 - age_loss=6.202585 - gender_accuracy=0.888326 - age_mae=6.681709 - age_rmse=9.265152
+[Multitask] Epoca 18/30 - entrenamiento...
+[Multitask][train] Epoca 18/30 - total_loss=5.516190 - gender_loss=0.285035 - age_loss=5.231155 - gender_accuracy=0.878019 - age_mae=5.701871 - age_rmse=8.085450
+[Multitask] Epoca 18/30 - validacion...
+[Multitask][validation] Epoca 18/30 lote 11/56
+[Multitask][validation] Epoca 18/30 lote 22/56
+[Multitask][validation] Epoca 18/30 lote 33/56
+[Multitask][validation] Epoca 18/30 lote 44/56
+[Multitask][validation] Epoca 18/30 lote 55/56
+[Multitask][validation] Epoca 18/30 lote 56/56
+[Multitask][validation] Epoca 18/30 - total_loss=7.033916 - gender_loss=0.279936 - age_loss=6.753980 - gender_accuracy=0.887482 - age_mae=7.226176 - age_rmse=10.402697
+[Multitask] Epoca 19/30 - entrenamiento...
+[Multitask][train] Epoca 19/30 - total_loss=5.423889 - gender_loss=0.282572 - age_loss=5.141317 - gender_accuracy=0.881280 - age_mae=5.611738 - age_rmse=7.933647
+[Multitask] Epoca 19/30 - validacion...
+[Multitask][validation] Epoca 19/30 lote 11/56
+[Multitask][validation] Epoca 19/30 lote 22/56
+[Multitask][validation] Epoca 19/30 lote 33/56
+[Multitask][validation] Epoca 19/30 lote 44/56
+[Multitask][validation] Epoca 19/30 lote 55/56
+[Multitask][validation] Epoca 19/30 lote 56/56
+[Multitask][validation] Epoca 19/30 - total_loss=6.269000 - gender_loss=0.276648 - age_loss=5.992352 - gender_accuracy=0.879325 - age_mae=6.462027 - age_rmse=9.335083
+[Multitask] Mejor modelo actualizado en epoca 19 (val_loss=6.269000).
+[Multitask] Epoca 20/30 - entrenamiento...
+[Multitask][train] Epoca 20/30 - total_loss=5.284312 - gender_loss=0.280206 - age_loss=5.004107 - gender_accuracy=0.880562 - age_mae=5.474205 - age_rmse=7.750829
+[Multitask] Epoca 20/30 - validacion...
+[Multitask][validation] Epoca 20/30 lote 11/56
+[Multitask][validation] Epoca 20/30 lote 22/56
+[Multitask][validation] Epoca 20/30 lote 33/56
+[Multitask][validation] Epoca 20/30 lote 44/56
+[Multitask][validation] Epoca 20/30 lote 55/56
+[Multitask][validation] Epoca 20/30 lote 56/56
+[Multitask][validation] Epoca 20/30 - total_loss=6.321268 - gender_loss=0.267650 - age_loss=6.053618 - gender_accuracy=0.887482 - age_mae=6.523722 - age_rmse=9.369063
+[Multitask] Epoca 21/30 - entrenamiento...
+[Multitask][train] Epoca 21/30 - total_loss=5.166118 - gender_loss=0.271186 - age_loss=4.894932 - gender_accuracy=0.886310 - age_mae=5.363862 - age_rmse=7.595415
+[Multitask] Epoca 21/30 - validacion...
+[Multitask][validation] Epoca 21/30 lote 11/56
+[Multitask][validation] Epoca 21/30 lote 22/56
+[Multitask][validation] Epoca 21/30 lote 33/56
+[Multitask][validation] Epoca 21/30 lote 44/56
+[Multitask][validation] Epoca 21/30 lote 55/56
+[Multitask][validation] Epoca 21/30 lote 56/56
+[Multitask][validation] Epoca 21/30 - total_loss=6.250951 - gender_loss=0.299585 - age_loss=5.951367 - gender_accuracy=0.868073 - age_mae=6.420153 - age_rmse=9.184080
+[Multitask] Mejor modelo actualizado en epoca 21 (val_loss=6.250951).
+[Multitask] Epoca 22/30 - entrenamiento...
+[Multitask][train] Epoca 22/30 - total_loss=5.118580 - gender_loss=0.273382 - age_loss=4.845198 - gender_accuracy=0.887581 - age_mae=5.314213 - age_rmse=7.503545
+[Multitask] Epoca 22/30 - validacion...
+[Multitask][validation] Epoca 22/30 lote 11/56
+[Multitask][validation] Epoca 22/30 lote 22/56
+[Multitask][validation] Epoca 22/30 lote 33/56
+[Multitask][validation] Epoca 22/30 lote 44/56
+[Multitask][validation] Epoca 22/30 lote 55/56
+[Multitask][validation] Epoca 22/30 lote 56/56
+[Multitask][validation] Epoca 22/30 - total_loss=6.298801 - gender_loss=0.284625 - age_loss=6.014175 - gender_accuracy=0.868354 - age_mae=6.486368 - age_rmse=9.313951
+[Multitask] Epoca 23/30 - entrenamiento...
+[Multitask][train] Epoca 23/30 - total_loss=5.005726 - gender_loss=0.263419 - age_loss=4.742307 - gender_accuracy=0.888907 - age_mae=5.210860 - age_rmse=7.402293
+[Multitask] Epoca 23/30 - validacion...
+[Multitask][validation] Epoca 23/30 lote 11/56
+[Multitask][validation] Epoca 23/30 lote 22/56
+[Multitask][validation] Epoca 23/30 lote 33/56
+[Multitask][validation] Epoca 23/30 lote 44/56
+[Multitask][validation] Epoca 23/30 lote 55/56
+[Multitask][validation] Epoca 23/30 lote 56/56
+[Multitask][validation] Epoca 23/30 - total_loss=6.296824 - gender_loss=0.292686 - age_loss=6.004138 - gender_accuracy=0.891702 - age_mae=6.478300 - age_rmse=9.073560
+[Multitask] Epoca 24/30 - entrenamiento...
+[Multitask][train] Epoca 24/30 - total_loss=4.950524 - gender_loss=0.261295 - age_loss=4.689229 - gender_accuracy=0.890289 - age_mae=5.156558 - age_rmse=7.300055
+[Multitask] Epoca 24/30 - validacion...
+[Multitask][validation] Epoca 24/30 lote 11/56
+[Multitask][validation] Epoca 24/30 lote 22/56
+[Multitask][validation] Epoca 24/30 lote 33/56
+[Multitask][validation] Epoca 24/30 lote 44/56
+[Multitask][validation] Epoca 24/30 lote 55/56
+[Multitask][validation] Epoca 24/30 lote 56/56
+[Multitask][validation] Epoca 24/30 - total_loss=6.714582 - gender_loss=0.270011 - age_loss=6.444572 - gender_accuracy=0.889451 - age_mae=6.920868 - age_rmse=9.461528
+[Multitask] Epoca 25/30 - entrenamiento...
+[Multitask][train] Epoca 25/30 - total_loss=5.002455 - gender_loss=0.258295 - age_loss=4.744160 - gender_accuracy=0.889792 - age_mae=5.211765 - age_rmse=7.387684
+[Multitask] Epoca 25/30 - validacion...
+[Multitask][validation] Epoca 25/30 lote 11/56
+[Multitask][validation] Epoca 25/30 lote 22/56
+[Multitask][validation] Epoca 25/30 lote 33/56
+[Multitask][validation] Epoca 25/30 lote 44/56
+[Multitask][validation] Epoca 25/30 lote 55/56
+[Multitask][validation] Epoca 25/30 lote 56/56
+[Multitask][validation] Epoca 25/30 - total_loss=6.883280 - gender_loss=0.264606 - age_loss=6.618674 - gender_accuracy=0.891702 - age_mae=7.091172 - age_rmse=10.223935
+[Multitask] Epoca 26/30 - entrenamiento...
+[Multitask][train] Epoca 26/30 - total_loss=4.793727 - gender_loss=0.251079 - age_loss=4.542647 - gender_accuracy=0.892500 - age_mae=5.009914 - age_rmse=7.121161
+[Multitask] Epoca 26/30 - validacion...
+[Multitask][validation] Epoca 26/30 lote 11/56
+[Multitask][validation] Epoca 26/30 lote 22/56
+[Multitask][validation] Epoca 26/30 lote 33/56
+[Multitask][validation] Epoca 26/30 lote 44/56
+[Multitask][validation] Epoca 26/30 lote 55/56
+[Multitask][validation] Epoca 26/30 lote 56/56
+[Multitask][validation] Epoca 26/30 - total_loss=6.189014 - gender_loss=0.280947 - age_loss=5.908067 - gender_accuracy=0.883544 - age_mae=6.382635 - age_rmse=9.010621
+[Multitask] Mejor modelo actualizado en epoca 26 (val_loss=6.189014).
+[Multitask] Epoca 27/30 - entrenamiento...
+[Multitask][train] Epoca 27/30 - total_loss=4.686995 - gender_loss=0.247009 - age_loss=4.439986 - gender_accuracy=0.895595 - age_mae=4.905253 - age_rmse=6.973881
+[Multitask] Epoca 27/30 - validacion...
+[Multitask][validation] Epoca 27/30 lote 11/56
+[Multitask][validation] Epoca 27/30 lote 22/56
+[Multitask][validation] Epoca 27/30 lote 33/56
+[Multitask][validation] Epoca 27/30 lote 44/56
+[Multitask][validation] Epoca 27/30 lote 55/56
+[Multitask][validation] Epoca 27/30 lote 56/56
+[Multitask][validation] Epoca 27/30 - total_loss=6.551292 - gender_loss=0.266013 - age_loss=6.285279 - gender_accuracy=0.884107 - age_mae=6.760859 - age_rmse=9.626216
+[Multitask] Epoca 28/30 - entrenamiento...
+[Multitask][train] Epoca 28/30 - total_loss=4.716930 - gender_loss=0.257443 - age_loss=4.459487 - gender_accuracy=0.890897 - age_mae=4.925760 - age_rmse=6.988817
+[Multitask] Epoca 28/30 - validacion...
+[Multitask][validation] Epoca 28/30 lote 11/56
+[Multitask][validation] Epoca 28/30 lote 22/56
+[Multitask][validation] Epoca 28/30 lote 33/56
+[Multitask][validation] Epoca 28/30 lote 44/56
+[Multitask][validation] Epoca 28/30 lote 55/56
+[Multitask][validation] Epoca 28/30 lote 56/56
+[Multitask][validation] Epoca 28/30 - total_loss=6.623197 - gender_loss=0.262885 - age_loss=6.360313 - gender_accuracy=0.891702 - age_mae=6.835080 - age_rmse=9.367142
+[Multitask] Epoca 29/30 - entrenamiento...
+[Multitask][train] Epoca 29/30 - total_loss=4.582699 - gender_loss=0.246395 - age_loss=4.336304 - gender_accuracy=0.898524 - age_mae=4.801598 - age_rmse=6.809914
+[Multitask] Epoca 29/30 - validacion...
+[Multitask][validation] Epoca 29/30 lote 11/56
+[Multitask][validation] Epoca 29/30 lote 22/56
+[Multitask][validation] Epoca 29/30 lote 33/56
+[Multitask][validation] Epoca 29/30 lote 44/56
+[Multitask][validation] Epoca 29/30 lote 55/56
+[Multitask][validation] Epoca 29/30 lote 56/56
+[Multitask][validation] Epoca 29/30 - total_loss=6.324073 - gender_loss=0.258662 - age_loss=6.065412 - gender_accuracy=0.893952 - age_mae=6.540558 - age_rmse=9.135127
+[Multitask] Epoca 30/30 - entrenamiento...
+[Multitask][train] Epoca 30/30 - total_loss=4.494336 - gender_loss=0.239990 - age_loss=4.254346 - gender_accuracy=0.900238 - age_mae=4.717918 - age_rmse=6.710394
+[Multitask] Epoca 30/30 - validacion...
+[Multitask][validation] Epoca 30/30 lote 11/56
+[Multitask][validation] Epoca 30/30 lote 22/56
+[Multitask][validation] Epoca 30/30 lote 33/56
+[Multitask][validation] Epoca 30/30 lote 44/56
+[Multitask][validation] Epoca 30/30 lote 55/56
+[Multitask][validation] Epoca 30/30 lote 56/56
+[Multitask][validation] Epoca 30/30 - total_loss=6.137385 - gender_loss=0.278857 - age_loss=5.858528 - gender_accuracy=0.880731 - age_mae=6.330427 - age_rmse=9.057893
+[Multitask] Mejor modelo actualizado en epoca 30 (val_loss=6.137385).
+Experimento E04_real_gan entrenado con 30 épocas.
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/08_train_multitask.py --config config/path.yaml --defaults config/default.yaml --experiments config/experiments.yaml --experiment E04_real_gan
+Evaluado E04_real_gan: {'gender_accuracy': 0.8763002530222097, 'gender_precision': 0.8823756821428249, 'gender_recall': 0.8763002530222097, 'gender_f1': 0.8753726811438808, 'age_mae': 6.174165316669667, 'age_rmse': 8.67073052318416}
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/09_evaluate_experiments.py --config config/path.yaml --defaults config/default.yaml --experiments config/experiments.yaml --experiment E04_real_gan

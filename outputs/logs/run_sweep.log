@@ -1,0 +1,1596 @@
+[Multitask] Epoca 1/30 - entrenamiento...
+[Multitask][train] Epoca 1/30 - total_loss=6.882798 - gender_loss=0.592088 - age_loss=12.581419 - gender_accuracy=0.720063 - age_mae=13.072071 - age_rmse=17.542723
+[Multitask] Epoca 1/30 - validacion...
+[Multitask][validation] Epoca 1/30 lote 11/56
+[Multitask][validation] Epoca 1/30 lote 22/56
+[Multitask][validation] Epoca 1/30 lote 33/56
+[Multitask][validation] Epoca 1/30 lote 44/56
+[Multitask][validation] Epoca 1/30 lote 55/56
+[Multitask][validation] Epoca 1/30 lote 56/56
+[Multitask][validation] Epoca 1/30 - total_loss=5.917068 - gender_loss=0.445327 - age_loss=10.943483 - gender_accuracy=0.791561 - age_mae=11.431851 - age_rmse=14.623459
+[Multitask] Mejor modelo actualizado en epoca 1 (val_loss=5.917068).
+[Multitask] Epoca 2/30 - entrenamiento...
+[Multitask][train] Epoca 2/30 - total_loss=5.066289 - gender_loss=0.431715 - age_loss=9.269149 - gender_accuracy=0.802447 - age_mae=9.754132 - age_rmse=13.278705
+[Multitask] Epoca 2/30 - validacion...
+[Multitask][validation] Epoca 2/30 lote 11/56
+[Multitask][validation] Epoca 2/30 lote 22/56
+[Multitask][validation] Epoca 2/30 lote 33/56
+[Multitask][validation] Epoca 2/30 lote 44/56
+[Multitask][validation] Epoca 2/30 lote 55/56
+[Multitask][validation] Epoca 2/30 lote 56/56
+[Multitask][validation] Epoca 2/30 - total_loss=5.111173 - gender_loss=0.401602 - age_loss=9.419141 - gender_accuracy=0.822222 - age_mae=9.901606 - age_rmse=14.169050
+[Multitask] Mejor modelo actualizado en epoca 2 (val_loss=5.111173).
+[Multitask] Epoca 3/30 - entrenamiento...
+[Multitask][train] Epoca 3/30 - total_loss=4.516394 - gender_loss=0.382589 - age_loss=8.267609 - gender_accuracy=0.826855 - age_mae=8.749603 - age_rmse=12.046830
+[Multitask] Epoca 3/30 - validacion...
+[Multitask][validation] Epoca 3/30 lote 11/56
+[Multitask][validation] Epoca 3/30 lote 22/56
+[Multitask][validation] Epoca 3/30 lote 33/56
+[Multitask][validation] Epoca 3/30 lote 44/56
+[Multitask][validation] Epoca 3/30 lote 55/56
+[Multitask][validation] Epoca 3/30 lote 56/56
+[Multitask][validation] Epoca 3/30 - total_loss=4.550505 - gender_loss=0.353547 - age_loss=8.393917 - gender_accuracy=0.841632 - age_mae=8.877132 - age_rmse=12.247055
+[Multitask] Mejor modelo actualizado en epoca 3 (val_loss=4.550505).
+[Multitask] Epoca 4/30 - entrenamiento...
+[Multitask][train] Epoca 4/30 - total_loss=4.172414 - gender_loss=0.350385 - age_loss=7.644059 - gender_accuracy=0.844272 - age_mae=8.124373 - age_rmse=11.220582
+[Multitask] Epoca 4/30 - validacion...
+[Multitask][validation] Epoca 4/30 lote 11/56
+[Multitask][validation] Epoca 4/30 lote 22/56
+[Multitask][validation] Epoca 4/30 lote 33/56
+[Multitask][validation] Epoca 4/30 lote 44/56
+[Multitask][validation] Epoca 4/30 lote 55/56
+[Multitask][validation] Epoca 4/30 lote 56/56
+[Multitask][validation] Epoca 4/30 - total_loss=4.048015 - gender_loss=0.319869 - age_loss=7.456292 - gender_accuracy=0.857947 - age_mae=7.937253 - age_rmse=10.994638
+[Multitask] Mejor modelo actualizado en epoca 4 (val_loss=4.048015).
+[Multitask] Epoca 5/30 - entrenamiento...
+[Multitask][train] Epoca 5/30 - total_loss=3.971149 - gender_loss=0.328927 - age_loss=7.284445 - gender_accuracy=0.854577 - age_mae=7.763787 - age_rmse=10.778273
+[Multitask] Epoca 5/30 - validacion...
+[Multitask][validation] Epoca 5/30 lote 11/56
+[Multitask][validation] Epoca 5/30 lote 22/56
+[Multitask][validation] Epoca 5/30 lote 33/56
+[Multitask][validation] Epoca 5/30 lote 44/56
+[Multitask][validation] Epoca 5/30 lote 55/56
+[Multitask][validation] Epoca 5/30 lote 56/56
+[Multitask][validation] Epoca 5/30 - total_loss=3.922115 - gender_loss=0.301281 - age_loss=7.241669 - gender_accuracy=0.871730 - age_mae=7.722272 - age_rmse=10.928728
+[Multitask] Mejor modelo actualizado en epoca 5 (val_loss=3.922115).
+[Multitask] Epoca 6/30 - entrenamiento...
+[Multitask][train] Epoca 6/30 - total_loss=3.810863 - gender_loss=0.309339 - age_loss=7.003049 - gender_accuracy=0.860664 - age_mae=7.482022 - age_rmse=10.380722
+[Multitask] Epoca 6/30 - validacion...
+[Multitask][validation] Epoca 6/30 lote 11/56
+[Multitask][validation] Epoca 6/30 lote 22/56
+[Multitask][validation] Epoca 6/30 lote 33/56
+[Multitask][validation] Epoca 6/30 lote 44/56
+[Multitask][validation] Epoca 6/30 lote 55/56
+[Multitask][validation] Epoca 6/30 lote 56/56
+[Multitask][validation] Epoca 6/30 - total_loss=3.688085 - gender_loss=0.299672 - age_loss=6.776824 - gender_accuracy=0.868636 - age_mae=7.253385 - age_rmse=10.272188
+[Multitask] Mejor modelo actualizado en epoca 6 (val_loss=3.688085).
+[Multitask] Epoca 7/30 - entrenamiento...
+[Multitask][train] Epoca 7/30 - total_loss=3.625625 - gender_loss=0.296112 - age_loss=6.659025 - gender_accuracy=0.866148 - age_mae=7.135795 - age_rmse=9.951749
+[Multitask] Epoca 7/30 - validacion...
+[Multitask][validation] Epoca 7/30 lote 11/56
+[Multitask][validation] Epoca 7/30 lote 22/56
+[Multitask][validation] Epoca 7/30 lote 33/56
+[Multitask][validation] Epoca 7/30 lote 44/56
+[Multitask][validation] Epoca 7/30 lote 55/56
+[Multitask][validation] Epoca 7/30 lote 56/56
+[Multitask][validation] Epoca 7/30 - total_loss=3.815916 - gender_loss=0.315647 - age_loss=7.000538 - gender_accuracy=0.866667 - age_mae=7.476351 - age_rmse=10.796376
+[Multitask] Epoca 8/30 - entrenamiento...
+[Multitask][train] Epoca 8/30 - total_loss=3.514616 - gender_loss=0.285737 - age_loss=6.457759 - gender_accuracy=0.873802 - age_mae=6.934280 - age_rmse=9.684569
+[Multitask] Epoca 8/30 - validacion...
+[Multitask][validation] Epoca 8/30 lote 11/56
+[Multitask][validation] Epoca 8/30 lote 22/56
+[Multitask][validation] Epoca 8/30 lote 33/56
+[Multitask][validation] Epoca 8/30 lote 44/56
+[Multitask][validation] Epoca 8/30 lote 55/56
+[Multitask][validation] Epoca 8/30 lote 56/56
+[Multitask][validation] Epoca 8/30 - total_loss=3.591875 - gender_loss=0.303482 - age_loss=6.576786 - gender_accuracy=0.871730 - age_mae=7.050090 - age_rmse=9.961656
+[Multitask] Mejor modelo actualizado en epoca 8 (val_loss=3.591875).
+[Multitask] Epoca 9/30 - entrenamiento...
+[Multitask][train] Epoca 9/30 - total_loss=3.400896 - gender_loss=0.280528 - age_loss=6.240737 - gender_accuracy=0.876273 - age_mae=6.715667 - age_rmse=9.400014
+[Multitask] Epoca 9/30 - validacion...
+[Multitask][validation] Epoca 9/30 lote 11/56
+[Multitask][validation] Epoca 9/30 lote 22/56
+[Multitask][validation] Epoca 9/30 lote 33/56
+[Multitask][validation] Epoca 9/30 lote 44/56
+[Multitask][validation] Epoca 9/30 lote 55/56
+[Multitask][validation] Epoca 9/30 lote 56/56
+[Multitask][validation] Epoca 9/30 - total_loss=3.695391 - gender_loss=0.268643 - age_loss=6.853496 - gender_accuracy=0.890577 - age_mae=7.325208 - age_rmse=10.629393
+[Multitask] Epoca 10/30 - entrenamiento...
+[Multitask][train] Epoca 10/30 - total_loss=3.304211 - gender_loss=0.267908 - age_loss=6.072606 - gender_accuracy=0.880552 - age_mae=6.546674 - age_rmse=9.175281
+[Multitask] Epoca 10/30 - validacion...
+[Multitask][validation] Epoca 10/30 lote 11/56
+[Multitask][validation] Epoca 10/30 lote 22/56
+[Multitask][validation] Epoca 10/30 lote 33/56
+[Multitask][validation] Epoca 10/30 lote 44/56
+[Multitask][validation] Epoca 10/30 lote 55/56
+[Multitask][validation] Epoca 10/30 lote 56/56
+[Multitask][validation] Epoca 10/30 - total_loss=3.638356 - gender_loss=0.265684 - age_loss=6.745343 - gender_accuracy=0.884107 - age_mae=7.221552 - age_rmse=9.975879
+[Multitask] Epoca 11/30 - entrenamiento...
+[Multitask][train] Epoca 11/30 - total_loss=3.280060 - gender_loss=0.260169 - age_loss=6.039782 - gender_accuracy=0.882541 - age_mae=6.513366 - age_rmse=9.153852
+[Multitask] Epoca 11/30 - validacion...
+[Multitask][validation] Epoca 11/30 lote 11/56
+[Multitask][validation] Epoca 11/30 lote 22/56
+[Multitask][validation] Epoca 11/30 lote 33/56
+[Multitask][validation] Epoca 11/30 lote 44/56
+[Multitask][validation] Epoca 11/30 lote 55/56
+[Multitask][validation] Epoca 11/30 lote 56/56
+[Multitask][validation] Epoca 11/30 - total_loss=3.521779 - gender_loss=0.259692 - age_loss=6.524174 - gender_accuracy=0.893390 - age_mae=6.999729 - age_rmse=9.999301
+[Multitask] Mejor modelo actualizado en epoca 11 (val_loss=3.521779).
+[Multitask] Epoca 12/30 - entrenamiento...
+[Multitask][train] Epoca 12/30 - total_loss=3.155738 - gender_loss=0.248475 - age_loss=5.814526 - gender_accuracy=0.893329 - age_mae=6.287909 - age_rmse=8.829641
+[Multitask] Epoca 12/30 - validacion...
+[Multitask][validation] Epoca 12/30 lote 11/56
+[Multitask][validation] Epoca 12/30 lote 22/56
+[Multitask][validation] Epoca 12/30 lote 33/56
+[Multitask][validation] Epoca 12/30 lote 44/56
+[Multitask][validation] Epoca 12/30 lote 55/56
+[Multitask][validation] Epoca 12/30 lote 56/56
+[Multitask][validation] Epoca 12/30 - total_loss=3.406788 - gender_loss=0.259339 - age_loss=6.294898 - gender_accuracy=0.894515 - age_mae=6.768880 - age_rmse=9.664005
+[Multitask] Mejor modelo actualizado en epoca 12 (val_loss=3.406788).
+[Multitask] Epoca 13/30 - entrenamiento...
+[Multitask][train] Epoca 13/30 - total_loss=3.149414 - gender_loss=0.245770 - age_loss=5.807287 - gender_accuracy=0.894293 - age_mae=6.279643 - age_rmse=8.828125
+[Multitask] Epoca 13/30 - validacion...
+[Multitask][validation] Epoca 13/30 lote 11/56
+[Multitask][validation] Epoca 13/30 lote 22/56
+[Multitask][validation] Epoca 13/30 lote 33/56
+[Multitask][validation] Epoca 13/30 lote 44/56
+[Multitask][validation] Epoca 13/30 lote 55/56
+[Multitask][validation] Epoca 13/30 lote 56/56
+[Multitask][validation] Epoca 13/30 - total_loss=3.518854 - gender_loss=0.247707 - age_loss=6.542295 - gender_accuracy=0.896765 - age_mae=7.013813 - age_rmse=10.161095
+[Multitask] Epoca 14/30 - entrenamiento...
+[Multitask][train] Epoca 14/30 - total_loss=3.046403 - gender_loss=0.241202 - age_loss=5.610400 - gender_accuracy=0.897607 - age_mae=6.082290 - age_rmse=8.567501
+[Multitask] Epoca 14/30 - validacion...
+[Multitask][validation] Epoca 14/30 lote 11/56
+[Multitask][validation] Epoca 14/30 lote 22/56
+[Multitask][validation] Epoca 14/30 lote 33/56
+[Multitask][validation] Epoca 14/30 lote 44/56
+[Multitask][validation] Epoca 14/30 lote 55/56
+[Multitask][validation] Epoca 14/30 lote 56/56
+[Multitask][validation] Epoca 14/30 - total_loss=3.289743 - gender_loss=0.258995 - age_loss=6.061497 - gender_accuracy=0.892827 - age_mae=6.531456 - age_rmse=9.333198
+[Multitask] Mejor modelo actualizado en epoca 14 (val_loss=3.289743).
+[Multitask] Epoca 15/30 - entrenamiento...
+[Multitask][train] Epoca 15/30 - total_loss=3.008552 - gender_loss=0.236673 - age_loss=5.543757 - gender_accuracy=0.901163 - age_mae=6.014507 - age_rmse=8.484479
+[Multitask] Epoca 15/30 - validacion...
+[Multitask][validation] Epoca 15/30 lote 11/56
+[Multitask][validation] Epoca 15/30 lote 22/56
+[Multitask][validation] Epoca 15/30 lote 33/56
+[Multitask][validation] Epoca 15/30 lote 44/56
+[Multitask][validation] Epoca 15/30 lote 55/56
+[Multitask][validation] Epoca 15/30 lote 56/56
+[Multitask][validation] Epoca 15/30 - total_loss=3.311795 - gender_loss=0.257097 - age_loss=6.109397 - gender_accuracy=0.894233 - age_mae=6.582566 - age_rmse=9.169767
+[Multitask] Epoca 16/30 - entrenamiento...
+[Multitask][train] Epoca 16/30 - total_loss=2.922885 - gender_loss=0.228145 - age_loss=5.389480 - gender_accuracy=0.902308 - age_mae=5.859732 - age_rmse=8.235068
+[Multitask] Epoca 16/30 - validacion...
+[Multitask][validation] Epoca 16/30 lote 11/56
+[Multitask][validation] Epoca 16/30 lote 22/56
+[Multitask][validation] Epoca 16/30 lote 33/56
+[Multitask][validation] Epoca 16/30 lote 44/56
+[Multitask][validation] Epoca 16/30 lote 55/56
+[Multitask][validation] Epoca 16/30 lote 56/56
+[Multitask][validation] Epoca 16/30 - total_loss=3.574654 - gender_loss=0.263067 - age_loss=6.623174 - gender_accuracy=0.892546 - age_mae=7.099915 - age_rmse=9.778772
+[Multitask] Epoca 17/30 - entrenamiento...
+[Multitask][train] Epoca 17/30 - total_loss=2.866431 - gender_loss=0.220077 - age_loss=5.292708 - gender_accuracy=0.907973 - age_mae=5.762911 - age_rmse=8.158780
+[Multitask] Epoca 17/30 - validacion...
+[Multitask][validation] Epoca 17/30 lote 11/56
+[Multitask][validation] Epoca 17/30 lote 22/56
+[Multitask][validation] Epoca 17/30 lote 33/56
+[Multitask][validation] Epoca 17/30 lote 44/56
+[Multitask][validation] Epoca 17/30 lote 55/56
+[Multitask][validation] Epoca 17/30 lote 56/56
+[Multitask][validation] Epoca 17/30 - total_loss=3.251071 - gender_loss=0.246321 - age_loss=6.009498 - gender_accuracy=0.901828 - age_mae=6.481121 - age_rmse=9.243867
+[Multitask] Mejor modelo actualizado en epoca 17 (val_loss=3.251071).
+[Multitask] Epoca 18/30 - entrenamiento...
+[Multitask][train] Epoca 18/30 - total_loss=2.795404 - gender_loss=0.220683 - age_loss=5.149444 - gender_accuracy=0.902851 - age_mae=5.618485 - age_rmse=7.949582
+[Multitask] Epoca 18/30 - validacion...
+[Multitask][validation] Epoca 18/30 lote 11/56
+[Multitask][validation] Epoca 18/30 lote 22/56
+[Multitask][validation] Epoca 18/30 lote 33/56
+[Multitask][validation] Epoca 18/30 lote 44/56
+[Multitask][validation] Epoca 18/30 lote 55/56
+[Multitask][validation] Epoca 18/30 lote 56/56
+[Multitask][validation] Epoca 18/30 - total_loss=3.237244 - gender_loss=0.234126 - age_loss=6.006236 - gender_accuracy=0.908298 - age_mae=6.479313 - age_rmse=9.287698
+[Multitask] Mejor modelo actualizado en epoca 18 (val_loss=3.237244).
+[Multitask] Epoca 19/30 - entrenamiento...
+[Multitask][train] Epoca 19/30 - total_loss=2.819499 - gender_loss=0.216476 - age_loss=5.206045 - gender_accuracy=0.907069 - age_mae=5.675686 - age_rmse=7.987545
+[Multitask] Epoca 19/30 - validacion...
+[Multitask][validation] Epoca 19/30 lote 11/56
+[Multitask][validation] Epoca 19/30 lote 22/56
+[Multitask][validation] Epoca 19/30 lote 33/56
+[Multitask][validation] Epoca 19/30 lote 44/56
+[Multitask][validation] Epoca 19/30 lote 55/56
+[Multitask][validation] Epoca 19/30 lote 56/56
+[Multitask][validation] Epoca 19/30 - total_loss=3.421108 - gender_loss=0.258476 - age_loss=6.325264 - gender_accuracy=0.892827 - age_mae=6.803205 - age_rmse=9.762836
+[Multitask] Epoca 20/30 - entrenamiento...
+[Multitask][train] Epoca 20/30 - total_loss=2.724770 - gender_loss=0.209140 - age_loss=5.031260 - gender_accuracy=0.910504 - age_mae=5.498808 - age_rmse=7.778976
+[Multitask] Epoca 20/30 - validacion...
+[Multitask][validation] Epoca 20/30 lote 11/56
+[Multitask][validation] Epoca 20/30 lote 22/56
+[Multitask][validation] Epoca 20/30 lote 33/56
+[Multitask][validation] Epoca 20/30 lote 44/56
+[Multitask][validation] Epoca 20/30 lote 55/56
+[Multitask][validation] Epoca 20/30 lote 56/56
+[Multitask][validation] Epoca 20/30 - total_loss=3.173410 - gender_loss=0.247719 - age_loss=5.851382 - gender_accuracy=0.904360 - age_mae=6.323603 - age_rmse=9.037814
+[Multitask] Mejor modelo actualizado en epoca 20 (val_loss=3.173410).
+[Multitask] Epoca 21/30 - entrenamiento...
+[Multitask][train] Epoca 21/30 - total_loss=2.676477 - gender_loss=0.208045 - age_loss=4.936863 - gender_accuracy=0.911167 - age_mae=5.404640 - age_rmse=7.642563
+[Multitask] Epoca 21/30 - validacion...
+[Multitask][validation] Epoca 21/30 lote 11/56
+[Multitask][validation] Epoca 21/30 lote 22/56
+[Multitask][validation] Epoca 21/30 lote 33/56
+[Multitask][validation] Epoca 21/30 lote 44/56
+[Multitask][validation] Epoca 21/30 lote 55/56
+[Multitask][validation] Epoca 21/30 lote 56/56
+[Multitask][validation] Epoca 21/30 - total_loss=3.234890 - gender_loss=0.228638 - age_loss=6.012504 - gender_accuracy=0.908017 - age_mae=6.485017 - age_rmse=9.392495
+[Multitask] Epoca 22/30 - entrenamiento...
+[Multitask][train] Epoca 22/30 - total_loss=2.622539 - gender_loss=0.200723 - age_loss=4.843632 - gender_accuracy=0.916350 - age_mae=5.309785 - age_rmse=7.521657
+[Multitask] Epoca 22/30 - validacion...
+[Multitask][validation] Epoca 22/30 lote 11/56
+[Multitask][validation] Epoca 22/30 lote 22/56
+[Multitask][validation] Epoca 22/30 lote 33/56
+[Multitask][validation] Epoca 22/30 lote 44/56
+[Multitask][validation] Epoca 22/30 lote 55/56
+[Multitask][validation] Epoca 22/30 lote 56/56
+[Multitask][validation] Epoca 22/30 - total_loss=3.346102 - gender_loss=0.236670 - age_loss=6.218865 - gender_accuracy=0.907454 - age_mae=6.689165 - age_rmse=9.579040
+[Multitask] Epoca 23/30 - entrenamiento...
+[Multitask][train] Epoca 23/30 - total_loss=2.608127 - gender_loss=0.200580 - age_loss=4.815094 - gender_accuracy=0.915507 - age_mae=5.281058 - age_rmse=7.455253
+[Multitask] Epoca 23/30 - validacion...
+[Multitask][validation] Epoca 23/30 lote 11/56
+[Multitask][validation] Epoca 23/30 lote 22/56
+[Multitask][validation] Epoca 23/30 lote 33/56
+[Multitask][validation] Epoca 23/30 lote 44/56
+[Multitask][validation] Epoca 23/30 lote 55/56
+[Multitask][validation] Epoca 23/30 lote 56/56
+[Multitask][validation] Epoca 23/30 - total_loss=3.592615 - gender_loss=0.244263 - age_loss=6.696704 - gender_accuracy=0.903797 - age_mae=7.177791 - age_rmse=9.551405
+[Multitask] Epoca 24/30 - entrenamiento...
+[Multitask][train] Epoca 24/30 - total_loss=2.586103 - gender_loss=0.194850 - age_loss=4.782506 - gender_accuracy=0.916591 - age_mae=5.247917 - age_rmse=7.393679
+[Multitask] Epoca 24/30 - validacion...
+[Multitask][validation] Epoca 24/30 lote 11/56
+[Multitask][validation] Epoca 24/30 lote 22/56
+[Multitask][validation] Epoca 24/30 lote 33/56
+[Multitask][validation] Epoca 24/30 lote 44/56
+[Multitask][validation] Epoca 24/30 lote 55/56
+[Multitask][validation] Epoca 24/30 lote 56/56
+[Multitask][validation] Epoca 24/30 - total_loss=3.163898 - gender_loss=0.252029 - age_loss=5.823737 - gender_accuracy=0.895359 - age_mae=6.293858 - age_rmse=8.947259
+[Multitask] Mejor modelo actualizado en epoca 24 (val_loss=3.163898).
+[Multitask] Epoca 25/30 - entrenamiento...
+[Multitask][train] Epoca 25/30 - total_loss=2.509662 - gender_loss=0.192188 - age_loss=4.634947 - gender_accuracy=0.920931 - age_mae=5.100853 - age_rmse=7.226639
+[Multitask] Epoca 25/30 - validacion...
+[Multitask][validation] Epoca 25/30 lote 11/56
+[Multitask][validation] Epoca 25/30 lote 22/56
+[Multitask][validation] Epoca 25/30 lote 33/56
+[Multitask][validation] Epoca 25/30 lote 44/56
+[Multitask][validation] Epoca 25/30 lote 55/56
+[Multitask][validation] Epoca 25/30 lote 56/56
+[Multitask][validation] Epoca 25/30 - total_loss=3.192990 - gender_loss=0.262649 - age_loss=5.860682 - gender_accuracy=0.890577 - age_mae=6.329515 - age_rmse=9.049050
+[Multitask] Epoca 26/30 - entrenamiento...
+[Multitask][train] Epoca 26/30 - total_loss=2.488295 - gender_loss=0.190157 - age_loss=4.596276 - gender_accuracy=0.920810 - age_mae=5.062109 - age_rmse=7.167316
+[Multitask] Epoca 26/30 - validacion...
+[Multitask][validation] Epoca 26/30 lote 11/56
+[Multitask][validation] Epoca 26/30 lote 22/56
+[Multitask][validation] Epoca 26/30 lote 33/56
+[Multitask][validation] Epoca 26/30 lote 44/56
+[Multitask][validation] Epoca 26/30 lote 55/56
+[Multitask][validation] Epoca 26/30 lote 56/56
+[Multitask][validation] Epoca 26/30 - total_loss=3.346808 - gender_loss=0.260548 - age_loss=6.172520 - gender_accuracy=0.907173 - age_mae=6.643909 - age_rmse=9.664137
+[Multitask] Epoca 27/30 - entrenamiento...
+[Multitask][train] Epoca 27/30 - total_loss=2.391547 - gender_loss=0.187167 - age_loss=4.408762 - gender_accuracy=0.923100 - age_mae=4.872343 - age_rmse=6.957525
+[Multitask] Epoca 27/30 - validacion...
+[Multitask][validation] Epoca 27/30 lote 11/56
+[Multitask][validation] Epoca 27/30 lote 22/56
+[Multitask][validation] Epoca 27/30 lote 33/56
+[Multitask][validation] Epoca 27/30 lote 44/56
+[Multitask][validation] Epoca 27/30 lote 55/56
+[Multitask][validation] Epoca 27/30 lote 56/56
+[Multitask][validation] Epoca 27/30 - total_loss=3.329586 - gender_loss=0.245883 - age_loss=6.167407 - gender_accuracy=0.904641 - age_mae=6.641247 - age_rmse=9.221181
+[Multitask] Epoca 28/30 - entrenamiento...
+[Multitask][train] Epoca 28/30 - total_loss=2.420568 - gender_loss=0.182224 - age_loss=4.476689 - gender_accuracy=0.922136 - age_mae=4.941587 - age_rmse=6.981056
+[Multitask] Epoca 28/30 - validacion...
+[Multitask][validation] Epoca 28/30 lote 11/56
+[Multitask][validation] Epoca 28/30 lote 22/56
+[Multitask][validation] Epoca 28/30 lote 33/56
+[Multitask][validation] Epoca 28/30 lote 44/56
+[Multitask][validation] Epoca 28/30 lote 55/56
+[Multitask][validation] Epoca 28/30 lote 56/56
+[Multitask][validation] Epoca 28/30 - total_loss=3.232761 - gender_loss=0.278926 - age_loss=5.907669 - gender_accuracy=0.896765 - age_mae=6.376874 - age_rmse=9.185077
+[Multitask] Epoca 29/30 - entrenamiento...
+[Multitask][train] Epoca 29/30 - total_loss=2.369281 - gender_loss=0.180298 - age_loss=4.377965 - gender_accuracy=0.925209 - age_mae=4.842806 - age_rmse=6.852511
+[Multitask] Epoca 29/30 - validacion...
+[Multitask][validation] Epoca 29/30 lote 11/56
+[Multitask][validation] Epoca 29/30 lote 22/56
+[Multitask][validation] Epoca 29/30 lote 33/56
+[Multitask][validation] Epoca 29/30 lote 44/56
+[Multitask][validation] Epoca 29/30 lote 55/56
+[Multitask][validation] Epoca 29/30 lote 56/56
+[Multitask][validation] Epoca 29/30 - total_loss=3.401925 - gender_loss=0.240866 - age_loss=6.322117 - gender_accuracy=0.909986 - age_mae=6.794584 - age_rmse=9.593032
+[Multitask] Epoca 30/30 - entrenamiento...
+[Multitask][train] Epoca 30/30 - total_loss=2.358381 - gender_loss=0.172059 - age_loss=4.372645 - gender_accuracy=0.929247 - age_mae=4.837530 - age_rmse=6.859793
+[Multitask] Epoca 30/30 - validacion...
+[Multitask][validation] Epoca 30/30 lote 11/56
+[Multitask][validation] Epoca 30/30 lote 22/56
+[Multitask][validation] Epoca 30/30 lote 33/56
+[Multitask][validation] Epoca 30/30 lote 44/56
+[Multitask][validation] Epoca 30/30 lote 55/56
+[Multitask][validation] Epoca 30/30 lote 56/56
+[Multitask][validation] Epoca 30/30 - total_loss=3.416333 - gender_loss=0.236368 - age_loss=6.359931 - gender_accuracy=0.908017 - age_mae=6.831057 - age_rmse=9.800846
+Experimento hp_lambda_age_05 entrenado con 30 épocas.
+Evaluado hp_lambda_age_05: {'gender_accuracy': 0.8993533876862525, 'gender_precision': 0.90211416071154, 'gender_recall': 0.8993533876862525, 'gender_f1': 0.8993786374030881, 'age_mae': 6.218268456471111, 'age_rmse': 8.756131803837448}
+[Multitask] Epoca 1/30 - entrenamiento...
+[Multitask][train] Epoca 1/30 - total_loss=13.176247 - gender_loss=0.637864 - age_loss=12.538383 - gender_accuracy=0.697282 - age_mae=13.028309 - age_rmse=17.538190
+[Multitask] Epoca 1/30 - validacion...
+[Multitask][validation] Epoca 1/30 lote 11/56
+[Multitask][validation] Epoca 1/30 lote 22/56
+[Multitask][validation] Epoca 1/30 lote 33/56
+[Multitask][validation] Epoca 1/30 lote 44/56
+[Multitask][validation] Epoca 1/30 lote 55/56
+[Multitask][validation] Epoca 1/30 lote 56/56
+[Multitask][validation] Epoca 1/30 - total_loss=10.399720 - gender_loss=0.491763 - age_loss=9.907957 - gender_accuracy=0.757243 - age_mae=10.396145 - age_rmse=14.556870
+[Multitask] Mejor modelo actualizado en epoca 1 (val_loss=10.399720).
+[Multitask] Epoca 2/30 - entrenamiento...
+[Multitask][train] Epoca 2/30 - total_loss=9.863228 - gender_loss=0.480808 - age_loss=9.382421 - gender_accuracy=0.774061 - age_mae=9.869279 - age_rmse=13.394863
+[Multitask] Epoca 2/30 - validacion...
+[Multitask][validation] Epoca 2/30 lote 11/56
+[Multitask][validation] Epoca 2/30 lote 22/56
+[Multitask][validation] Epoca 2/30 lote 33/56
+[Multitask][validation] Epoca 2/30 lote 44/56
+[Multitask][validation] Epoca 2/30 lote 55/56
+[Multitask][validation] Epoca 2/30 lote 56/56
+[Multitask][validation] Epoca 2/30 - total_loss=8.964365 - gender_loss=0.438546 - age_loss=8.525819 - gender_accuracy=0.798875 - age_mae=9.009770 - age_rmse=12.435145
+[Multitask] Mejor modelo actualizado en epoca 2 (val_loss=8.964365).
+[Multitask] Epoca 3/30 - entrenamiento...
+[Multitask][train] Epoca 3/30 - total_loss=8.601325 - gender_loss=0.424366 - age_loss=8.176959 - gender_accuracy=0.802387 - age_mae=8.661135 - age_rmse=11.905026
+[Multitask] Epoca 3/30 - validacion...
+[Multitask][validation] Epoca 3/30 lote 11/56
+[Multitask][validation] Epoca 3/30 lote 22/56
+[Multitask][validation] Epoca 3/30 lote 33/56
+[Multitask][validation] Epoca 3/30 lote 44/56
+[Multitask][validation] Epoca 3/30 lote 55/56
+[Multitask][validation] Epoca 3/30 lote 56/56
+[Multitask][validation] Epoca 3/30 - total_loss=8.898690 - gender_loss=0.386335 - age_loss=8.512354 - gender_accuracy=0.832911 - age_mae=8.996375 - age_rmse=12.154773
+[Multitask] Mejor modelo actualizado en epoca 3 (val_loss=8.898690).
+[Multitask] Epoca 4/30 - entrenamiento...
+[Multitask][train] Epoca 4/30 - total_loss=8.214786 - gender_loss=0.396962 - age_loss=7.817824 - gender_accuracy=0.820828 - age_mae=8.300785 - age_rmse=11.407145
+[Multitask] Epoca 4/30 - validacion...
+[Multitask][validation] Epoca 4/30 lote 11/56
+[Multitask][validation] Epoca 4/30 lote 22/56
+[Multitask][validation] Epoca 4/30 lote 33/56
+[Multitask][validation] Epoca 4/30 lote 44/56
+[Multitask][validation] Epoca 4/30 lote 55/56
+[Multitask][validation] Epoca 4/30 lote 56/56
+[Multitask][validation] Epoca 4/30 - total_loss=7.780124 - gender_loss=0.363441 - age_loss=7.416683 - gender_accuracy=0.836006 - age_mae=7.897508 - age_rmse=11.129825
+[Multitask] Mejor modelo actualizado en epoca 4 (val_loss=7.780124).
+[Multitask] Epoca 5/30 - entrenamiento...
+[Multitask][train] Epoca 5/30 - total_loss=7.725772 - gender_loss=0.385929 - age_loss=7.339843 - gender_accuracy=0.825830 - age_mae=7.823003 - age_rmse=10.749808
+[Multitask] Epoca 5/30 - validacion...
+[Multitask][validation] Epoca 5/30 lote 11/56
+[Multitask][validation] Epoca 5/30 lote 22/56
+[Multitask][validation] Epoca 5/30 lote 33/56
+[Multitask][validation] Epoca 5/30 lote 44/56
+[Multitask][validation] Epoca 5/30 lote 55/56
+[Multitask][validation] Epoca 5/30 lote 56/56
+[Multitask][validation] Epoca 5/30 - total_loss=7.579421 - gender_loss=0.348720 - age_loss=7.230702 - gender_accuracy=0.848101 - age_mae=7.708033 - age_rmse=10.832566
+[Multitask] Mejor modelo actualizado en epoca 5 (val_loss=7.579421).
+[Multitask] Epoca 6/30 - entrenamiento...
+[Multitask][train] Epoca 6/30 - total_loss=7.300672 - gender_loss=0.358466 - age_loss=6.942206 - gender_accuracy=0.838185 - age_mae=7.422625 - age_rmse=10.288356
+[Multitask] Epoca 6/30 - validacion...
+[Multitask][validation] Epoca 6/30 lote 11/56
+[Multitask][validation] Epoca 6/30 lote 22/56
+[Multitask][validation] Epoca 6/30 lote 33/56
+[Multitask][validation] Epoca 6/30 lote 44/56
+[Multitask][validation] Epoca 6/30 lote 55/56
+[Multitask][validation] Epoca 6/30 lote 56/56
+[Multitask][validation] Epoca 6/30 - total_loss=7.576550 - gender_loss=0.327776 - age_loss=7.248774 - gender_accuracy=0.852039 - age_mae=7.729188 - age_rmse=10.489183
+[Multitask] Mejor modelo actualizado en epoca 6 (val_loss=7.576550).
+[Multitask] Epoca 7/30 - entrenamiento...
+[Multitask][train] Epoca 7/30 - total_loss=7.053923 - gender_loss=0.337929 - age_loss=6.715994 - gender_accuracy=0.848490 - age_mae=7.195655 - age_rmse=9.962234
+[Multitask] Epoca 7/30 - validacion...
+[Multitask][validation] Epoca 7/30 lote 11/56
+[Multitask][validation] Epoca 7/30 lote 22/56
+[Multitask][validation] Epoca 7/30 lote 33/56
+[Multitask][validation] Epoca 7/30 lote 44/56
+[Multitask][validation] Epoca 7/30 lote 55/56
+[Multitask][validation] Epoca 7/30 lote 56/56
+[Multitask][validation] Epoca 7/30 - total_loss=8.820717 - gender_loss=0.339335 - age_loss=8.481382 - gender_accuracy=0.852039 - age_mae=8.963183 - age_rmse=12.712662
+[Multitask] Epoca 8/30 - entrenamiento...
+[Multitask][train] Epoca 8/30 - total_loss=6.856214 - gender_loss=0.328529 - age_loss=6.527685 - gender_accuracy=0.853492 - age_mae=7.005982 - age_rmse=9.749803
+[Multitask] Epoca 8/30 - validacion...
+[Multitask][validation] Epoca 8/30 lote 11/56
+[Multitask][validation] Epoca 8/30 lote 22/56
+[Multitask][validation] Epoca 8/30 lote 33/56
+[Multitask][validation] Epoca 8/30 lote 44/56
+[Multitask][validation] Epoca 8/30 lote 55/56
+[Multitask][validation] Epoca 8/30 lote 56/56
+[Multitask][validation] Epoca 8/30 - total_loss=7.023287 - gender_loss=0.321299 - age_loss=6.701987 - gender_accuracy=0.851758 - age_mae=7.181987 - age_rmse=10.300741
+[Multitask] Mejor modelo actualizado en epoca 8 (val_loss=7.023287).
+[Multitask] Epoca 9/30 - entrenamiento...
+[Multitask][train] Epoca 9/30 - total_loss=6.641711 - gender_loss=0.317524 - age_loss=6.324187 - gender_accuracy=0.858314 - age_mae=6.802337 - age_rmse=9.487748
+[Multitask] Epoca 9/30 - validacion...
+[Multitask][validation] Epoca 9/30 lote 11/56
+[Multitask][validation] Epoca 9/30 lote 22/56
+[Multitask][validation] Epoca 9/30 lote 33/56
+[Multitask][validation] Epoca 9/30 lote 44/56
+[Multitask][validation] Epoca 9/30 lote 55/56
+[Multitask][validation] Epoca 9/30 lote 56/56
+[Multitask][validation] Epoca 9/30 - total_loss=6.735159 - gender_loss=0.284764 - age_loss=6.450395 - gender_accuracy=0.871167 - age_mae=6.928337 - age_rmse=9.682430
+[Multitask] Mejor modelo actualizado en epoca 9 (val_loss=6.735159).
+[Multitask] Epoca 10/30 - entrenamiento...
+[Multitask][train] Epoca 10/30 - total_loss=6.434932 - gender_loss=0.312274 - age_loss=6.122659 - gender_accuracy=0.858675 - age_mae=6.598882 - age_rmse=9.202063
+[Multitask] Epoca 10/30 - validacion...
+[Multitask][validation] Epoca 10/30 lote 11/56
+[Multitask][validation] Epoca 10/30 lote 22/56
+[Multitask][validation] Epoca 10/30 lote 33/56
+[Multitask][validation] Epoca 10/30 lote 44/56
+[Multitask][validation] Epoca 10/30 lote 55/56
+[Multitask][validation] Epoca 10/30 lote 56/56
+[Multitask][validation] Epoca 10/30 - total_loss=6.705546 - gender_loss=0.286467 - age_loss=6.419080 - gender_accuracy=0.872855 - age_mae=6.894967 - age_rmse=9.902606
+[Multitask] Mejor modelo actualizado en epoca 10 (val_loss=6.705546).
+[Multitask] Epoca 11/30 - entrenamiento...
+[Multitask][train] Epoca 11/30 - total_loss=6.317871 - gender_loss=0.301824 - age_loss=6.016046 - gender_accuracy=0.864521 - age_mae=6.491953 - age_rmse=9.096918
+[Multitask] Epoca 11/30 - validacion...
+[Multitask][validation] Epoca 11/30 lote 11/56
+[Multitask][validation] Epoca 11/30 lote 22/56
+[Multitask][validation] Epoca 11/30 lote 33/56
+[Multitask][validation] Epoca 11/30 lote 44/56
+[Multitask][validation] Epoca 11/30 lote 55/56
+[Multitask][validation] Epoca 11/30 lote 56/56
+[Multitask][validation] Epoca 11/30 - total_loss=6.939734 - gender_loss=0.289154 - age_loss=6.650581 - gender_accuracy=0.873418 - age_mae=7.127207 - age_rmse=9.903811
+[Multitask] Epoca 12/30 - entrenamiento...
+[Multitask][train] Epoca 12/30 - total_loss=6.257926 - gender_loss=0.291277 - age_loss=5.966650 - gender_accuracy=0.870307 - age_mae=6.441691 - age_rmse=8.993031
+[Multitask] Epoca 12/30 - validacion...
+[Multitask][validation] Epoca 12/30 lote 11/56
+[Multitask][validation] Epoca 12/30 lote 22/56
+[Multitask][validation] Epoca 12/30 lote 33/56
+[Multitask][validation] Epoca 12/30 lote 44/56
+[Multitask][validation] Epoca 12/30 lote 55/56
+[Multitask][validation] Epoca 12/30 lote 56/56
+[Multitask][validation] Epoca 12/30 - total_loss=6.980373 - gender_loss=0.331216 - age_loss=6.649157 - gender_accuracy=0.851195 - age_mae=7.124915 - age_rmse=10.159143
+[Multitask] Epoca 13/30 - entrenamiento...
+[Multitask][train] Epoca 13/30 - total_loss=6.082794 - gender_loss=0.291865 - age_loss=5.790929 - gender_accuracy=0.871753 - age_mae=6.265559 - age_rmse=8.759338
+[Multitask] Epoca 13/30 - validacion...
+[Multitask][validation] Epoca 13/30 lote 11/56
+[Multitask][validation] Epoca 13/30 lote 22/56
+[Multitask][validation] Epoca 13/30 lote 33/56
+[Multitask][validation] Epoca 13/30 lote 44/56
+[Multitask][validation] Epoca 13/30 lote 55/56
+[Multitask][validation] Epoca 13/30 lote 56/56
+[Multitask][validation] Epoca 13/30 - total_loss=6.745428 - gender_loss=0.277594 - age_loss=6.467834 - gender_accuracy=0.883263 - age_mae=6.944641 - age_rmse=9.538686
+[Multitask] Epoca 14/30 - entrenamiento...
+[Multitask][train] Epoca 14/30 - total_loss=5.930059 - gender_loss=0.279468 - age_loss=5.650591 - gender_accuracy=0.875851 - age_mae=6.124486 - age_rmse=8.598227
+[Multitask] Epoca 14/30 - validacion...
+[Multitask][validation] Epoca 14/30 lote 11/56
+[Multitask][validation] Epoca 14/30 lote 22/56
+[Multitask][validation] Epoca 14/30 lote 33/56
+[Multitask][validation] Epoca 14/30 lote 44/56
+[Multitask][validation] Epoca 14/30 lote 55/56
+[Multitask][validation] Epoca 14/30 lote 56/56
+[Multitask][validation] Epoca 14/30 - total_loss=6.411436 - gender_loss=0.353713 - age_loss=6.057723 - gender_accuracy=0.849226 - age_mae=6.532191 - age_rmse=9.298394
+[Multitask] Mejor modelo actualizado en epoca 14 (val_loss=6.411436).
+[Multitask] Epoca 15/30 - entrenamiento...
+[Multitask][train] Epoca 15/30 - total_loss=5.896346 - gender_loss=0.286822 - age_loss=5.609524 - gender_accuracy=0.873983 - age_mae=6.083555 - age_rmse=8.513411
+[Multitask] Epoca 15/30 - validacion...
+[Multitask][validation] Epoca 15/30 lote 11/56
+[Multitask][validation] Epoca 15/30 lote 22/56
+[Multitask][validation] Epoca 15/30 lote 33/56
+[Multitask][validation] Epoca 15/30 lote 44/56
+[Multitask][validation] Epoca 15/30 lote 55/56
+[Multitask][validation] Epoca 15/30 lote 56/56
+[Multitask][validation] Epoca 15/30 - total_loss=6.458484 - gender_loss=0.268274 - age_loss=6.190210 - gender_accuracy=0.882138 - age_mae=6.668751 - age_rmse=9.269381
+[Multitask] Epoca 16/30 - entrenamiento...
+[Multitask][train] Epoca 16/30 - total_loss=5.673510 - gender_loss=0.280354 - age_loss=5.393156 - gender_accuracy=0.877358 - age_mae=5.865585 - age_rmse=8.256943
+[Multitask] Epoca 16/30 - validacion...
+[Multitask][validation] Epoca 16/30 lote 11/56
+[Multitask][validation] Epoca 16/30 lote 22/56
+[Multitask][validation] Epoca 16/30 lote 33/56
+[Multitask][validation] Epoca 16/30 lote 44/56
+[Multitask][validation] Epoca 16/30 lote 55/56
+[Multitask][validation] Epoca 16/30 lote 56/56
+[Multitask][validation] Epoca 16/30 - total_loss=6.624401 - gender_loss=0.287530 - age_loss=6.336870 - gender_accuracy=0.881857 - age_mae=6.810865 - age_rmse=9.817998
+[Multitask] Epoca 17/30 - entrenamiento...
+[Multitask][train] Epoca 17/30 - total_loss=5.596638 - gender_loss=0.270299 - age_loss=5.326339 - gender_accuracy=0.882963 - age_mae=5.798547 - age_rmse=8.173308
+[Multitask] Epoca 17/30 - validacion...
+[Multitask][validation] Epoca 17/30 lote 11/56
+[Multitask][validation] Epoca 17/30 lote 22/56
+[Multitask][validation] Epoca 17/30 lote 33/56
+[Multitask][validation] Epoca 17/30 lote 44/56
+[Multitask][validation] Epoca 17/30 lote 55/56
+[Multitask][validation] Epoca 17/30 lote 56/56
+[Multitask][validation] Epoca 17/30 - total_loss=6.224183 - gender_loss=0.265818 - age_loss=5.958365 - gender_accuracy=0.883544 - age_mae=6.431752 - age_rmse=9.187753
+[Multitask] Mejor modelo actualizado en epoca 17 (val_loss=6.224183).
+[Multitask] Epoca 18/30 - entrenamiento...
+[Multitask][train] Epoca 18/30 - total_loss=5.470269 - gender_loss=0.261606 - age_loss=5.208664 - gender_accuracy=0.885554 - age_mae=5.680411 - age_rmse=8.050507
+[Multitask] Epoca 18/30 - validacion...
+[Multitask][validation] Epoca 18/30 lote 11/56
+[Multitask][validation] Epoca 18/30 lote 22/56
+[Multitask][validation] Epoca 18/30 lote 33/56
+[Multitask][validation] Epoca 18/30 lote 44/56
+[Multitask][validation] Epoca 18/30 lote 55/56
+[Multitask][validation] Epoca 18/30 lote 56/56
+[Multitask][validation] Epoca 18/30 - total_loss=6.379942 - gender_loss=0.279459 - age_loss=6.100483 - gender_accuracy=0.879044 - age_mae=6.577989 - age_rmse=9.125971
+[Multitask] Epoca 19/30 - entrenamiento...
+[Multitask][train] Epoca 19/30 - total_loss=5.321471 - gender_loss=0.262475 - age_loss=5.058996 - gender_accuracy=0.886338 - age_mae=5.529307 - age_rmse=7.826744
+[Multitask] Epoca 19/30 - validacion...
+[Multitask][validation] Epoca 19/30 lote 11/56
+[Multitask][validation] Epoca 19/30 lote 22/56
+[Multitask][validation] Epoca 19/30 lote 33/56
+[Multitask][validation] Epoca 19/30 lote 44/56
+[Multitask][validation] Epoca 19/30 lote 55/56
+[Multitask][validation] Epoca 19/30 lote 56/56
+[Multitask][validation] Epoca 19/30 - total_loss=6.243628 - gender_loss=0.266100 - age_loss=5.977528 - gender_accuracy=0.886357 - age_mae=6.448981 - age_rmse=9.169018
+[Multitask] Epoca 20/30 - entrenamiento...
+[Multitask][train] Epoca 20/30 - total_loss=5.338469 - gender_loss=0.258383 - age_loss=5.080086 - gender_accuracy=0.886217 - age_mae=5.550650 - age_rmse=7.793931
+[Multitask] Epoca 20/30 - validacion...
+[Multitask][validation] Epoca 20/30 lote 11/56
+[Multitask][validation] Epoca 20/30 lote 22/56
+[Multitask][validation] Epoca 20/30 lote 33/56
+[Multitask][validation] Epoca 20/30 lote 44/56
+[Multitask][validation] Epoca 20/30 lote 55/56
+[Multitask][validation] Epoca 20/30 lote 56/56
+[Multitask][validation] Epoca 20/30 - total_loss=6.547450 - gender_loss=0.268672 - age_loss=6.278778 - gender_accuracy=0.886076 - age_mae=6.753524 - age_rmse=9.372852
+[Multitask] Epoca 21/30 - entrenamiento...
+[Multitask][train] Epoca 21/30 - total_loss=5.171402 - gender_loss=0.253704 - age_loss=4.917698 - gender_accuracy=0.887844 - age_mae=5.387597 - age_rmse=7.624397
+[Multitask] Epoca 21/30 - validacion...
+[Multitask][validation] Epoca 21/30 lote 11/56
+[Multitask][validation] Epoca 21/30 lote 22/56
+[Multitask][validation] Epoca 21/30 lote 33/56
+[Multitask][validation] Epoca 21/30 lote 44/56
+[Multitask][validation] Epoca 21/30 lote 55/56
+[Multitask][validation] Epoca 21/30 lote 56/56
+[Multitask][validation] Epoca 21/30 - total_loss=6.694718 - gender_loss=0.262791 - age_loss=6.431927 - gender_accuracy=0.887482 - age_mae=6.903411 - age_rmse=9.959130
+[Multitask] Epoca 22/30 - entrenamiento...
+[Multitask][train] Epoca 22/30 - total_loss=5.111029 - gender_loss=0.257135 - age_loss=4.853894 - gender_accuracy=0.890677 - age_mae=5.323439 - age_rmse=7.546052
+[Multitask] Epoca 22/30 - validacion...
+[Multitask][validation] Epoca 22/30 lote 11/56
+[Multitask][validation] Epoca 22/30 lote 22/56
+[Multitask][validation] Epoca 22/30 lote 33/56
+[Multitask][validation] Epoca 22/30 lote 44/56
+[Multitask][validation] Epoca 22/30 lote 55/56
+[Multitask][validation] Epoca 22/30 lote 56/56
+[Multitask][validation] Epoca 22/30 - total_loss=6.206640 - gender_loss=0.275853 - age_loss=5.930788 - gender_accuracy=0.887764 - age_mae=6.403848 - age_rmse=9.174164
+[Multitask] Mejor modelo actualizado en epoca 22 (val_loss=6.206640).
+[Multitask] Epoca 23/30 - entrenamiento...
+[Multitask][train] Epoca 23/30 - total_loss=5.149131 - gender_loss=0.249247 - age_loss=4.899884 - gender_accuracy=0.892967 - age_mae=5.368506 - age_rmse=7.607695
+[Multitask] Epoca 23/30 - validacion...
+[Multitask][validation] Epoca 23/30 lote 11/56
+[Multitask][validation] Epoca 23/30 lote 22/56
+[Multitask][validation] Epoca 23/30 lote 33/56
+[Multitask][validation] Epoca 23/30 lote 44/56
+[Multitask][validation] Epoca 23/30 lote 55/56
+[Multitask][validation] Epoca 23/30 lote 56/56
+[Multitask][validation] Epoca 23/30 - total_loss=6.870312 - gender_loss=0.293144 - age_loss=6.577168 - gender_accuracy=0.875387 - age_mae=7.056743 - age_rmse=9.624716
+[Multitask] Epoca 24/30 - entrenamiento...
+[Multitask][train] Epoca 24/30 - total_loss=5.027861 - gender_loss=0.247674 - age_loss=4.780186 - gender_accuracy=0.891581 - age_mae=5.249065 - age_rmse=7.407893
+[Multitask] Epoca 24/30 - validacion...
+[Multitask][validation] Epoca 24/30 lote 11/56
+[Multitask][validation] Epoca 24/30 lote 22/56
+[Multitask][validation] Epoca 24/30 lote 33/56
+[Multitask][validation] Epoca 24/30 lote 44/56
+[Multitask][validation] Epoca 24/30 lote 55/56
+[Multitask][validation] Epoca 24/30 lote 56/56
+[Multitask][validation] Epoca 24/30 - total_loss=7.501908 - gender_loss=0.287342 - age_loss=7.214565 - gender_accuracy=0.882138 - age_mae=7.695004 - age_rmse=10.114426
+[Multitask] Epoca 25/30 - entrenamiento...
+[Multitask][train] Epoca 25/30 - total_loss=4.984929 - gender_loss=0.249653 - age_loss=4.735275 - gender_accuracy=0.892063 - age_mae=5.203455 - age_rmse=7.336355
+[Multitask] Epoca 25/30 - validacion...
+[Multitask][validation] Epoca 25/30 lote 11/56
+[Multitask][validation] Epoca 25/30 lote 22/56
+[Multitask][validation] Epoca 25/30 lote 33/56
+[Multitask][validation] Epoca 25/30 lote 44/56
+[Multitask][validation] Epoca 25/30 lote 55/56
+[Multitask][validation] Epoca 25/30 lote 56/56
+[Multitask][validation] Epoca 25/30 - total_loss=6.653716 - gender_loss=0.283525 - age_loss=6.370190 - gender_accuracy=0.889733 - age_mae=6.843821 - age_rmse=9.656367
+[Multitask] Epoca 26/30 - entrenamiento...
+[Multitask][train] Epoca 26/30 - total_loss=4.843480 - gender_loss=0.236742 - age_loss=4.606738 - gender_accuracy=0.897427 - age_mae=5.073196 - age_rmse=7.212604
+[Multitask] Epoca 26/30 - validacion...
+[Multitask][validation] Epoca 26/30 lote 11/56
+[Multitask][validation] Epoca 26/30 lote 22/56
+[Multitask][validation] Epoca 26/30 lote 33/56
+[Multitask][validation] Epoca 26/30 lote 44/56
+[Multitask][validation] Epoca 26/30 lote 55/56
+[Multitask][validation] Epoca 26/30 lote 56/56
+[Multitask][validation] Epoca 26/30 - total_loss=6.101177 - gender_loss=0.257677 - age_loss=5.843501 - gender_accuracy=0.892264 - age_mae=6.312893 - age_rmse=8.988222
+[Multitask] Mejor modelo actualizado en epoca 26 (val_loss=6.101177).
+[Multitask] Epoca 27/30 - entrenamiento...
+[Multitask][train] Epoca 27/30 - total_loss=4.793788 - gender_loss=0.238566 - age_loss=4.555223 - gender_accuracy=0.896523 - age_mae=5.021241 - age_rmse=7.087393
+[Multitask] Epoca 27/30 - validacion...
+[Multitask][validation] Epoca 27/30 lote 11/56
+[Multitask][validation] Epoca 27/30 lote 22/56
+[Multitask][validation] Epoca 27/30 lote 33/56
+[Multitask][validation] Epoca 27/30 lote 44/56
+[Multitask][validation] Epoca 27/30 lote 55/56
+[Multitask][validation] Epoca 27/30 lote 56/56
+[Multitask][validation] Epoca 27/30 - total_loss=6.171760 - gender_loss=0.269688 - age_loss=5.902073 - gender_accuracy=0.893108 - age_mae=6.374804 - age_rmse=8.981720
+[Multitask] Epoca 28/30 - entrenamiento...
+[Multitask][train] Epoca 28/30 - total_loss=4.662279 - gender_loss=0.237607 - age_loss=4.424672 - gender_accuracy=0.897487 - age_mae=4.890111 - age_rmse=6.893735
+[Multitask] Epoca 28/30 - validacion...
+[Multitask][validation] Epoca 28/30 lote 11/56
+[Multitask][validation] Epoca 28/30 lote 22/56
+[Multitask][validation] Epoca 28/30 lote 33/56
+[Multitask][validation] Epoca 28/30 lote 44/56
+[Multitask][validation] Epoca 28/30 lote 55/56
+[Multitask][validation] Epoca 28/30 lote 56/56
+[Multitask][validation] Epoca 28/30 - total_loss=6.291925 - gender_loss=0.257363 - age_loss=6.034562 - gender_accuracy=0.897609 - age_mae=6.504889 - age_rmse=9.355175
+[Multitask] Epoca 29/30 - entrenamiento...
+[Multitask][train] Epoca 29/30 - total_loss=4.590635 - gender_loss=0.234503 - age_loss=4.356132 - gender_accuracy=0.898029 - age_mae=4.821731 - age_rmse=6.853106
+[Multitask] Epoca 29/30 - validacion...
+[Multitask][validation] Epoca 29/30 lote 11/56
+[Multitask][validation] Epoca 29/30 lote 22/56
+[Multitask][validation] Epoca 29/30 lote 33/56
+[Multitask][validation] Epoca 29/30 lote 44/56
+[Multitask][validation] Epoca 29/30 lote 55/56
+[Multitask][validation] Epoca 29/30 lote 56/56
+[Multitask][validation] Epoca 29/30 - total_loss=6.083874 - gender_loss=0.267311 - age_loss=5.816563 - gender_accuracy=0.888326 - age_mae=6.289686 - age_rmse=8.878656
+[Multitask] Mejor modelo actualizado en epoca 29 (val_loss=6.083874).
+[Multitask] Epoca 30/30 - entrenamiento...
+[Multitask][train] Epoca 30/30 - total_loss=4.469434 - gender_loss=0.229203 - age_loss=4.240231 - gender_accuracy=0.899476 - age_mae=4.704741 - age_rmse=6.694415
+[Multitask] Epoca 30/30 - validacion...
+[Multitask][validation] Epoca 30/30 lote 11/56
+[Multitask][validation] Epoca 30/30 lote 22/56
+[Multitask][validation] Epoca 30/30 lote 33/56
+[Multitask][validation] Epoca 30/30 lote 44/56
+[Multitask][validation] Epoca 30/30 lote 55/56
+[Multitask][validation] Epoca 30/30 lote 56/56
+[Multitask][validation] Epoca 30/30 - total_loss=6.056524 - gender_loss=0.255433 - age_loss=5.801091 - gender_accuracy=0.899297 - age_mae=6.271883 - age_rmse=8.870329
+[Multitask] Mejor modelo actualizado en epoca 30 (val_loss=6.056524).
+Experimento hp_lambda_age_10 entrenado con 30 épocas.
+Evaluado hp_lambda_age_10: {'gender_accuracy': 0.8959797582232218, 'gender_precision': 0.8968035522487663, 'gender_recall': 0.8959797582232218, 'gender_f1': 0.8957874219516226, 'age_mae': 6.118266669784599, 'age_rmse': 8.567535429830723}
+[Multitask] Epoca 1/30 - entrenamiento...
+[Multitask][train] Epoca 1/30 - total_loss=26.062528 - gender_loss=0.657309 - age_loss=12.702610 - gender_accuracy=0.673597 - age_mae=13.192830 - age_rmse=17.738723
+[Multitask] Epoca 1/30 - validacion...
+[Multitask][validation] Epoca 1/30 lote 11/56
+[Multitask][validation] Epoca 1/30 lote 22/56
+[Multitask][validation] Epoca 1/30 lote 33/56
+[Multitask][validation] Epoca 1/30 lote 44/56
+[Multitask][validation] Epoca 1/30 lote 55/56
+[Multitask][validation] Epoca 1/30 lote 56/56
+[Multitask][validation] Epoca 1/30 - total_loss=22.434345 - gender_loss=0.516773 - age_loss=10.958786 - gender_accuracy=0.752743 - age_mae=11.446225 - age_rmse=15.978365
+[Multitask] Mejor modelo actualizado en epoca 1 (val_loss=22.434345).
+[Multitask] Epoca 2/30 - entrenamiento...
+[Multitask][train] Epoca 2/30 - total_loss=19.516949 - gender_loss=0.515421 - age_loss=9.500764 - gender_accuracy=0.750618 - age_mae=9.986792 - age_rmse=13.657349
+[Multitask] Epoca 2/30 - validacion...
+[Multitask][validation] Epoca 2/30 lote 11/56
+[Multitask][validation] Epoca 2/30 lote 22/56
+[Multitask][validation] Epoca 2/30 lote 33/56
+[Multitask][validation] Epoca 2/30 lote 44/56
+[Multitask][validation] Epoca 2/30 lote 55/56
+[Multitask][validation] Epoca 2/30 lote 56/56
+[Multitask][validation] Epoca 2/30 - total_loss=17.494937 - gender_loss=0.458061 - age_loss=8.518438 - gender_accuracy=0.788467 - age_mae=9.002391 - age_rmse=12.328768
+[Multitask] Mejor modelo actualizado en epoca 2 (val_loss=17.494937).
+[Multitask] Epoca 3/30 - entrenamiento...
+[Multitask][train] Epoca 3/30 - total_loss=17.112388 - gender_loss=0.472086 - age_loss=8.320151 - gender_accuracy=0.773338 - age_mae=8.803294 - age_rmse=12.128845
+[Multitask] Epoca 3/30 - validacion...
+[Multitask][validation] Epoca 3/30 lote 11/56
+[Multitask][validation] Epoca 3/30 lote 22/56
+[Multitask][validation] Epoca 3/30 lote 33/56
+[Multitask][validation] Epoca 3/30 lote 44/56
+[Multitask][validation] Epoca 3/30 lote 55/56
+[Multitask][validation] Epoca 3/30 lote 56/56
+[Multitask][validation] Epoca 3/30 - total_loss=17.658408 - gender_loss=0.461432 - age_loss=8.598488 - gender_accuracy=0.783966 - age_mae=9.084703 - age_rmse=12.680872
+[Multitask] Epoca 4/30 - entrenamiento...
+[Multitask][train] Epoca 4/30 - total_loss=15.900289 - gender_loss=0.456818 - age_loss=7.721735 - gender_accuracy=0.784246 - age_mae=8.202573 - age_rmse=11.358035
+[Multitask] Epoca 4/30 - validacion...
+[Multitask][validation] Epoca 4/30 lote 11/56
+[Multitask][validation] Epoca 4/30 lote 22/56
+[Multitask][validation] Epoca 4/30 lote 33/56
+[Multitask][validation] Epoca 4/30 lote 44/56
+[Multitask][validation] Epoca 4/30 lote 55/56
+[Multitask][validation] Epoca 4/30 lote 56/56
+[Multitask][validation] Epoca 4/30 - total_loss=16.412575 - gender_loss=0.434388 - age_loss=7.989093 - gender_accuracy=0.808439 - age_mae=8.467455 - age_rmse=12.049737
+[Multitask] Mejor modelo actualizado en epoca 4 (val_loss=16.412575).
+[Multitask] Epoca 5/30 - entrenamiento...
+[Multitask][train] Epoca 5/30 - total_loss=15.210719 - gender_loss=0.434896 - age_loss=7.387912 - gender_accuracy=0.804375 - age_mae=7.866511 - age_rmse=10.905743
+[Multitask] Epoca 5/30 - validacion...
+[Multitask][validation] Epoca 5/30 lote 11/56
+[Multitask][validation] Epoca 5/30 lote 22/56
+[Multitask][validation] Epoca 5/30 lote 33/56
+[Multitask][validation] Epoca 5/30 lote 44/56
+[Multitask][validation] Epoca 5/30 lote 55/56
+[Multitask][validation] Epoca 5/30 lote 56/56
+[Multitask][validation] Epoca 5/30 - total_loss=15.069456 - gender_loss=0.416356 - age_loss=7.326550 - gender_accuracy=0.806470 - age_mae=7.802180 - age_rmse=11.125799
+[Multitask] Mejor modelo actualizado en epoca 5 (val_loss=15.069456).
+[Multitask] Epoca 6/30 - entrenamiento...
+[Multitask][train] Epoca 6/30 - total_loss=14.844900 - gender_loss=0.422865 - age_loss=7.211018 - gender_accuracy=0.807449 - age_mae=7.689703 - age_rmse=10.679322
+[Multitask] Epoca 6/30 - validacion...
+[Multitask][validation] Epoca 6/30 lote 11/56
+[Multitask][validation] Epoca 6/30 lote 22/56
+[Multitask][validation] Epoca 6/30 lote 33/56
+[Multitask][validation] Epoca 6/30 lote 44/56
+[Multitask][validation] Epoca 6/30 lote 55/56
+[Multitask][validation] Epoca 6/30 lote 56/56
+[Multitask][validation] Epoca 6/30 - total_loss=15.588434 - gender_loss=0.384044 - age_loss=7.602195 - gender_accuracy=0.831505 - age_mae=8.083152 - age_rmse=11.290358
+[Multitask] Epoca 7/30 - entrenamiento...
+[Multitask][train] Epoca 7/30 - total_loss=13.980850 - gender_loss=0.397967 - age_loss=6.791441 - gender_accuracy=0.821913 - age_mae=7.268702 - age_rmse=10.123272
+[Multitask] Epoca 7/30 - validacion...
+[Multitask][validation] Epoca 7/30 lote 11/56
+[Multitask][validation] Epoca 7/30 lote 22/56
+[Multitask][validation] Epoca 7/30 lote 33/56
+[Multitask][validation] Epoca 7/30 lote 44/56
+[Multitask][validation] Epoca 7/30 lote 55/56
+[Multitask][validation] Epoca 7/30 lote 56/56
+[Multitask][validation] Epoca 7/30 - total_loss=14.505030 - gender_loss=0.355881 - age_loss=7.074574 - gender_accuracy=0.835724 - age_mae=7.555670 - age_rmse=10.328942
+[Multitask] Mejor modelo actualizado en epoca 7 (val_loss=14.505030).
+[Multitask] Epoca 8/30 - entrenamiento...
+[Multitask][train] Epoca 8/30 - total_loss=13.603881 - gender_loss=0.396514 - age_loss=6.603683 - gender_accuracy=0.822877 - age_mae=7.079696 - age_rmse=9.840887
+[Multitask] Epoca 8/30 - validacion...
+[Multitask][validation] Epoca 8/30 lote 11/56
+[Multitask][validation] Epoca 8/30 lote 22/56
+[Multitask][validation] Epoca 8/30 lote 33/56
+[Multitask][validation] Epoca 8/30 lote 44/56
+[Multitask][validation] Epoca 8/30 lote 55/56
+[Multitask][validation] Epoca 8/30 lote 56/56
+[Multitask][validation] Epoca 8/30 - total_loss=13.645067 - gender_loss=0.338908 - age_loss=6.653079 - gender_accuracy=0.848101 - age_mae=7.131584 - age_rmse=9.905143
+[Multitask] Mejor modelo actualizado en epoca 8 (val_loss=13.645067).
+[Multitask] Epoca 9/30 - entrenamiento...
+[Multitask][train] Epoca 9/30 - total_loss=13.139930 - gender_loss=0.381931 - age_loss=6.379000 - gender_accuracy=0.830893 - age_mae=6.853342 - age_rmse=9.565151
+[Multitask] Epoca 9/30 - validacion...
+[Multitask][validation] Epoca 9/30 lote 11/56
+[Multitask][validation] Epoca 9/30 lote 22/56
+[Multitask][validation] Epoca 9/30 lote 33/56
+[Multitask][validation] Epoca 9/30 lote 44/56
+[Multitask][validation] Epoca 9/30 lote 55/56
+[Multitask][validation] Epoca 9/30 lote 56/56
+[Multitask][validation] Epoca 9/30 - total_loss=14.608018 - gender_loss=0.407092 - age_loss=7.100463 - gender_accuracy=0.821941 - age_mae=7.575520 - age_rmse=10.876611
+[Multitask] Epoca 10/30 - entrenamiento...
+[Multitask][train] Epoca 10/30 - total_loss=12.882298 - gender_loss=0.381034 - age_loss=6.250632 - gender_accuracy=0.832701 - age_mae=6.725561 - age_rmse=9.398800
+[Multitask] Epoca 10/30 - validacion...
+[Multitask][validation] Epoca 10/30 lote 11/56
+[Multitask][validation] Epoca 10/30 lote 22/56
+[Multitask][validation] Epoca 10/30 lote 33/56
+[Multitask][validation] Epoca 10/30 lote 44/56
+[Multitask][validation] Epoca 10/30 lote 55/56
+[Multitask][validation] Epoca 10/30 lote 56/56
+[Multitask][validation] Epoca 10/30 - total_loss=13.160937 - gender_loss=0.322562 - age_loss=6.419188 - gender_accuracy=0.857947 - age_mae=6.896772 - age_rmse=9.632427
+[Multitask] Mejor modelo actualizado en epoca 10 (val_loss=13.160937).
+[Multitask] Epoca 11/30 - entrenamiento...
+[Multitask][train] Epoca 11/30 - total_loss=12.491609 - gender_loss=0.363610 - age_loss=6.064000 - gender_accuracy=0.842343 - age_mae=6.538656 - age_rmse=9.137357
+[Multitask] Epoca 11/30 - validacion...
+[Multitask][validation] Epoca 11/30 lote 11/56
+[Multitask][validation] Epoca 11/30 lote 22/56
+[Multitask][validation] Epoca 11/30 lote 33/56
+[Multitask][validation] Epoca 11/30 lote 44/56
+[Multitask][validation] Epoca 11/30 lote 55/56
+[Multitask][validation] Epoca 11/30 lote 56/56
+[Multitask][validation] Epoca 11/30 - total_loss=12.974827 - gender_loss=0.341952 - age_loss=6.316438 - gender_accuracy=0.850070 - age_mae=6.791968 - age_rmse=9.556865
+[Multitask] Mejor modelo actualizado en epoca 11 (val_loss=12.974827).
+[Multitask] Epoca 12/30 - entrenamiento...
+[Multitask][train] Epoca 12/30 - total_loss=12.430914 - gender_loss=0.358712 - age_loss=6.036101 - gender_accuracy=0.839812 - age_mae=6.509485 - age_rmse=9.104579
+[Multitask] Epoca 12/30 - validacion...
+[Multitask][validation] Epoca 12/30 lote 11/56
+[Multitask][validation] Epoca 12/30 lote 22/56
+[Multitask][validation] Epoca 12/30 lote 33/56
+[Multitask][validation] Epoca 12/30 lote 44/56
+[Multitask][validation] Epoca 12/30 lote 55/56
+[Multitask][validation] Epoca 12/30 lote 56/56
+[Multitask][validation] Epoca 12/30 - total_loss=14.187228 - gender_loss=0.340070 - age_loss=6.923579 - gender_accuracy=0.852883 - age_mae=7.397086 - age_rmse=10.510098
+[Multitask] Epoca 13/30 - entrenamiento...
+[Multitask][train] Epoca 13/30 - total_loss=12.009219 - gender_loss=0.341520 - age_loss=5.833850 - gender_accuracy=0.848430 - age_mae=6.305514 - age_rmse=8.827530
+[Multitask] Epoca 13/30 - validacion...
+[Multitask][validation] Epoca 13/30 lote 11/56
+[Multitask][validation] Epoca 13/30 lote 22/56
+[Multitask][validation] Epoca 13/30 lote 33/56
+[Multitask][validation] Epoca 13/30 lote 44/56
+[Multitask][validation] Epoca 13/30 lote 55/56
+[Multitask][validation] Epoca 13/30 lote 56/56
+[Multitask][validation] Epoca 13/30 - total_loss=16.467469 - gender_loss=0.330131 - age_loss=8.068669 - gender_accuracy=0.853165 - age_mae=8.548987 - age_rmse=11.548539
+[Multitask] Epoca 14/30 - entrenamiento...
+[Multitask][train] Epoca 14/30 - total_loss=11.832352 - gender_loss=0.334101 - age_loss=5.749126 - gender_accuracy=0.850057 - age_mae=6.220852 - age_rmse=8.753545
+[Multitask] Epoca 14/30 - validacion...
+[Multitask][validation] Epoca 14/30 lote 11/56
+[Multitask][validation] Epoca 14/30 lote 22/56
+[Multitask][validation] Epoca 14/30 lote 33/56
+[Multitask][validation] Epoca 14/30 lote 44/56
+[Multitask][validation] Epoca 14/30 lote 55/56
+[Multitask][validation] Epoca 14/30 lote 56/56
+[Multitask][validation] Epoca 14/30 - total_loss=12.756743 - gender_loss=0.305505 - age_loss=6.225619 - gender_accuracy=0.871730 - age_mae=6.696757 - age_rmse=9.586204
+[Multitask] Mejor modelo actualizado en epoca 14 (val_loss=12.756743).
+[Multitask] Epoca 15/30 - entrenamiento...
+[Multitask][train] Epoca 15/30 - total_loss=11.526377 - gender_loss=0.340546 - age_loss=5.592915 - gender_accuracy=0.852950 - age_mae=6.064330 - age_rmse=8.508313
+[Multitask] Epoca 15/30 - validacion...
+[Multitask][validation] Epoca 15/30 lote 11/56
+[Multitask][validation] Epoca 15/30 lote 22/56
+[Multitask][validation] Epoca 15/30 lote 33/56
+[Multitask][validation] Epoca 15/30 lote 44/56
+[Multitask][validation] Epoca 15/30 lote 55/56
+[Multitask][validation] Epoca 15/30 lote 56/56
+[Multitask][validation] Epoca 15/30 - total_loss=12.634795 - gender_loss=0.301766 - age_loss=6.166515 - gender_accuracy=0.875105 - age_mae=6.637362 - age_rmse=9.328681
+[Multitask] Mejor modelo actualizado en epoca 15 (val_loss=12.634795).
+[Multitask] Epoca 16/30 - entrenamiento...
+[Multitask][train] Epoca 16/30 - total_loss=11.319381 - gender_loss=0.327682 - age_loss=5.495850 - gender_accuracy=0.856445 - age_mae=5.966772 - age_rmse=8.372566
+[Multitask] Epoca 16/30 - validacion...
+[Multitask][validation] Epoca 16/30 lote 11/56
+[Multitask][validation] Epoca 16/30 lote 22/56
+[Multitask][validation] Epoca 16/30 lote 33/56
+[Multitask][validation] Epoca 16/30 lote 44/56
+[Multitask][validation] Epoca 16/30 lote 55/56
+[Multitask][validation] Epoca 16/30 lote 56/56
+[Multitask][validation] Epoca 16/30 - total_loss=13.065723 - gender_loss=0.315266 - age_loss=6.375228 - gender_accuracy=0.862729 - age_mae=6.851267 - age_rmse=9.658995
+[Multitask] Epoca 17/30 - entrenamiento...
+[Multitask][train] Epoca 17/30 - total_loss=11.245319 - gender_loss=0.328844 - age_loss=5.458238 - gender_accuracy=0.857289 - age_mae=5.928991 - age_rmse=8.327991
+[Multitask] Epoca 17/30 - validacion...
+[Multitask][validation] Epoca 17/30 lote 11/56
+[Multitask][validation] Epoca 17/30 lote 22/56
+[Multitask][validation] Epoca 17/30 lote 33/56
+[Multitask][validation] Epoca 17/30 lote 44/56
+[Multitask][validation] Epoca 17/30 lote 55/56
+[Multitask][validation] Epoca 17/30 lote 56/56
+[Multitask][validation] Epoca 17/30 - total_loss=12.939579 - gender_loss=0.316573 - age_loss=6.311503 - gender_accuracy=0.857665 - age_mae=6.787115 - age_rmse=9.435326
+[Multitask] Epoca 18/30 - entrenamiento...
+[Multitask][train] Epoca 18/30 - total_loss=10.956084 - gender_loss=0.322780 - age_loss=5.316652 - gender_accuracy=0.858796 - age_mae=5.786077 - age_rmse=8.164908
+[Multitask] Epoca 18/30 - validacion...
+[Multitask][validation] Epoca 18/30 lote 11/56
+[Multitask][validation] Epoca 18/30 lote 22/56
+[Multitask][validation] Epoca 18/30 lote 33/56
+[Multitask][validation] Epoca 18/30 lote 44/56
+[Multitask][validation] Epoca 18/30 lote 55/56
+[Multitask][validation] Epoca 18/30 lote 56/56
+[Multitask][validation] Epoca 18/30 - total_loss=12.322901 - gender_loss=0.292196 - age_loss=6.015353 - gender_accuracy=0.876793 - age_mae=6.486429 - age_rmse=9.201286
+[Multitask] Mejor modelo actualizado en epoca 18 (val_loss=12.322901).
+[Multitask] Epoca 19/30 - entrenamiento...
+[Multitask][train] Epoca 19/30 - total_loss=10.801811 - gender_loss=0.320719 - age_loss=5.240546 - gender_accuracy=0.861146 - age_mae=5.710556 - age_rmse=8.076200
+[Multitask] Epoca 19/30 - validacion...
+[Multitask][validation] Epoca 19/30 lote 11/56
+[Multitask][validation] Epoca 19/30 lote 22/56
+[Multitask][validation] Epoca 19/30 lote 33/56
+[Multitask][validation] Epoca 19/30 lote 44/56
+[Multitask][validation] Epoca 19/30 lote 55/56
+[Multitask][validation] Epoca 19/30 lote 56/56
+[Multitask][validation] Epoca 19/30 - total_loss=14.305276 - gender_loss=0.324561 - age_loss=6.990357 - gender_accuracy=0.851195 - age_mae=7.461237 - age_rmse=10.839130
+[Multitask] Epoca 20/30 - entrenamiento...
+[Multitask][train] Epoca 20/30 - total_loss=10.461714 - gender_loss=0.309784 - age_loss=5.075965 - gender_accuracy=0.865064 - age_mae=5.544268 - age_rmse=7.827399
+[Multitask] Epoca 20/30 - validacion...
+[Multitask][validation] Epoca 20/30 lote 11/56
+[Multitask][validation] Epoca 20/30 lote 22/56
+[Multitask][validation] Epoca 20/30 lote 33/56
+[Multitask][validation] Epoca 20/30 lote 44/56
+[Multitask][validation] Epoca 20/30 lote 55/56
+[Multitask][validation] Epoca 20/30 lote 56/56
+[Multitask][validation] Epoca 20/30 - total_loss=12.511360 - gender_loss=0.325378 - age_loss=6.092991 - gender_accuracy=0.853727 - age_mae=6.564515 - age_rmse=9.352850
+[Multitask] Epoca 21/30 - entrenamiento...
+[Multitask][train] Epoca 21/30 - total_loss=10.275097 - gender_loss=0.305161 - age_loss=4.984968 - gender_accuracy=0.871874 - age_mae=5.452954 - age_rmse=7.729514
+[Multitask] Epoca 21/30 - validacion...
+[Multitask][validation] Epoca 21/30 lote 11/56
+[Multitask][validation] Epoca 21/30 lote 22/56
+[Multitask][validation] Epoca 21/30 lote 33/56
+[Multitask][validation] Epoca 21/30 lote 44/56
+[Multitask][validation] Epoca 21/30 lote 55/56
+[Multitask][validation] Epoca 21/30 lote 56/56
+[Multitask][validation] Epoca 21/30 - total_loss=12.844358 - gender_loss=0.308845 - age_loss=6.267757 - gender_accuracy=0.861603 - age_mae=6.738144 - age_rmse=9.651633
+[Multitask] Epoca 22/30 - entrenamiento...
+[Multitask][train] Epoca 22/30 - total_loss=10.427941 - gender_loss=0.303334 - age_loss=5.062304 - gender_accuracy=0.867233 - age_mae=5.530595 - age_rmse=7.808445
+[Multitask] Epoca 22/30 - validacion...
+[Multitask][validation] Epoca 22/30 lote 11/56
+[Multitask][validation] Epoca 22/30 lote 22/56
+[Multitask][validation] Epoca 22/30 lote 33/56
+[Multitask][validation] Epoca 22/30 lote 44/56
+[Multitask][validation] Epoca 22/30 lote 55/56
+[Multitask][validation] Epoca 22/30 lote 56/56
+[Multitask][validation] Epoca 22/30 - total_loss=12.623278 - gender_loss=0.301369 - age_loss=6.160954 - gender_accuracy=0.880169 - age_mae=6.630200 - age_rmse=9.729494
+[Multitask] Epoca 23/30 - entrenamiento...
+[Multitask][train] Epoca 23/30 - total_loss=9.933405 - gender_loss=0.302558 - age_loss=4.815423 - gender_accuracy=0.867293 - age_mae=5.281921 - age_rmse=7.489642
+[Multitask] Epoca 23/30 - validacion...
+[Multitask][validation] Epoca 23/30 lote 11/56
+[Multitask][validation] Epoca 23/30 lote 22/56
+[Multitask][validation] Epoca 23/30 lote 33/56
+[Multitask][validation] Epoca 23/30 lote 44/56
+[Multitask][validation] Epoca 23/30 lote 55/56
+[Multitask][validation] Epoca 23/30 lote 56/56
+[Multitask][validation] Epoca 23/30 - total_loss=12.789644 - gender_loss=0.312611 - age_loss=6.238516 - gender_accuracy=0.875949 - age_mae=6.713381 - age_rmse=9.280109
+[Multitask] Epoca 24/30 - entrenamiento...
+[Multitask][train] Epoca 24/30 - total_loss=9.903185 - gender_loss=0.302977 - age_loss=4.800104 - gender_accuracy=0.869885 - age_mae=5.267318 - age_rmse=7.465226
+[Multitask] Epoca 24/30 - validacion...
+[Multitask][validation] Epoca 24/30 lote 11/56
+[Multitask][validation] Epoca 24/30 lote 22/56
+[Multitask][validation] Epoca 24/30 lote 33/56
+[Multitask][validation] Epoca 24/30 lote 44/56
+[Multitask][validation] Epoca 24/30 lote 55/56
+[Multitask][validation] Epoca 24/30 lote 56/56
+[Multitask][validation] Epoca 24/30 - total_loss=12.479725 - gender_loss=0.294463 - age_loss=6.092631 - gender_accuracy=0.879325 - age_mae=6.565595 - age_rmse=9.281429
+[Multitask] Epoca 25/30 - entrenamiento...
+[Multitask][train] Epoca 25/30 - total_loss=9.720726 - gender_loss=0.297477 - age_loss=4.711624 - gender_accuracy=0.871030 - age_mae=5.178166 - age_rmse=7.318801
+[Multitask] Epoca 25/30 - validacion...
+[Multitask][validation] Epoca 25/30 lote 11/56
+[Multitask][validation] Epoca 25/30 lote 22/56
+[Multitask][validation] Epoca 25/30 lote 33/56
+[Multitask][validation] Epoca 25/30 lote 44/56
+[Multitask][validation] Epoca 25/30 lote 55/56
+[Multitask][validation] Epoca 25/30 lote 56/56
+[Multitask][validation] Epoca 25/30 - total_loss=12.850806 - gender_loss=0.283953 - age_loss=6.283427 - gender_accuracy=0.888326 - age_mae=6.759989 - age_rmse=9.304627
+[Multitask] Epoca 26/30 - entrenamiento...
+[Multitask][train] Epoca 26/30 - total_loss=9.622138 - gender_loss=0.294940 - age_loss=4.663599 - gender_accuracy=0.872778 - age_mae=5.128365 - age_rmse=7.231288
+[Multitask] Epoca 26/30 - validacion...
+[Multitask][validation] Epoca 26/30 lote 11/56
+[Multitask][validation] Epoca 26/30 lote 22/56
+[Multitask][validation] Epoca 26/30 lote 33/56
+[Multitask][validation] Epoca 26/30 lote 44/56
+[Multitask][validation] Epoca 26/30 lote 55/56
+[Multitask][validation] Epoca 26/30 lote 56/56
+[Multitask][validation] Epoca 26/30 - total_loss=12.262352 - gender_loss=0.282818 - age_loss=5.989767 - gender_accuracy=0.873136 - age_mae=6.464359 - age_rmse=9.202278
+[Multitask] Mejor modelo actualizado en epoca 26 (val_loss=12.262352).
+[Multitask] Epoca 27/30 - entrenamiento...
+[Multitask][train] Epoca 27/30 - total_loss=9.411318 - gender_loss=0.290614 - age_loss=4.560352 - gender_accuracy=0.874104 - age_mae=5.026629 - age_rmse=7.142794
+[Multitask] Epoca 27/30 - validacion...
+[Multitask][validation] Epoca 27/30 lote 11/56
+[Multitask][validation] Epoca 27/30 lote 22/56
+[Multitask][validation] Epoca 27/30 lote 33/56
+[Multitask][validation] Epoca 27/30 lote 44/56
+[Multitask][validation] Epoca 27/30 lote 55/56
+[Multitask][validation] Epoca 27/30 lote 56/56
+[Multitask][validation] Epoca 27/30 - total_loss=12.415036 - gender_loss=0.296392 - age_loss=6.059322 - gender_accuracy=0.883544 - age_mae=6.535404 - age_rmse=9.109266
+[Multitask] Epoca 28/30 - entrenamiento...
+[Multitask][train] Epoca 28/30 - total_loss=9.363221 - gender_loss=0.286929 - age_loss=4.538146 - gender_accuracy=0.876936 - age_mae=5.004661 - age_rmse=7.094583
+[Multitask] Epoca 28/30 - validacion...
+[Multitask][validation] Epoca 28/30 lote 11/56
+[Multitask][validation] Epoca 28/30 lote 22/56
+[Multitask][validation] Epoca 28/30 lote 33/56
+[Multitask][validation] Epoca 28/30 lote 44/56
+[Multitask][validation] Epoca 28/30 lote 55/56
+[Multitask][validation] Epoca 28/30 lote 56/56
+[Multitask][validation] Epoca 28/30 - total_loss=14.593221 - gender_loss=0.277437 - age_loss=7.157892 - gender_accuracy=0.882419 - age_mae=7.637335 - age_rmse=10.181595
+[Multitask] Epoca 29/30 - entrenamiento...
+[Multitask][train] Epoca 29/30 - total_loss=9.134030 - gender_loss=0.284003 - age_loss=4.425014 - gender_accuracy=0.875851 - age_mae=4.888752 - age_rmse=6.944216
+[Multitask] Epoca 29/30 - validacion...
+[Multitask][validation] Epoca 29/30 lote 11/56
+[Multitask][validation] Epoca 29/30 lote 22/56
+[Multitask][validation] Epoca 29/30 lote 33/56
+[Multitask][validation] Epoca 29/30 lote 44/56
+[Multitask][validation] Epoca 29/30 lote 55/56
+[Multitask][validation] Epoca 29/30 lote 56/56
+[Multitask][validation] Epoca 29/30 - total_loss=12.599426 - gender_loss=0.303110 - age_loss=6.148158 - gender_accuracy=0.877918 - age_mae=6.616611 - age_rmse=9.599664
+[Multitask] Epoca 30/30 - entrenamiento...
+[Multitask][train] Epoca 30/30 - total_loss=8.850969 - gender_loss=0.281473 - age_loss=4.284748 - gender_accuracy=0.881818 - age_mae=4.748711 - age_rmse=6.714801
+[Multitask] Epoca 30/30 - validacion...
+[Multitask][validation] Epoca 30/30 lote 11/56
+[Multitask][validation] Epoca 30/30 lote 22/56
+[Multitask][validation] Epoca 30/30 lote 33/56
+[Multitask][validation] Epoca 30/30 lote 44/56
+[Multitask][validation] Epoca 30/30 lote 55/56
+[Multitask][validation] Epoca 30/30 lote 56/56
+[Multitask][validation] Epoca 30/30 - total_loss=12.247003 - gender_loss=0.297777 - age_loss=5.974613 - gender_accuracy=0.885513 - age_mae=6.446627 - age_rmse=9.252585
+[Multitask] Mejor modelo actualizado en epoca 30 (val_loss=12.247003).
+Experimento hp_lambda_age_20 entrenado con 30 épocas.
+Evaluado hp_lambda_age_20: {'gender_accuracy': 0.8864211414113017, 'gender_precision': 0.8884011143066101, 'gender_recall': 0.8864211414113017, 'gender_f1': 0.8864680086953777, 'age_mae': 6.205368448047783, 'age_rmse': 8.866167390326268}
+[Multitask] Epoca 1/30 - entrenamiento...
+[Multitask][train] Epoca 1/30 - total_loss=13.723888 - gender_loss=0.647764 - age_loss=13.076125 - gender_accuracy=0.683963 - age_mae=13.566342 - age_rmse=18.278482
+[Multitask] Epoca 1/30 - validacion...
+[Multitask][validation] Epoca 1/30 lote 11/56
+[Multitask][validation] Epoca 1/30 lote 22/56
+[Multitask][validation] Epoca 1/30 lote 33/56
+[Multitask][validation] Epoca 1/30 lote 44/56
+[Multitask][validation] Epoca 1/30 lote 55/56
+[Multitask][validation] Epoca 1/30 lote 56/56
+[Multitask][validation] Epoca 1/30 - total_loss=11.657141 - gender_loss=0.481593 - age_loss=11.175548 - gender_accuracy=0.783966 - age_mae=11.663486 - age_rmse=15.271680
+[Multitask] Mejor modelo actualizado en epoca 1 (val_loss=11.657141).
+[Multitask] Epoca 2/30 - entrenamiento...
+[Multitask][train] Epoca 2/30 - total_loss=10.219493 - gender_loss=0.487214 - age_loss=9.732279 - gender_accuracy=0.768396 - age_mae=10.220239 - age_rmse=13.826705
+[Multitask] Epoca 2/30 - validacion...
+[Multitask][validation] Epoca 2/30 lote 11/56
+[Multitask][validation] Epoca 2/30 lote 22/56
+[Multitask][validation] Epoca 2/30 lote 33/56
+[Multitask][validation] Epoca 2/30 lote 44/56
+[Multitask][validation] Epoca 2/30 lote 55/56
+[Multitask][validation] Epoca 2/30 lote 56/56
+[Multitask][validation] Epoca 2/30 - total_loss=10.208775 - gender_loss=0.445792 - age_loss=9.762983 - gender_accuracy=0.804219 - age_mae=10.250605 - age_rmse=13.403232
+[Multitask] Mejor modelo actualizado en epoca 2 (val_loss=10.208775).
+[Multitask] Epoca 3/30 - entrenamiento...
+[Multitask][train] Epoca 3/30 - total_loss=8.872794 - gender_loss=0.433954 - age_loss=8.438840 - gender_accuracy=0.802869 - age_mae=8.924027 - age_rmse=12.248245
+[Multitask] Epoca 3/30 - validacion...
+[Multitask][validation] Epoca 3/30 lote 11/56
+[Multitask][validation] Epoca 3/30 lote 22/56
+[Multitask][validation] Epoca 3/30 lote 33/56
+[Multitask][validation] Epoca 3/30 lote 44/56
+[Multitask][validation] Epoca 3/30 lote 55/56
+[Multitask][validation] Epoca 3/30 lote 56/56
+[Multitask][validation] Epoca 3/30 - total_loss=9.082377 - gender_loss=0.405852 - age_loss=8.676526 - gender_accuracy=0.809564 - age_mae=9.161266 - age_rmse=12.734119
+[Multitask] Mejor modelo actualizado en epoca 3 (val_loss=9.082377).
+[Multitask] Epoca 4/30 - entrenamiento...
+[Multitask][train] Epoca 4/30 - total_loss=8.192800 - gender_loss=0.391900 - age_loss=7.800900 - gender_accuracy=0.824986 - age_mae=8.283872 - age_rmse=11.401841
+[Multitask] Epoca 4/30 - validacion...
+[Multitask][validation] Epoca 4/30 lote 11/56
+[Multitask][validation] Epoca 4/30 lote 22/56
+[Multitask][validation] Epoca 4/30 lote 33/56
+[Multitask][validation] Epoca 4/30 lote 44/56
+[Multitask][validation] Epoca 4/30 lote 55/56
+[Multitask][validation] Epoca 4/30 lote 56/56
+[Multitask][validation] Epoca 4/30 - total_loss=8.127275 - gender_loss=0.413163 - age_loss=7.714112 - gender_accuracy=0.822504 - age_mae=8.194254 - age_rmse=11.116254
+[Multitask] Mejor modelo actualizado en epoca 4 (val_loss=8.127275).
+[Multitask] Epoca 5/30 - entrenamiento...
+[Multitask][train] Epoca 5/30 - total_loss=7.772425 - gender_loss=0.379541 - age_loss=7.392884 - gender_accuracy=0.831616 - age_mae=7.874563 - age_rmse=10.828784
+[Multitask] Epoca 5/30 - validacion...
+[Multitask][validation] Epoca 5/30 lote 11/56
+[Multitask][validation] Epoca 5/30 lote 22/56
+[Multitask][validation] Epoca 5/30 lote 33/56
+[Multitask][validation] Epoca 5/30 lote 44/56
+[Multitask][validation] Epoca 5/30 lote 55/56
+[Multitask][validation] Epoca 5/30 lote 56/56
+[Multitask][validation] Epoca 5/30 - total_loss=7.917631 - gender_loss=0.409337 - age_loss=7.508295 - gender_accuracy=0.809564 - age_mae=7.989036 - age_rmse=11.328873
+[Multitask] Mejor modelo actualizado en epoca 5 (val_loss=7.917631).
+[Multitask] Epoca 6/30 - entrenamiento...
+[Multitask][train] Epoca 6/30 - total_loss=7.365230 - gender_loss=0.340207 - age_loss=7.025023 - gender_accuracy=0.850057 - age_mae=7.504469 - age_rmse=10.422424
+[Multitask] Epoca 6/30 - validacion...
+[Multitask][validation] Epoca 6/30 lote 11/56
+[Multitask][validation] Epoca 6/30 lote 22/56
+[Multitask][validation] Epoca 6/30 lote 33/56
+[Multitask][validation] Epoca 6/30 lote 44/56
+[Multitask][validation] Epoca 6/30 lote 55/56
+[Multitask][validation] Epoca 6/30 lote 56/56
+[Multitask][validation] Epoca 6/30 - total_loss=7.369496 - gender_loss=0.328611 - age_loss=7.040885 - gender_accuracy=0.860478 - age_mae=7.519235 - age_rmse=10.621180
+[Multitask] Mejor modelo actualizado en epoca 6 (val_loss=7.369496).
+[Multitask] Epoca 7/30 - entrenamiento...
+[Multitask][train] Epoca 7/30 - total_loss=7.052676 - gender_loss=0.327147 - age_loss=6.725529 - gender_accuracy=0.856325 - age_mae=7.204354 - age_rmse=10.002730
+[Multitask] Epoca 7/30 - validacion...
+[Multitask][validation] Epoca 7/30 lote 11/56
+[Multitask][validation] Epoca 7/30 lote 22/56
+[Multitask][validation] Epoca 7/30 lote 33/56
+[Multitask][validation] Epoca 7/30 lote 44/56
+[Multitask][validation] Epoca 7/30 lote 55/56
+[Multitask][validation] Epoca 7/30 lote 56/56
+[Multitask][validation] Epoca 7/30 - total_loss=7.405028 - gender_loss=0.320960 - age_loss=7.084068 - gender_accuracy=0.861603 - age_mae=7.562914 - age_rmse=10.715795
+[Multitask] Epoca 8/30 - entrenamiento...
+[Multitask][train] Epoca 8/30 - total_loss=6.859823 - gender_loss=0.316119 - age_loss=6.543704 - gender_accuracy=0.861809 - age_mae=7.021561 - age_rmse=9.823061
+[Multitask] Epoca 8/30 - validacion...
+[Multitask][validation] Epoca 8/30 lote 11/56
+[Multitask][validation] Epoca 8/30 lote 22/56
+[Multitask][validation] Epoca 8/30 lote 33/56
+[Multitask][validation] Epoca 8/30 lote 44/56
+[Multitask][validation] Epoca 8/30 lote 55/56
+[Multitask][validation] Epoca 8/30 lote 56/56
+[Multitask][validation] Epoca 8/30 - total_loss=7.392390 - gender_loss=0.322711 - age_loss=7.069679 - gender_accuracy=0.863854 - age_mae=7.548833 - age_rmse=10.694486
+[Multitask] Epoca 9/30 - entrenamiento...
+[Multitask][train] Epoca 9/30 - total_loss=6.711088 - gender_loss=0.304050 - age_loss=6.407038 - gender_accuracy=0.867414 - age_mae=6.885029 - age_rmse=9.616656
+[Multitask] Epoca 9/30 - validacion...
+[Multitask][validation] Epoca 9/30 lote 11/56
+[Multitask][validation] Epoca 9/30 lote 22/56
+[Multitask][validation] Epoca 9/30 lote 33/56
+[Multitask][validation] Epoca 9/30 lote 44/56
+[Multitask][validation] Epoca 9/30 lote 55/56
+[Multitask][validation] Epoca 9/30 lote 56/56
+[Multitask][validation] Epoca 9/30 - total_loss=7.390295 - gender_loss=0.311651 - age_loss=7.078644 - gender_accuracy=0.864416 - age_mae=7.556041 - age_rmse=10.729125
+[Multitask] Epoca 10/30 - entrenamiento...
+[Multitask][train] Epoca 10/30 - total_loss=6.452014 - gender_loss=0.294724 - age_loss=6.157290 - gender_accuracy=0.871512 - age_mae=6.634095 - age_rmse=9.313168
+[Multitask] Epoca 10/30 - validacion...
+[Multitask][validation] Epoca 10/30 lote 11/56
+[Multitask][validation] Epoca 10/30 lote 22/56
+[Multitask][validation] Epoca 10/30 lote 33/56
+[Multitask][validation] Epoca 10/30 lote 44/56
+[Multitask][validation] Epoca 10/30 lote 55/56
+[Multitask][validation] Epoca 10/30 lote 56/56
+[Multitask][validation] Epoca 10/30 - total_loss=6.734932 - gender_loss=0.282394 - age_loss=6.452538 - gender_accuracy=0.879887 - age_mae=6.928429 - age_rmse=9.712775
+[Multitask] Mejor modelo actualizado en epoca 10 (val_loss=6.734932).
+[Multitask] Epoca 11/30 - entrenamiento...
+[Multitask][train] Epoca 11/30 - total_loss=6.319247 - gender_loss=0.282940 - age_loss=6.036307 - gender_accuracy=0.874405 - age_mae=6.511329 - age_rmse=9.149298
+[Multitask] Epoca 11/30 - validacion...
+[Multitask][validation] Epoca 11/30 lote 11/56
+[Multitask][validation] Epoca 11/30 lote 22/56
+[Multitask][validation] Epoca 11/30 lote 33/56
+[Multitask][validation] Epoca 11/30 lote 44/56
+[Multitask][validation] Epoca 11/30 lote 55/56
+[Multitask][validation] Epoca 11/30 lote 56/56
+[Multitask][validation] Epoca 11/30 - total_loss=6.999324 - gender_loss=0.291924 - age_loss=6.707401 - gender_accuracy=0.879325 - age_mae=7.184388 - age_rmse=9.961432
+[Multitask] Epoca 12/30 - entrenamiento...
+[Multitask][train] Epoca 12/30 - total_loss=6.264719 - gender_loss=0.280002 - age_loss=5.984717 - gender_accuracy=0.879045 - age_mae=6.460649 - age_rmse=9.059245
+[Multitask] Epoca 12/30 - validacion...
+[Multitask][validation] Epoca 12/30 lote 11/56
+[Multitask][validation] Epoca 12/30 lote 22/56
+[Multitask][validation] Epoca 12/30 lote 33/56
+[Multitask][validation] Epoca 12/30 lote 44/56
+[Multitask][validation] Epoca 12/30 lote 55/56
+[Multitask][validation] Epoca 12/30 lote 56/56
+[Multitask][validation] Epoca 12/30 - total_loss=6.792289 - gender_loss=0.303655 - age_loss=6.488634 - gender_accuracy=0.866385 - age_mae=6.964064 - age_rmse=9.923338
+[Multitask] Epoca 13/30 - entrenamiento...
+[Multitask][train] Epoca 13/30 - total_loss=6.089666 - gender_loss=0.278331 - age_loss=5.811335 - gender_accuracy=0.878744 - age_mae=6.285754 - age_rmse=8.847517
+[Multitask] Epoca 13/30 - validacion...
+[Multitask][validation] Epoca 13/30 lote 11/56
+[Multitask][validation] Epoca 13/30 lote 22/56
+[Multitask][validation] Epoca 13/30 lote 33/56
+[Multitask][validation] Epoca 13/30 lote 44/56
+[Multitask][validation] Epoca 13/30 lote 55/56
+[Multitask][validation] Epoca 13/30 lote 56/56
+[Multitask][validation] Epoca 13/30 - total_loss=6.594055 - gender_loss=0.276887 - age_loss=6.317168 - gender_accuracy=0.880731 - age_mae=6.791569 - age_rmse=9.526246
+[Multitask] Mejor modelo actualizado en epoca 13 (val_loss=6.594055).
+[Multitask] Epoca 14/30 - entrenamiento...
+[Multitask][train] Epoca 14/30 - total_loss=5.969960 - gender_loss=0.267590 - age_loss=5.702370 - gender_accuracy=0.885072 - age_mae=6.176173 - age_rmse=8.738210
+[Multitask] Epoca 14/30 - validacion...
+[Multitask][validation] Epoca 14/30 lote 11/56
+[Multitask][validation] Epoca 14/30 lote 22/56
+[Multitask][validation] Epoca 14/30 lote 33/56
+[Multitask][validation] Epoca 14/30 lote 44/56
+[Multitask][validation] Epoca 14/30 lote 55/56
+[Multitask][validation] Epoca 14/30 lote 56/56
+[Multitask][validation] Epoca 14/30 - total_loss=6.933041 - gender_loss=0.270190 - age_loss=6.662851 - gender_accuracy=0.885513 - age_mae=7.142120 - age_rmse=9.651918
+[Multitask] Epoca 15/30 - entrenamiento...
+[Multitask][train] Epoca 15/30 - total_loss=5.890347 - gender_loss=0.268680 - age_loss=5.621667 - gender_accuracy=0.886338 - age_mae=6.095208 - age_rmse=8.635380
+[Multitask] Epoca 15/30 - validacion...
+[Multitask][validation] Epoca 15/30 lote 11/56
+[Multitask][validation] Epoca 15/30 lote 22/56
+[Multitask][validation] Epoca 15/30 lote 33/56
+[Multitask][validation] Epoca 15/30 lote 44/56
+[Multitask][validation] Epoca 15/30 lote 55/56
+[Multitask][validation] Epoca 15/30 lote 56/56
+[Multitask][validation] Epoca 15/30 - total_loss=6.477762 - gender_loss=0.271888 - age_loss=6.205875 - gender_accuracy=0.887482 - age_mae=6.682044 - age_rmse=9.371817
+[Multitask] Mejor modelo actualizado en epoca 15 (val_loss=6.477762).
+[Multitask] Epoca 16/30 - entrenamiento...
+[Multitask][train] Epoca 16/30 - total_loss=5.724110 - gender_loss=0.269234 - age_loss=5.454876 - gender_accuracy=0.883143 - age_mae=5.927471 - age_rmse=8.360050
+[Multitask] Epoca 16/30 - validacion...
+[Multitask][validation] Epoca 16/30 lote 11/56
+[Multitask][validation] Epoca 16/30 lote 22/56
+[Multitask][validation] Epoca 16/30 lote 33/56
+[Multitask][validation] Epoca 16/30 lote 44/56
+[Multitask][validation] Epoca 16/30 lote 55/56
+[Multitask][validation] Epoca 16/30 lote 56/56
+[Multitask][validation] Epoca 16/30 - total_loss=6.507703 - gender_loss=0.265319 - age_loss=6.242384 - gender_accuracy=0.887764 - age_mae=6.718260 - age_rmse=9.431476
+[Multitask] Epoca 17/30 - entrenamiento...
+[Multitask][train] Epoca 17/30 - total_loss=5.591470 - gender_loss=0.255990 - age_loss=5.335479 - gender_accuracy=0.893570 - age_mae=5.807403 - age_rmse=8.219327
+[Multitask] Epoca 17/30 - validacion...
+[Multitask][validation] Epoca 17/30 lote 11/56
+[Multitask][validation] Epoca 17/30 lote 22/56
+[Multitask][validation] Epoca 17/30 lote 33/56
+[Multitask][validation] Epoca 17/30 lote 44/56
+[Multitask][validation] Epoca 17/30 lote 55/56
+[Multitask][validation] Epoca 17/30 lote 56/56
+[Multitask][validation] Epoca 17/30 - total_loss=6.537583 - gender_loss=0.270289 - age_loss=6.267295 - gender_accuracy=0.888889 - age_mae=6.745420 - age_rmse=9.382103
+[Multitask] Epoca 18/30 - entrenamiento...
+[Multitask][train] Epoca 18/30 - total_loss=5.507902 - gender_loss=0.254246 - age_loss=5.253657 - gender_accuracy=0.892605 - age_mae=5.725605 - age_rmse=8.111488
+[Multitask] Epoca 18/30 - validacion...
+[Multitask][validation] Epoca 18/30 lote 11/56
+[Multitask][validation] Epoca 18/30 lote 22/56
+[Multitask][validation] Epoca 18/30 lote 33/56
+[Multitask][validation] Epoca 18/30 lote 44/56
+[Multitask][validation] Epoca 18/30 lote 55/56
+[Multitask][validation] Epoca 18/30 lote 56/56
+[Multitask][validation] Epoca 18/30 - total_loss=6.280748 - gender_loss=0.261030 - age_loss=6.019718 - gender_accuracy=0.890577 - age_mae=6.496000 - age_rmse=9.061202
+[Multitask] Mejor modelo actualizado en epoca 18 (val_loss=6.280748).
+[Multitask] Epoca 19/30 - entrenamiento...
+[Multitask][train] Epoca 19/30 - total_loss=5.420285 - gender_loss=0.249474 - age_loss=5.170811 - gender_accuracy=0.895679 - age_mae=5.642252 - age_rmse=8.018882
+[Multitask] Epoca 19/30 - validacion...
+[Multitask][validation] Epoca 19/30 lote 11/56
+[Multitask][validation] Epoca 19/30 lote 22/56
+[Multitask][validation] Epoca 19/30 lote 33/56
+[Multitask][validation] Epoca 19/30 lote 44/56
+[Multitask][validation] Epoca 19/30 lote 55/56
+[Multitask][validation] Epoca 19/30 lote 56/56
+[Multitask][validation] Epoca 19/30 - total_loss=6.417307 - gender_loss=0.260667 - age_loss=6.156640 - gender_accuracy=0.891702 - age_mae=6.630255 - age_rmse=9.242533
+[Multitask] Epoca 20/30 - entrenamiento...
+[Multitask][train] Epoca 20/30 - total_loss=5.398200 - gender_loss=0.243504 - age_loss=5.154696 - gender_accuracy=0.895799 - age_mae=5.625694 - age_rmse=7.946743
+[Multitask] Epoca 20/30 - validacion...
+[Multitask][validation] Epoca 20/30 lote 11/56
+[Multitask][validation] Epoca 20/30 lote 22/56
+[Multitask][validation] Epoca 20/30 lote 33/56
+[Multitask][validation] Epoca 20/30 lote 44/56
+[Multitask][validation] Epoca 20/30 lote 55/56
+[Multitask][validation] Epoca 20/30 lote 56/56
+[Multitask][validation] Epoca 20/30 - total_loss=6.341412 - gender_loss=0.263282 - age_loss=6.078130 - gender_accuracy=0.893390 - age_mae=6.550114 - age_rmse=9.379886
+[Multitask] Epoca 21/30 - entrenamiento...
+[Multitask][train] Epoca 21/30 - total_loss=5.203046 - gender_loss=0.243726 - age_loss=4.959320 - gender_accuracy=0.898451 - age_mae=5.430214 - age_rmse=7.749562
+[Multitask] Epoca 21/30 - validacion...
+[Multitask][validation] Epoca 21/30 lote 11/56
+[Multitask][validation] Epoca 21/30 lote 22/56
+[Multitask][validation] Epoca 21/30 lote 33/56
+[Multitask][validation] Epoca 21/30 lote 44/56
+[Multitask][validation] Epoca 21/30 lote 55/56
+[Multitask][validation] Epoca 21/30 lote 56/56
+[Multitask][validation] Epoca 21/30 - total_loss=6.194116 - gender_loss=0.254901 - age_loss=5.939215 - gender_accuracy=0.900703 - age_mae=6.412186 - age_rmse=9.122125
+[Multitask] Mejor modelo actualizado en epoca 21 (val_loss=6.194116).
+[Multitask] Epoca 22/30 - entrenamiento...
+[Multitask][train] Epoca 22/30 - total_loss=5.117427 - gender_loss=0.239094 - age_loss=4.878333 - gender_accuracy=0.898813 - age_mae=5.348111 - age_rmse=7.635419
+[Multitask] Epoca 22/30 - validacion...
+[Multitask][validation] Epoca 22/30 lote 11/56
+[Multitask][validation] Epoca 22/30 lote 22/56
+[Multitask][validation] Epoca 22/30 lote 33/56
+[Multitask][validation] Epoca 22/30 lote 44/56
+[Multitask][validation] Epoca 22/30 lote 55/56
+[Multitask][validation] Epoca 22/30 lote 56/56
+[Multitask][validation] Epoca 22/30 - total_loss=6.493007 - gender_loss=0.256305 - age_loss=6.236702 - gender_accuracy=0.891421 - age_mae=6.712514 - age_rmse=9.362012
+[Multitask] Epoca 23/30 - entrenamiento...
+[Multitask][train] Epoca 23/30 - total_loss=5.109024 - gender_loss=0.236608 - age_loss=4.872416 - gender_accuracy=0.901223 - age_mae=5.341694 - age_rmse=7.628106
+[Multitask] Epoca 23/30 - validacion...
+[Multitask][validation] Epoca 23/30 lote 11/56
+[Multitask][validation] Epoca 23/30 lote 22/56
+[Multitask][validation] Epoca 23/30 lote 33/56
+[Multitask][validation] Epoca 23/30 lote 44/56
+[Multitask][validation] Epoca 23/30 lote 55/56
+[Multitask][validation] Epoca 23/30 lote 56/56
+[Multitask][validation] Epoca 23/30 - total_loss=6.547637 - gender_loss=0.262931 - age_loss=6.284706 - gender_accuracy=0.896765 - age_mae=6.761414 - age_rmse=9.216861
+[Multitask] Epoca 24/30 - entrenamiento...
+[Multitask][train] Epoca 24/30 - total_loss=4.962280 - gender_loss=0.230100 - age_loss=4.732180 - gender_accuracy=0.905623 - age_mae=5.200927 - age_rmse=7.418505
+[Multitask] Epoca 24/30 - validacion...
+[Multitask][validation] Epoca 24/30 lote 11/56
+[Multitask][validation] Epoca 24/30 lote 22/56
+[Multitask][validation] Epoca 24/30 lote 33/56
+[Multitask][validation] Epoca 24/30 lote 44/56
+[Multitask][validation] Epoca 24/30 lote 55/56
+[Multitask][validation] Epoca 24/30 lote 56/56
+[Multitask][validation] Epoca 24/30 - total_loss=7.213055 - gender_loss=0.257755 - age_loss=6.955300 - gender_accuracy=0.892827 - age_mae=7.434816 - age_rmse=10.072369
+[Multitask] Epoca 25/30 - entrenamiento...
+[Multitask][train] Epoca 25/30 - total_loss=4.899280 - gender_loss=0.235208 - age_loss=4.664072 - gender_accuracy=0.901826 - age_mae=5.131465 - age_rmse=7.347065
+[Multitask] Epoca 25/30 - validacion...
+[Multitask][validation] Epoca 25/30 lote 11/56
+[Multitask][validation] Epoca 25/30 lote 22/56
+[Multitask][validation] Epoca 25/30 lote 33/56
+[Multitask][validation] Epoca 25/30 lote 44/56
+[Multitask][validation] Epoca 25/30 lote 55/56
+[Multitask][validation] Epoca 25/30 lote 56/56
+[Multitask][validation] Epoca 25/30 - total_loss=6.398061 - gender_loss=0.267261 - age_loss=6.130799 - gender_accuracy=0.888889 - age_mae=6.607101 - age_rmse=9.183450
+[Multitask] Epoca 26/30 - entrenamiento...
+[Multitask][train] Epoca 26/30 - total_loss=4.849839 - gender_loss=0.231213 - age_loss=4.618626 - gender_accuracy=0.904176 - age_mae=5.086603 - age_rmse=7.249351
+[Multitask] Epoca 26/30 - validacion...
+[Multitask][validation] Epoca 26/30 lote 11/56
+[Multitask][validation] Epoca 26/30 lote 22/56
+[Multitask][validation] Epoca 26/30 lote 33/56
+[Multitask][validation] Epoca 26/30 lote 44/56
+[Multitask][validation] Epoca 26/30 lote 55/56
+[Multitask][validation] Epoca 26/30 lote 56/56
+[Multitask][validation] Epoca 26/30 - total_loss=6.649294 - gender_loss=0.267025 - age_loss=6.382269 - gender_accuracy=0.892827 - age_mae=6.860753 - age_rmse=9.449696
+[Multitask] Epoca 27/30 - entrenamiento...
+[Multitask][train] Epoca 27/30 - total_loss=4.702688 - gender_loss=0.222723 - age_loss=4.479965 - gender_accuracy=0.908154 - age_mae=4.946180 - age_rmse=7.068135
+[Multitask] Epoca 27/30 - validacion...
+[Multitask][validation] Epoca 27/30 lote 11/56
+[Multitask][validation] Epoca 27/30 lote 22/56
+[Multitask][validation] Epoca 27/30 lote 33/56
+[Multitask][validation] Epoca 27/30 lote 44/56
+[Multitask][validation] Epoca 27/30 lote 55/56
+[Multitask][validation] Epoca 27/30 lote 56/56
+[Multitask][validation] Epoca 27/30 - total_loss=6.684573 - gender_loss=0.259976 - age_loss=6.424597 - gender_accuracy=0.890295 - age_mae=6.900767 - age_rmse=9.453104
+[Multitask] Epoca 28/30 - entrenamiento...
+[Multitask][train] Epoca 28/30 - total_loss=4.660493 - gender_loss=0.221075 - age_loss=4.439418 - gender_accuracy=0.907551 - age_mae=4.906088 - age_rmse=7.029644
+[Multitask] Epoca 28/30 - validacion...
+[Multitask][validation] Epoca 28/30 lote 11/56
+[Multitask][validation] Epoca 28/30 lote 22/56
+[Multitask][validation] Epoca 28/30 lote 33/56
+[Multitask][validation] Epoca 28/30 lote 44/56
+[Multitask][validation] Epoca 28/30 lote 55/56
+[Multitask][validation] Epoca 28/30 lote 56/56
+[Multitask][validation] Epoca 28/30 - total_loss=6.755009 - gender_loss=0.250273 - age_loss=6.504736 - gender_accuracy=0.894515 - age_mae=6.983810 - age_rmse=9.663994
+[Multitask] Epoca 29/30 - entrenamiento...
+[Multitask][train] Epoca 29/30 - total_loss=4.569933 - gender_loss=0.218125 - age_loss=4.351809 - gender_accuracy=0.909902 - age_mae=4.817813 - age_rmse=6.917894
+[Multitask] Epoca 29/30 - validacion...
+[Multitask][validation] Epoca 29/30 lote 11/56
+[Multitask][validation] Epoca 29/30 lote 22/56
+[Multitask][validation] Epoca 29/30 lote 33/56
+[Multitask][validation] Epoca 29/30 lote 44/56
+[Multitask][validation] Epoca 29/30 lote 55/56
+[Multitask][validation] Epoca 29/30 lote 56/56
+[Multitask][validation] Epoca 29/30 - total_loss=6.077516 - gender_loss=0.274203 - age_loss=5.803314 - gender_accuracy=0.878762 - age_mae=6.274807 - age_rmse=8.957025
+[Multitask] Mejor modelo actualizado en epoca 29 (val_loss=6.077516).
+[Multitask] Epoca 30/30 - entrenamiento...
+[Multitask][train] Epoca 30/30 - total_loss=4.469207 - gender_loss=0.218953 - age_loss=4.250255 - gender_accuracy=0.909058 - age_mae=4.716312 - age_rmse=6.775644
+[Multitask] Epoca 30/30 - validacion...
+[Multitask][validation] Epoca 30/30 lote 11/56
+[Multitask][validation] Epoca 30/30 lote 22/56
+[Multitask][validation] Epoca 30/30 lote 33/56
+[Multitask][validation] Epoca 30/30 lote 44/56
+[Multitask][validation] Epoca 30/30 lote 55/56
+[Multitask][validation] Epoca 30/30 lote 56/56
+[Multitask][validation] Epoca 30/30 - total_loss=7.254516 - gender_loss=0.265801 - age_loss=6.988715 - gender_accuracy=0.891702 - age_mae=7.471149 - age_rmse=10.069542
+Experimento hp_lr_0005_dropout_02 entrenado con 30 épocas.
+Evaluado hp_lr_0005_dropout_02: {'gender_accuracy': 0.8771436603879674, 'gender_precision': 0.8871849091989639, 'gender_recall': 0.8771436603879674, 'gender_f1': 0.8758005479428195, 'age_mae': 6.258123875807972, 'age_rmse': 8.727230308556969}
+[Multitask] Epoca 1/30 - entrenamiento...
+[Multitask][train] Epoca 1/30 - total_loss=13.423664 - gender_loss=0.694561 - age_loss=12.729102 - gender_accuracy=0.680046 - age_mae=13.219255 - age_rmse=17.752152
+[Multitask] Epoca 1/30 - validacion...
+[Multitask][validation] Epoca 1/30 lote 11/56
+[Multitask][validation] Epoca 1/30 lote 22/56
+[Multitask][validation] Epoca 1/30 lote 33/56
+[Multitask][validation] Epoca 1/30 lote 44/56
+[Multitask][validation] Epoca 1/30 lote 55/56
+[Multitask][validation] Epoca 1/30 lote 56/56
+[Multitask][validation] Epoca 1/30 - total_loss=12.599149 - gender_loss=0.628074 - age_loss=11.971074 - gender_accuracy=0.641350 - age_mae=12.461630 - age_rmse=16.885544
+[Multitask] Mejor modelo actualizado en epoca 1 (val_loss=12.599149).
+[Multitask] Epoca 2/30 - entrenamiento...
+[Multitask][train] Epoca 2/30 - total_loss=10.206407 - gender_loss=0.540427 - age_loss=9.665979 - gender_accuracy=0.731815 - age_mae=10.151406 - age_rmse=13.771490
+[Multitask] Epoca 2/30 - validacion...
+[Multitask][validation] Epoca 2/30 lote 11/56
+[Multitask][validation] Epoca 2/30 lote 22/56
+[Multitask][validation] Epoca 2/30 lote 33/56
+[Multitask][validation] Epoca 2/30 lote 44/56
+[Multitask][validation] Epoca 2/30 lote 55/56
+[Multitask][validation] Epoca 2/30 lote 56/56
+[Multitask][validation] Epoca 2/30 - total_loss=10.186270 - gender_loss=0.473229 - age_loss=9.713042 - gender_accuracy=0.780591 - age_mae=10.201563 - age_rmse=13.269541
+[Multitask] Mejor modelo actualizado en epoca 2 (val_loss=10.186270).
+[Multitask] Epoca 3/30 - entrenamiento...
+[Multitask][train] Epoca 3/30 - total_loss=9.165496 - gender_loss=0.489187 - age_loss=8.676309 - gender_accuracy=0.770988 - age_mae=9.159612 - age_rmse=12.596483
+[Multitask] Epoca 3/30 - validacion...
+[Multitask][validation] Epoca 3/30 lote 11/56
+[Multitask][validation] Epoca 3/30 lote 22/56
+[Multitask][validation] Epoca 3/30 lote 33/56
+[Multitask][validation] Epoca 3/30 lote 44/56
+[Multitask][validation] Epoca 3/30 lote 55/56
+[Multitask][validation] Epoca 3/30 lote 56/56
+[Multitask][validation] Epoca 3/30 - total_loss=8.726308 - gender_loss=0.428169 - age_loss=8.298139 - gender_accuracy=0.802250 - age_mae=8.781205 - age_rmse=11.892428
+[Multitask] Mejor modelo actualizado en epoca 3 (val_loss=8.726308).
+[Multitask] Epoca 4/30 - entrenamiento...
+[Multitask][train] Epoca 4/30 - total_loss=8.687306 - gender_loss=0.457105 - age_loss=8.230201 - gender_accuracy=0.790936 - age_mae=8.712613 - age_rmse=11.948909
+[Multitask] Epoca 4/30 - validacion...
+[Multitask][validation] Epoca 4/30 lote 11/56
+[Multitask][validation] Epoca 4/30 lote 22/56
+[Multitask][validation] Epoca 4/30 lote 33/56
+[Multitask][validation] Epoca 4/30 lote 44/56
+[Multitask][validation] Epoca 4/30 lote 55/56
+[Multitask][validation] Epoca 4/30 lote 56/56
+[Multitask][validation] Epoca 4/30 - total_loss=8.094843 - gender_loss=0.408113 - age_loss=7.686730 - gender_accuracy=0.809001 - age_mae=8.166423 - age_rmse=11.358839
+[Multitask] Mejor modelo actualizado en epoca 4 (val_loss=8.094843).
+[Multitask] Epoca 5/30 - entrenamiento...
+[Multitask][train] Epoca 5/30 - total_loss=8.224502 - gender_loss=0.437404 - age_loss=7.787097 - gender_accuracy=0.800820 - age_mae=8.266746 - age_rmse=11.404181
+[Multitask] Epoca 5/30 - validacion...
+[Multitask][validation] Epoca 5/30 lote 11/56
+[Multitask][validation] Epoca 5/30 lote 22/56
+[Multitask][validation] Epoca 5/30 lote 33/56
+[Multitask][validation] Epoca 5/30 lote 44/56
+[Multitask][validation] Epoca 5/30 lote 55/56
+[Multitask][validation] Epoca 5/30 lote 56/56
+[Multitask][validation] Epoca 5/30 - total_loss=8.462526 - gender_loss=0.383923 - age_loss=8.078603 - gender_accuracy=0.833474 - age_mae=8.558092 - age_rmse=11.662103
+[Multitask] Epoca 6/30 - entrenamiento...
+[Multitask][train] Epoca 6/30 - total_loss=7.917308 - gender_loss=0.423268 - age_loss=7.494040 - gender_accuracy=0.811487 - age_mae=7.973550 - age_rmse=11.018225
+[Multitask] Epoca 6/30 - validacion...
+[Multitask][validation] Epoca 6/30 lote 11/56
+[Multitask][validation] Epoca 6/30 lote 22/56
+[Multitask][validation] Epoca 6/30 lote 33/56
+[Multitask][validation] Epoca 6/30 lote 44/56
+[Multitask][validation] Epoca 6/30 lote 55/56
+[Multitask][validation] Epoca 6/30 lote 56/56
+[Multitask][validation] Epoca 6/30 - total_loss=8.731846 - gender_loss=0.383419 - age_loss=8.348427 - gender_accuracy=0.826442 - age_mae=8.831757 - age_rmse=11.769827
+[Multitask] Epoca 7/30 - entrenamiento...
+[Multitask][train] Epoca 7/30 - total_loss=7.727833 - gender_loss=0.412139 - age_loss=7.315694 - gender_accuracy=0.815464 - age_mae=7.795498 - age_rmse=10.816401
+[Multitask] Epoca 7/30 - validacion...
+[Multitask][validation] Epoca 7/30 lote 11/56
+[Multitask][validation] Epoca 7/30 lote 22/56
+[Multitask][validation] Epoca 7/30 lote 33/56
+[Multitask][validation] Epoca 7/30 lote 44/56
+[Multitask][validation] Epoca 7/30 lote 55/56
+[Multitask][validation] Epoca 7/30 lote 56/56
+[Multitask][validation] Epoca 7/30 - total_loss=7.287257 - gender_loss=0.359981 - age_loss=6.927275 - gender_accuracy=0.833474 - age_mae=7.405540 - age_rmse=10.436618
+[Multitask] Mejor modelo actualizado en epoca 7 (val_loss=7.287257).
+[Multitask] Epoca 8/30 - entrenamiento...
+[Multitask][train] Epoca 8/30 - total_loss=7.384576 - gender_loss=0.401464 - age_loss=6.983112 - gender_accuracy=0.822696 - age_mae=7.461555 - age_rmse=10.371963
+[Multitask] Epoca 8/30 - validacion...
+[Multitask][validation] Epoca 8/30 lote 11/56
+[Multitask][validation] Epoca 8/30 lote 22/56
+[Multitask][validation] Epoca 8/30 lote 33/56
+[Multitask][validation] Epoca 8/30 lote 44/56
+[Multitask][validation] Epoca 8/30 lote 55/56
+[Multitask][validation] Epoca 8/30 lote 56/56
+[Multitask][validation] Epoca 8/30 - total_loss=7.559313 - gender_loss=0.356107 - age_loss=7.203206 - gender_accuracy=0.834880 - age_mae=7.681953 - age_rmse=10.522702
+[Multitask] Epoca 9/30 - entrenamiento...
+[Multitask][train] Epoca 9/30 - total_loss=7.365246 - gender_loss=0.384265 - age_loss=6.980980 - gender_accuracy=0.830832 - age_mae=7.459611 - age_rmse=10.328516
+[Multitask] Epoca 9/30 - validacion...
+[Multitask][validation] Epoca 9/30 lote 11/56
+[Multitask][validation] Epoca 9/30 lote 22/56
+[Multitask][validation] Epoca 9/30 lote 33/56
+[Multitask][validation] Epoca 9/30 lote 44/56
+[Multitask][validation] Epoca 9/30 lote 55/56
+[Multitask][validation] Epoca 9/30 lote 56/56
+[Multitask][validation] Epoca 9/30 - total_loss=8.434214 - gender_loss=0.364943 - age_loss=8.069271 - gender_accuracy=0.830942 - age_mae=8.550269 - age_rmse=11.963874
+[Multitask] Epoca 10/30 - entrenamiento...
+[Multitask][train] Epoca 10/30 - total_loss=7.062814 - gender_loss=0.375659 - age_loss=6.687155 - gender_accuracy=0.833484 - age_mae=7.162349 - age_rmse=9.959068
+[Multitask] Epoca 10/30 - validacion...
+[Multitask][validation] Epoca 10/30 lote 11/56
+[Multitask][validation] Epoca 10/30 lote 22/56
+[Multitask][validation] Epoca 10/30 lote 33/56
+[Multitask][validation] Epoca 10/30 lote 44/56
+[Multitask][validation] Epoca 10/30 lote 55/56
+[Multitask][validation] Epoca 10/30 lote 56/56
+[Multitask][validation] Epoca 10/30 - total_loss=7.319380 - gender_loss=0.326674 - age_loss=6.992706 - gender_accuracy=0.859072 - age_mae=7.467159 - age_rmse=10.722856
+[Multitask] Epoca 11/30 - entrenamiento...
+[Multitask][train] Epoca 11/30 - total_loss=6.930515 - gender_loss=0.373431 - age_loss=6.557084 - gender_accuracy=0.837462 - age_mae=7.033176 - age_rmse=9.753657
+[Multitask] Epoca 11/30 - validacion...
+[Multitask][validation] Epoca 11/30 lote 11/56
+[Multitask][validation] Epoca 11/30 lote 22/56
+[Multitask][validation] Epoca 11/30 lote 33/56
+[Multitask][validation] Epoca 11/30 lote 44/56
+[Multitask][validation] Epoca 11/30 lote 55/56
+[Multitask][validation] Epoca 11/30 lote 56/56
+[Multitask][validation] Epoca 11/30 - total_loss=7.169335 - gender_loss=0.321726 - age_loss=6.847608 - gender_accuracy=0.857103 - age_mae=7.323836 - age_rmse=10.156413
+[Multitask] Mejor modelo actualizado en epoca 11 (val_loss=7.169335).
+[Multitask] Epoca 12/30 - entrenamiento...
+[Multitask][train] Epoca 12/30 - total_loss=6.821125 - gender_loss=0.353971 - age_loss=6.467155 - gender_accuracy=0.843066 - age_mae=6.941878 - age_rmse=9.672459
+[Multitask] Epoca 12/30 - validacion...
+[Multitask][validation] Epoca 12/30 lote 11/56
+[Multitask][validation] Epoca 12/30 lote 22/56
+[Multitask][validation] Epoca 12/30 lote 33/56
+[Multitask][validation] Epoca 12/30 lote 44/56
+[Multitask][validation] Epoca 12/30 lote 55/56
+[Multitask][validation] Epoca 12/30 lote 56/56
+[Multitask][validation] Epoca 12/30 - total_loss=7.209119 - gender_loss=0.316773 - age_loss=6.892346 - gender_accuracy=0.859353 - age_mae=7.365917 - age_rmse=10.061451
+[Multitask] Epoca 13/30 - entrenamiento...
+[Multitask][train] Epoca 13/30 - total_loss=6.722101 - gender_loss=0.353818 - age_loss=6.368283 - gender_accuracy=0.845176 - age_mae=6.843175 - age_rmse=9.531317
+[Multitask] Epoca 13/30 - validacion...
+[Multitask][validation] Epoca 13/30 lote 11/56
+[Multitask][validation] Epoca 13/30 lote 22/56
+[Multitask][validation] Epoca 13/30 lote 33/56
+[Multitask][validation] Epoca 13/30 lote 44/56
+[Multitask][validation] Epoca 13/30 lote 55/56
+[Multitask][validation] Epoca 13/30 lote 56/56
+[Multitask][validation] Epoca 13/30 - total_loss=8.667777 - gender_loss=0.305736 - age_loss=8.362041 - gender_accuracy=0.864698 - age_mae=8.836763 - age_rmse=12.550594
+[Multitask] Epoca 14/30 - entrenamiento...
+[Multitask][train] Epoca 14/30 - total_loss=6.646924 - gender_loss=0.344353 - age_loss=6.302571 - gender_accuracy=0.849756 - age_mae=6.775343 - age_rmse=9.458086
+[Multitask] Epoca 14/30 - validacion...
+[Multitask][validation] Epoca 14/30 lote 11/56
+[Multitask][validation] Epoca 14/30 lote 22/56
+[Multitask][validation] Epoca 14/30 lote 33/56
+[Multitask][validation] Epoca 14/30 lote 44/56
+[Multitask][validation] Epoca 14/30 lote 55/56
+[Multitask][validation] Epoca 14/30 lote 56/56
+[Multitask][validation] Epoca 14/30 - total_loss=6.708994 - gender_loss=0.295194 - age_loss=6.413800 - gender_accuracy=0.873136 - age_mae=6.887502 - age_rmse=9.804803
+[Multitask] Mejor modelo actualizado en epoca 14 (val_loss=6.708994).
+[Multitask] Epoca 15/30 - entrenamiento...
+[Multitask][train] Epoca 15/30 - total_loss=6.528322 - gender_loss=0.340257 - age_loss=6.188066 - gender_accuracy=0.855361 - age_mae=6.661224 - age_rmse=9.307620
+[Multitask] Epoca 15/30 - validacion...
+[Multitask][validation] Epoca 15/30 lote 11/56
+[Multitask][validation] Epoca 15/30 lote 22/56
+[Multitask][validation] Epoca 15/30 lote 33/56
+[Multitask][validation] Epoca 15/30 lote 44/56
+[Multitask][validation] Epoca 15/30 lote 55/56
+[Multitask][validation] Epoca 15/30 lote 56/56
+[Multitask][validation] Epoca 15/30 - total_loss=6.390482 - gender_loss=0.292505 - age_loss=6.097976 - gender_accuracy=0.875668 - age_mae=6.571676 - age_rmse=9.269520
+[Multitask] Mejor modelo actualizado en epoca 15 (val_loss=6.390482).
+[Multitask] Epoca 16/30 - entrenamiento...
+[Multitask][train] Epoca 16/30 - total_loss=6.425491 - gender_loss=0.336814 - age_loss=6.088677 - gender_accuracy=0.855120 - age_mae=6.559804 - age_rmse=9.159719
+[Multitask] Epoca 16/30 - validacion...
+[Multitask][validation] Epoca 16/30 lote 11/56
+[Multitask][validation] Epoca 16/30 lote 22/56
+[Multitask][validation] Epoca 16/30 lote 33/56
+[Multitask][validation] Epoca 16/30 lote 44/56
+[Multitask][validation] Epoca 16/30 lote 55/56
+[Multitask][validation] Epoca 16/30 lote 56/56
+[Multitask][validation] Epoca 16/30 - total_loss=7.169258 - gender_loss=0.320469 - age_loss=6.848789 - gender_accuracy=0.871730 - age_mae=7.319519 - age_rmse=10.477763
+[Multitask] Epoca 17/30 - entrenamiento...
+[Multitask][train] Epoca 17/30 - total_loss=6.335999 - gender_loss=0.326708 - age_loss=6.009291 - gender_accuracy=0.862954 - age_mae=6.481237 - age_rmse=9.065754
+[Multitask] Epoca 17/30 - validacion...
+[Multitask][validation] Epoca 17/30 lote 11/56
+[Multitask][validation] Epoca 17/30 lote 22/56
+[Multitask][validation] Epoca 17/30 lote 33/56
+[Multitask][validation] Epoca 17/30 lote 44/56
+[Multitask][validation] Epoca 17/30 lote 55/56
+[Multitask][validation] Epoca 17/30 lote 56/56
+[Multitask][validation] Epoca 17/30 - total_loss=6.598543 - gender_loss=0.286104 - age_loss=6.312438 - gender_accuracy=0.881575 - age_mae=6.783356 - age_rmse=9.777938
+[Multitask] Epoca 18/30 - entrenamiento...
+[Multitask][train] Epoca 18/30 - total_loss=6.199935 - gender_loss=0.328529 - age_loss=5.871406 - gender_accuracy=0.856144 - age_mae=6.342400 - age_rmse=8.881654
+[Multitask] Epoca 18/30 - validacion...
+[Multitask][validation] Epoca 18/30 lote 11/56
+[Multitask][validation] Epoca 18/30 lote 22/56
+[Multitask][validation] Epoca 18/30 lote 33/56
+[Multitask][validation] Epoca 18/30 lote 44/56
+[Multitask][validation] Epoca 18/30 lote 55/56
+[Multitask][validation] Epoca 18/30 lote 56/56
+[Multitask][validation] Epoca 18/30 - total_loss=6.401834 - gender_loss=0.279118 - age_loss=6.122716 - gender_accuracy=0.886076 - age_mae=6.594262 - age_rmse=9.288481
+[Multitask] Epoca 19/30 - entrenamiento...
+[Multitask][train] Epoca 19/30 - total_loss=6.235293 - gender_loss=0.316222 - age_loss=5.919071 - gender_accuracy=0.864039 - age_mae=6.390415 - age_rmse=8.905388
+[Multitask] Epoca 19/30 - validacion...
+[Multitask][validation] Epoca 19/30 lote 11/56
+[Multitask][validation] Epoca 19/30 lote 22/56
+[Multitask][validation] Epoca 19/30 lote 33/56
+[Multitask][validation] Epoca 19/30 lote 44/56
+[Multitask][validation] Epoca 19/30 lote 55/56
+[Multitask][validation] Epoca 19/30 lote 56/56
+[Multitask][validation] Epoca 19/30 - total_loss=7.343418 - gender_loss=0.312825 - age_loss=7.030593 - gender_accuracy=0.854571 - age_mae=7.503533 - age_rmse=10.687044
+[Multitask] Epoca 20/30 - entrenamiento...
+[Multitask][train] Epoca 20/30 - total_loss=6.080560 - gender_loss=0.311340 - age_loss=5.769221 - gender_accuracy=0.865244 - age_mae=6.238286 - age_rmse=8.749075
+[Multitask] Epoca 20/30 - validacion...
+[Multitask][validation] Epoca 20/30 lote 11/56
+[Multitask][validation] Epoca 20/30 lote 22/56
+[Multitask][validation] Epoca 20/30 lote 33/56
+[Multitask][validation] Epoca 20/30 lote 44/56
+[Multitask][validation] Epoca 20/30 lote 55/56
+[Multitask][validation] Epoca 20/30 lote 56/56
+[Multitask][validation] Epoca 20/30 - total_loss=6.530530 - gender_loss=0.284315 - age_loss=6.246215 - gender_accuracy=0.884951 - age_mae=6.715125 - age_rmse=9.620774
+[Multitask] Epoca 21/30 - entrenamiento...
+[Multitask][train] Epoca 21/30 - total_loss=5.902958 - gender_loss=0.309761 - age_loss=5.593196 - gender_accuracy=0.866811 - age_mae=6.061789 - age_rmse=8.543558
+[Multitask] Epoca 21/30 - validacion...
+[Multitask][validation] Epoca 21/30 lote 11/56
+[Multitask][validation] Epoca 21/30 lote 22/56
+[Multitask][validation] Epoca 21/30 lote 33/56
+[Multitask][validation] Epoca 21/30 lote 44/56
+[Multitask][validation] Epoca 21/30 lote 55/56
+[Multitask][validation] Epoca 21/30 lote 56/56
+[Multitask][validation] Epoca 21/30 - total_loss=6.386264 - gender_loss=0.278393 - age_loss=6.107871 - gender_accuracy=0.888608 - age_mae=6.580221 - age_rmse=9.134542
+[Multitask] Mejor modelo actualizado en epoca 21 (val_loss=6.386264).
+[Multitask] Epoca 22/30 - entrenamiento...
+[Multitask][train] Epoca 22/30 - total_loss=5.917900 - gender_loss=0.306464 - age_loss=5.611436 - gender_accuracy=0.867113 - age_mae=6.080015 - age_rmse=8.516894
+[Multitask] Epoca 22/30 - validacion...
+[Multitask][validation] Epoca 22/30 lote 11/56
+[Multitask][validation] Epoca 22/30 lote 22/56
+[Multitask][validation] Epoca 22/30 lote 33/56
+[Multitask][validation] Epoca 22/30 lote 44/56
+[Multitask][validation] Epoca 22/30 lote 55/56
+[Multitask][validation] Epoca 22/30 lote 56/56
+[Multitask][validation] Epoca 22/30 - total_loss=6.303651 - gender_loss=0.280319 - age_loss=6.023332 - gender_accuracy=0.880169 - age_mae=6.498540 - age_rmse=9.203569
+[Multitask] Mejor modelo actualizado en epoca 22 (val_loss=6.303651).
+[Multitask] Epoca 23/30 - entrenamiento...
+[Multitask][train] Epoca 23/30 - total_loss=5.758082 - gender_loss=0.306157 - age_loss=5.451924 - gender_accuracy=0.868559 - age_mae=5.921311 - age_rmse=8.338190
+[Multitask] Epoca 23/30 - validacion...
+[Multitask][validation] Epoca 23/30 lote 11/56
+[Multitask][validation] Epoca 23/30 lote 22/56
+[Multitask][validation] Epoca 23/30 lote 33/56
+[Multitask][validation] Epoca 23/30 lote 44/56
+[Multitask][validation] Epoca 23/30 lote 55/56
+[Multitask][validation] Epoca 23/30 lote 56/56
+[Multitask][validation] Epoca 23/30 - total_loss=6.672352 - gender_loss=0.270699 - age_loss=6.401652 - gender_accuracy=0.893390 - age_mae=6.874532 - age_rmse=9.870794
+[Multitask] Epoca 24/30 - entrenamiento...
+[Multitask][train] Epoca 24/30 - total_loss=5.806156 - gender_loss=0.307924 - age_loss=5.498232 - gender_accuracy=0.868740 - age_mae=5.967631 - age_rmse=8.354721
+[Multitask] Epoca 24/30 - validacion...
+[Multitask][validation] Epoca 24/30 lote 11/56
+[Multitask][validation] Epoca 24/30 lote 22/56
+[Multitask][validation] Epoca 24/30 lote 33/56
+[Multitask][validation] Epoca 24/30 lote 44/56
+[Multitask][validation] Epoca 24/30 lote 55/56
+[Multitask][validation] Epoca 24/30 lote 56/56
+[Multitask][validation] Epoca 24/30 - total_loss=6.585058 - gender_loss=0.287847 - age_loss=6.297210 - gender_accuracy=0.868636 - age_mae=6.770319 - age_rmse=9.576354
+[Multitask] Epoca 25/30 - entrenamiento...
+[Multitask][train] Epoca 25/30 - total_loss=5.696437 - gender_loss=0.300552 - age_loss=5.395885 - gender_accuracy=0.871813 - age_mae=5.866169 - age_rmse=8.220320
+[Multitask] Epoca 25/30 - validacion...
+[Multitask][validation] Epoca 25/30 lote 11/56
+[Multitask][validation] Epoca 25/30 lote 22/56
+[Multitask][validation] Epoca 25/30 lote 33/56
+[Multitask][validation] Epoca 25/30 lote 44/56
+[Multitask][validation] Epoca 25/30 lote 55/56
+[Multitask][validation] Epoca 25/30 lote 56/56
+[Multitask][validation] Epoca 25/30 - total_loss=6.116709 - gender_loss=0.297516 - age_loss=5.819193 - gender_accuracy=0.866104 - age_mae=6.290043 - age_rmse=8.946217
+[Multitask] Mejor modelo actualizado en epoca 25 (val_loss=6.116709).
+[Multitask] Epoca 26/30 - entrenamiento...
+[Multitask][train] Epoca 26/30 - total_loss=5.607008 - gender_loss=0.292193 - age_loss=5.314815 - gender_accuracy=0.874104 - age_mae=5.784489 - age_rmse=8.117659
+[Multitask] Epoca 26/30 - validacion...
+[Multitask][validation] Epoca 26/30 lote 11/56
+[Multitask][validation] Epoca 26/30 lote 22/56
+[Multitask][validation] Epoca 26/30 lote 33/56
+[Multitask][validation] Epoca 26/30 lote 44/56
+[Multitask][validation] Epoca 26/30 lote 55/56
+[Multitask][validation] Epoca 26/30 lote 56/56
+[Multitask][validation] Epoca 26/30 - total_loss=7.286402 - gender_loss=0.291917 - age_loss=6.994485 - gender_accuracy=0.879325 - age_mae=7.475927 - age_rmse=9.879949
+[Multitask] Epoca 27/30 - entrenamiento...
+[Multitask][train] Epoca 27/30 - total_loss=5.560310 - gender_loss=0.293062 - age_loss=5.267248 - gender_accuracy=0.874104 - age_mae=5.737659 - age_rmse=8.056493
+[Multitask] Epoca 27/30 - validacion...
+[Multitask][validation] Epoca 27/30 lote 11/56
+[Multitask][validation] Epoca 27/30 lote 22/56
+[Multitask][validation] Epoca 27/30 lote 33/56
+[Multitask][validation] Epoca 27/30 lote 44/56
+[Multitask][validation] Epoca 27/30 lote 55/56
+[Multitask][validation] Epoca 27/30 lote 56/56
+[Multitask][validation] Epoca 27/30 - total_loss=6.184142 - gender_loss=0.269784 - age_loss=5.914359 - gender_accuracy=0.889170 - age_mae=6.389176 - age_rmse=9.051200
+[Multitask] Epoca 28/30 - entrenamiento...
+[Multitask][train] Epoca 28/30 - total_loss=5.473677 - gender_loss=0.290219 - age_loss=5.183458 - gender_accuracy=0.876876 - age_mae=5.654237 - age_rmse=7.965356
+[Multitask] Epoca 28/30 - validacion...
+[Multitask][validation] Epoca 28/30 lote 11/56
+[Multitask][validation] Epoca 28/30 lote 22/56
+[Multitask][validation] Epoca 28/30 lote 33/56
+[Multitask][validation] Epoca 28/30 lote 44/56
+[Multitask][validation] Epoca 28/30 lote 55/56
+[Multitask][validation] Epoca 28/30 lote 56/56
+[Multitask][validation] Epoca 28/30 - total_loss=6.503520 - gender_loss=0.268224 - age_loss=6.235296 - gender_accuracy=0.889451 - age_mae=6.708724 - age_rmse=9.686051
+[Multitask] Epoca 29/30 - entrenamiento...
+[Multitask][train] Epoca 29/30 - total_loss=5.433281 - gender_loss=0.276826 - age_loss=5.156455 - gender_accuracy=0.879769 - age_mae=5.628465 - age_rmse=7.847358
+[Multitask] Epoca 29/30 - validacion...
+[Multitask][validation] Epoca 29/30 lote 11/56
+[Multitask][validation] Epoca 29/30 lote 22/56
+[Multitask][validation] Epoca 29/30 lote 33/56
+[Multitask][validation] Epoca 29/30 lote 44/56
+[Multitask][validation] Epoca 29/30 lote 55/56
+[Multitask][validation] Epoca 29/30 lote 56/56
+[Multitask][validation] Epoca 29/30 - total_loss=6.260990 - gender_loss=0.275098 - age_loss=5.985892 - gender_accuracy=0.884388 - age_mae=6.459633 - age_rmse=9.093076
+[Multitask] Epoca 30/30 - entrenamiento...
+[Multitask][train] Epoca 30/30 - total_loss=5.307398 - gender_loss=0.287007 - age_loss=5.020390 - gender_accuracy=0.876936 - age_mae=5.491130 - age_rmse=7.734306
+[Multitask] Epoca 30/30 - validacion...
+[Multitask][validation] Epoca 30/30 lote 11/56
+[Multitask][validation] Epoca 30/30 lote 22/56
+[Multitask][validation] Epoca 30/30 lote 33/56
+[Multitask][validation] Epoca 30/30 lote 44/56
+[Multitask][validation] Epoca 30/30 lote 55/56
+[Multitask][validation] Epoca 30/30 lote 56/56
+[Multitask][validation] Epoca 30/30 - total_loss=6.087043 - gender_loss=0.287134 - age_loss=5.799909 - gender_accuracy=0.884669 - age_mae=6.272677 - age_rmse=8.859682
+[Multitask] Mejor modelo actualizado en epoca 30 (val_loss=6.087043).
+Experimento hp_lr_001_dropout_05 entrenado con 30 épocas.
+Evaluado hp_lr_001_dropout_05: {'gender_accuracy': 0.8912004498172618, 'gender_precision': 0.8912699057824452, 'gender_recall': 0.8912004498172619, 'gender_f1': 0.8912193139039369, 'age_mae': 6.093832013611717, 'age_rmse': 8.528698856425294}
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/08_train_multitask.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_05_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_05_experiments.yaml --experiment hp_lambda_age_05
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/09_evaluate_experiments.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_05_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_05_experiments.yaml --experiment hp_lambda_age_05
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/08_train_multitask.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_10_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_10_experiments.yaml --experiment hp_lambda_age_10
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/09_evaluate_experiments.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_10_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_10_experiments.yaml --experiment hp_lambda_age_10
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/08_train_multitask.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_20_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_20_experiments.yaml --experiment hp_lambda_age_20
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/09_evaluate_experiments.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_20_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lambda_age_20_experiments.yaml --experiment hp_lambda_age_20
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/08_train_multitask.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lr_0005_dropout_02_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lr_0005_dropout_02_experiments.yaml --experiment hp_lr_0005_dropout_02
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/09_evaluate_experiments.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lr_0005_dropout_02_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lr_0005_dropout_02_experiments.yaml --experiment hp_lr_0005_dropout_02
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/08_train_multitask.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lr_001_dropout_05_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lr_001_dropout_05_experiments.yaml --experiment hp_lr_001_dropout_05
+
+$ /home/alumnos/pregrado/camila.hernandez/.envs/lab04-dl-2026-01/bin/python3 /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/scripts/09_evaluate_experiments.py --config /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lr_001_dropout_05_path.yaml --defaults config/default.yaml --experiments /home/alumnos/pregrado/camila.hernandez/Lab04-DL-2026-01/outputs/sweeps/quick_multitask/configs/hp_lr_001_dropout_05_experiments.yaml --experiment hp_lr_001_dropout_05
